@@ -84,11 +84,11 @@ html[lang="en"] .brand-title {
     0 6px 18px -6px rgba(36, 28, 33, 0.06);
 }
 
-/* Tab & panel lazy transition */
+/* Tab & panel reveal — single unslop easing curve cubic-bezier(0.22, 1, 0.36, 1) */
 @keyframes panelReveal {
   0% {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(6px);
   }
   100% {
     opacity: 1;
@@ -97,72 +97,16 @@ html[lang="en"] .brand-title {
 }
 
 .animate-panel-reveal {
-  animation: panelReveal 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-/* Friendly Advisor Bot animations */
-@keyframes botFloat {
-  0%,
-  100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-5px);
-  }
-}
-
-.animate-bot-float {
-  animation: botFloat 4s ease-in-out infinite;
-}
-
-@keyframes botWave {
-  0%,
-  60%,
-  100% {
-    transform: rotate(0deg);
-  }
-  15% {
-    transform: rotate(16deg);
-  }
-  30% {
-    transform: rotate(-10deg);
-  }
-  45% {
-    transform: rotate(14deg);
-  }
-}
-
-.animate-bot-wave {
-  display: inline-block;
-  transform-origin: 70% 70%;
-  animation: botWave 2.8s ease-in-out infinite;
-}
-
-@keyframes botBlink {
-  0%,
-  92%,
-  100% {
-    transform: scaleY(1);
-  }
-  96% {
-    transform: scaleY(0.12);
-  }
-}
-
-.animate-bot-blink {
-  transform-origin: center;
-  animation: botBlink 4.5s infinite;
+  animation: panelReveal 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @keyframes typingDot {
   0%,
   80%,
   100% {
-    transform: translateY(0);
-    opacity: 0.35;
+    opacity: 0.3;
   }
   40% {
-    transform: translateY(-4px);
     opacity: 1;
   }
 }
@@ -179,9 +123,6 @@ html[lang="en"] .brand-title {
 
 @media (prefers-reduced-motion: reduce) {
   .animate-panel-reveal,
-  .animate-bot-float,
-  .animate-bot-wave,
-  .animate-bot-blink,
   .animate-typing-1,
   .animate-typing-2,
   .animate-typing-3 {

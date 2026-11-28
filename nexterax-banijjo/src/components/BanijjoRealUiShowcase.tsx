@@ -43,8 +43,8 @@ const REAL_SEED_PRODUCTS = [
     name: "সুন্দরবনের খাঁটি খলিশা ফুলের মধু",
     enName: "Sundarban Khalisha Honey",
     unit: "500g / 1kg Jar",
-    price: "৳ ৫৯০",
-    oldPrice: "৳ ৬৫০",
+    price: "৳৫৯০",
+    oldPrice: "৳৬৫০",
     badge: "খলিশা মৌসুম",
     image: "/images/store/sundarban-honey-hero.jpg",
   },
@@ -52,8 +52,8 @@ const REAL_SEED_PRODUCTS = [
     name: "মদিনার প্রিমিয়াম আজওয়া খেজুর",
     enName: "Madinah Premium Ajwa Dates",
     unit: "500g / 1kg Box",
-    price: "৳ ৮৮০",
-    oldPrice: "৳ ৯৫০",
+    price: "৳৮৮০",
+    oldPrice: "৳৯৫০",
     badge: "Grade A",
     image: "/images/store/madinah-dates.jpg",
   },
@@ -61,8 +61,8 @@ const REAL_SEED_PRODUCTS = [
     name: "তেঁতুল কাঠের ঘানি ভাঙা সরিষার তেল",
     enName: "Wood-Pressed Mustard Oil",
     unit: "1 Liter Bottle",
-    price: "৳ ৩১০",
-    oldPrice: "৳ ৩৪০",
+    price: "৳৩১০",
+    oldPrice: "৳৩৪০",
     badge: "Cold-Pressed",
     image: "/images/store/mustard-oil.jpg",
   },
@@ -70,8 +70,8 @@ const REAL_SEED_PRODUCTS = [
     name: "পাবনার খাঁটি দানাদার গাওয়া ঘি",
     enName: "Pabna Pure Desi Ghee",
     unit: "500g Glass Jar",
-    price: "৳ ৭৬০",
-    oldPrice: "৳ ৮২০",
+    price: "৳৭৬০",
+    oldPrice: "৳৮২০",
     badge: "১০০% খাঁটি",
     image: "/images/store/pabna-ghee.jpg",
   },
@@ -96,39 +96,39 @@ const WORKSPACE_NAV_ITEMS = [
 const SAMPLE_ORDERS = [
   {
     ref: "#1008",
-    customerBn: "মো: রাহাত ইসলাম • ধানমন্ডি",
-    customerEn: "Md. Rahat Islam • Dhanmondi",
+    customerBn: "মো: রাহাত ইসলাম · ধানমন্ডি",
+    customerEn: "Md. Rahat Islam · Dhanmondi",
     statusBn: "পরিশোধিত (Paid)",
     statusEn: "Paid",
     statusTone: "text-[#146649] bg-[#EAF4F0]",
-    total: "BDT 1,450",
+    total: "৳1,450",
   },
   {
     ref: "#1007",
-    customerBn: "তাসনিম জাহান • উত্তরা",
-    customerEn: "Tasnim Jahan • Uttara",
+    customerBn: "তাসনিম জাহান · উত্তরা",
+    customerEn: "Tasnim Jahan · Uttara",
     statusBn: "অপেক্ষমাণ (Pending COD)",
     statusEn: "Pending",
     statusTone: "text-[#805100] bg-[#FDF5E6]",
-    total: "BDT 890",
+    total: "৳890",
   },
   {
     ref: "#1006",
-    customerBn: "আরিফুল হক • চট্টগ্রাম",
-    customerEn: "Ariful Haque • Chattogram",
+    customerBn: "আরিফুল হক · চট্টগ্রাম",
+    customerEn: "Ariful Haque · Chattogram",
     statusBn: "পরিশোধিত (Paid)",
     statusEn: "Paid",
     statusTone: "text-[#146649] bg-[#EAF4F0]",
-    total: "BDT 2,200",
+    total: "৳2,200",
   },
   {
     ref: "#1005",
-    customerBn: "নুসরাত সুলতানা • সিলেট",
-    customerEn: "Nusrat Sultana • Sylhet",
+    customerBn: "নুসরাত সুলতানা · সিলেট",
+    customerEn: "Nusrat Sultana · Sylhet",
     statusBn: "যাচাই চলছে (In review)",
     statusEn: "In review",
     statusTone: "text-[#245C82] bg-[#EBF2F7]",
-    total: "BDT 650",
+    total: "৳650",
   },
 ];
 
@@ -239,28 +239,28 @@ export function BanijjoRealUiShowcase({
           variant="fade-up"
           className="max-w-3xl mx-auto text-center mb-10 sm:mb-12"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#650039]">
-            {lang === "bn" ? "ইনসাইড দ্য কমান্ড সেন্টার" : "Inside the Command Center"}
+          <p className="text-xs font-medium text-[#650039]">
+            {lang === "bn" ? "দোকান ও কমান্ড সেন্টার" : "Inside the workspace"}
           </p>
-          <h2 className="brand-title mt-3 text-2xl sm:text-[36px] sm:leading-[46px] font-bold text-[#241C21]">
+          <h2 className="brand-title mt-2 text-2xl sm:text-4xl font-semibold text-[#241C21]">
             {lang === "bn"
-              ? "সামনে প্রিমিয়াম শপিং অভিজ্ঞতা, পেছনে পাওয়ারফুল বিজনেস কন্ট্রোল"
-              : "Luxury storefront in front. Ruthless clarity in the back."}
+              ? "সামনে দ্রুতগতির শপিং অভিজ্ঞতা, পেছনে গোছানো বিজনেস কন্ট্রোল"
+              : "Fast storefront for buyers, clear ledger for your team"}
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#665C62] leading-relaxed">
             {lang === "bn"
-              ? "ক্রেতা কীভাবে আপনার ব্র্যান্ডে শপিং করবেন এবং আপনি কীভাবে শত শত ডেইলি অর্ডার এক স্ক্রিন থেকে কন্ট্রোল করবেন—লাইভ প্রিভিউতে দেখুন।"
-              : "Switch between the 4 core interfaces that power Bangladesh’s fastest-growing online brands."}
+              ? "ক্রেতা কীভাবে আপনার ব্র্যান্ডে শপিং করবেন এবং আপনি কীভাবে প্রতিদিনের অর্ডার এক স্ক্রিন থেকে পরিচালনা করবেন—নিচের ৪টি স্ক্রিনে দেখুন।"
+              : "Switch between the 4 core interfaces that run your storefront, orders, visual builder, and COD checkout."}
           </p>
         </ScrollReveal>
 
-        {/* Segmented Control Tabs — Burgundy Reserved for Active Task (Manual p.16) */}
+        {/* Segmented Control Tabs */}
         <ScrollReveal
           variant="fade-up"
-          delay={80}
+          delay={60}
           className="flex justify-center mb-8"
         >
-          <div className="inline-flex flex-wrap sm:flex-nowrap items-center gap-1.5 rounded-[8px] border border-[#DAD1C7] bg-white p-1.5 w-full sm:w-auto">
+          <div className="inline-flex flex-wrap sm:flex-nowrap items-center gap-1 rounded-[10px] border border-[#DAD1C7] bg-white p-1 w-full sm:w-auto">
             {tabs.map((tab) => {
               const Icon = tab.icon;
               const active = activeScreen === tab.id;
@@ -269,7 +269,7 @@ export function BanijjoRealUiShowcase({
                   key={tab.id}
                   type="button"
                   onClick={() => setActiveScreen(tab.id)}
-                  className={`flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 rounded-[6px] px-4 py-2.5 text-xs sm:text-sm font-semibold transition-all whitespace-nowrap ${
+                  className={`flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 rounded-[8px] px-4 py-2.5 text-xs sm:text-sm font-medium transition-colors duration-150 whitespace-nowrap ${
                     active
                       ? "bg-[#650039] text-white shadow-2xs"
                       : "text-[#665C62] hover:text-[#241C21] hover:bg-[#FBF6EC]"
@@ -279,6 +279,7 @@ export function BanijjoRealUiShowcase({
                     className={`h-4 w-4 shrink-0 ${
                       active ? "text-white" : "text-[#665C62]"
                     }`}
+                    strokeWidth={1.5}
                   />
                   <span>{lang === "bn" ? tab.labelBn : tab.labelEn}</span>
                 </button>
@@ -289,9 +290,9 @@ export function BanijjoRealUiShowcase({
 
         {/* Browser Window Panel */}
         <ScrollReveal
-          variant="scale-up"
-          delay={140}
-          className="rounded-[12px] border border-[#DAD1C7] bg-white shadow-soft-xl overflow-hidden"
+          variant="fade-up"
+          delay={120}
+          className="rounded-[16px] border border-[#DAD1C7] bg-white shadow-soft-xl overflow-hidden"
         >
           {/* Minimal Charcoal Chrome */}
           <div className="surface-dark flex flex-wrap items-center justify-between gap-3 bg-[#241C21] px-4 sm:px-5 py-3 text-xs text-white/80">
@@ -334,7 +335,7 @@ export function BanijjoRealUiShowcase({
                     <span className="inline-flex items-center gap-1">
                       <Truck className="h-3.5 w-3.5" /> অর্ডার ট্র্যাক করুন
                     </span>
-                    <span className="tabular-nums">01878-601610</span>
+                    <span className="tabular-nums">01601-401607</span>
                   </div>
                 </div>
               </div>
@@ -373,7 +374,7 @@ export function BanijjoRealUiShowcase({
                   <div className="flex items-center gap-2 tabular-nums">
                     <div className="hidden sm:flex items-center gap-1.5 rounded-[6px] border border-[#DAD1C7] bg-[#FBF6EC] px-3 py-2 text-xs font-semibold text-[#241C21]">
                       <PhoneCall className="h-3.5 w-3.5 text-[#650039]" />
-                      <span>01878-601610</span>
+                      <span>01601-401607</span>
                     </div>
                     <button
                       type="button"
@@ -473,7 +474,7 @@ export function BanijjoRealUiShowcase({
                         onClick={() =>
                           onOpenLiveTest("Banijjo Studio Live Storefront")
                         }
-                        className="cursor-pointer rounded-[8px] bg-white p-2.5 text-[#241C21] shadow-sm transition hover:-translate-y-0.5"
+                        className="cursor-pointer rounded-[8px] bg-white p-2.5 text-[#241C21] shadow-sm transition-colors hover:bg-[#FBF6EC]"
                       >
                         <img
                           src={p.image}
@@ -528,7 +529,7 @@ export function BanijjoRealUiShowcase({
                             <img
                               src={prod.image}
                               alt={prod.name}
-                              className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                              className="h-full w-full object-cover"
                             />
                             <span className="absolute top-2.5 left-2.5 rounded-[4px] bg-white px-2 py-0.5 text-[10px] font-semibold text-[#241C21] shadow-2xs">
                               {prod.badge}
@@ -658,37 +659,37 @@ export function BanijjoRealUiShowcase({
                 </div>
 
                 {/* 4 Clean Summary Metric Cards */}
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5 tabular-nums">
+                <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 tabular-nums">
                   <div className="rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] p-4">
-                    <div className="text-xs font-medium text-[#665C62]">
-                      {lang === "bn" ? "মোট অর্ডার মূল্য" : "Placed Value"}
+                    <div className="text-xs text-[#665C62]">
+                      {lang === "bn" ? "মোট অর্ডার মূল্য" : "Placed value"}
                     </div>
-                    <div className="mt-1.5 text-lg sm:text-xl font-bold text-[#241C21]">
-                      BDT 4,85,200
+                    <div className="mt-1.5 text-lg sm:text-xl font-semibold text-[#241C21]">
+                      ৳485,200
                     </div>
                   </div>
                   <div className="rounded-[8px] border border-[#146649]/25 bg-[#EAF4F0] p-4">
-                    <div className="text-xs font-semibold text-[#146649]">
-                      {lang === "bn" ? "পরিশোধিত (Paid)" : "Paid / Collected"}
+                    <div className="text-xs font-medium text-[#146649]">
+                      {lang === "bn" ? "পরিশোধিত (Paid)" : "Paid / collected"}
                     </div>
-                    <div className="mt-1.5 text-lg sm:text-xl font-bold text-[#146649]">
-                      BDT 3,92,500
+                    <div className="mt-1.5 text-lg sm:text-xl font-semibold text-[#146649]">
+                      ৳392,500
                     </div>
                   </div>
                   <div className="rounded-[8px] border border-[#805100]/25 bg-[#FDF5E6] p-4">
-                    <div className="text-xs font-semibold text-[#805100]">
+                    <div className="text-xs font-medium text-[#805100]">
                       {lang === "bn" ? "বকেয়া COD (Pending)" : "Pending COD"}
                     </div>
-                    <div className="mt-1.5 text-lg sm:text-xl font-bold text-[#805100]">
-                      BDT 78,400
+                    <div className="mt-1.5 text-lg sm:text-xl font-semibold text-[#805100]">
+                      ৳78,400
                     </div>
                   </div>
                   <div className="rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] p-4">
-                    <div className="text-xs font-medium text-[#665C62]">
+                    <div className="text-xs text-[#665C62]">
                       {lang === "bn" ? "রিটার্ন (অটো রিস্টক)" : "Returned"}
                     </div>
-                    <div className="mt-1.5 text-lg sm:text-xl font-bold text-[#241C21]">
-                      BDT 14,300
+                    <div className="mt-1.5 text-lg sm:text-xl font-semibold text-[#241C21]">
+                      ৳14,300
                     </div>
                   </div>
                 </div>
@@ -926,7 +927,7 @@ export function BanijjoRealUiShowcase({
                         মোবাইল নম্বর (১১ সংখ্যা) *
                       </label>
                       <div className="rounded-[6px] border border-[#146649] bg-[#EAF4F0] px-3.5 py-2.5 font-semibold text-[#241C21] flex items-center justify-between tabular-nums">
-                        <span>01878601610</span>
+                        <span>01601401607</span>
                         <span className="inline-flex items-center gap-1 text-[#146649] text-[11px]">
                           <Check className="h-3.5 w-3.5" /> সঠিক
                         </span>
@@ -937,28 +938,28 @@ export function BanijjoRealUiShowcase({
                         ডেলিভারি এলাকা *
                       </label>
                       <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 tabular-nums">
-                        <div className="rounded-[6px] border-2 border-[#650039] bg-[#F6EBF1] p-3">
-                          <div className="font-bold text-[#650039]">
+                        <div className="rounded-[8px] border-2 border-[#650039] bg-[#F6EBF1] p-3">
+                          <div className="font-semibold text-[#650039]">
                             ঢাকা সিটি
                           </div>
-                          <div className="text-[11px] text-[#241C21] mt-0.5">
-                            BDT 60 (২৪–৪৮ ঘণ্টা)
+                          <div className="text-xs text-[#241C21] mt-0.5">
+                            ৳60 (২৪–৪৮ ঘণ্টা)
                           </div>
                         </div>
-                        <div className="rounded-[6px] border border-[#DAD1C7] bg-[#FBF6EC] p-3">
-                          <div className="font-semibold text-[#241C21]">
+                        <div className="rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] p-3">
+                          <div className="font-medium text-[#241C21]">
                             ঢাকা সাব-এরিয়া
                           </div>
-                          <div className="text-[11px] text-[#665C62] mt-0.5">
-                            BDT 90 (সাভার/গাজীপুর)
+                          <div className="text-xs text-[#665C62] mt-0.5">
+                            ৳90 (সাভার/গাজীপুর)
                           </div>
                         </div>
-                        <div className="rounded-[6px] border border-[#DAD1C7] bg-[#FBF6EC] p-3">
-                          <div className="font-semibold text-[#241C21]">
+                        <div className="rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] p-3">
+                          <div className="font-medium text-[#241C21]">
                             ঢাকার বাইরে
                           </div>
-                          <div className="text-[11px] text-[#665C62] mt-0.5">
-                            BDT 120 (২–৪ দিন)
+                          <div className="text-xs text-[#665C62] mt-0.5">
+                            ৳120 (২–৪ দিন)
                           </div>
                         </div>
                       </div>

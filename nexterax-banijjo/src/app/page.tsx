@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   ArrowDown,
   ArrowRight,
@@ -11,6 +12,7 @@ import {
   ChevronDown,
   Clock,
   Code2,
+  Copy,
   Cpu,
   ExternalLink,
   Home,
@@ -26,7 +28,6 @@ import {
   ShoppingCart,
   Sparkles,
   Sprout,
-  Star,
   X,
   Zap,
 } from "lucide-react";
@@ -58,6 +59,8 @@ import { BrandThreeDots } from "@/components/BrandThreeDots";
 import { IntegrationPartnerStrip } from "@/components/IntegrationPartnerStrip";
 import { OtherServicesSection } from "@/components/OtherServicesSection";
 import { SelectedWorkSection } from "@/components/SelectedWorkSection";
+import { ClientFeedbackNativeForm } from "@/components/ClientFeedbackNativeForm";
+import { openCookieSettingsModal } from "@/components/CookieConsentBanner";
 
 type ModuleFilter =
   | "All"
@@ -89,165 +92,165 @@ const HERO_PRESET_SHOWCASE: Record<
 > = {
   food: {
     tabBn: "অর্গানিক ফুড",
-    tabEn: "Organic Food",
+    tabEn: "Organic food",
     storeNameBn: "বাণিজ্য অর্গানিক ফুড",
     storeNameEn: "Banijjo Organic Food",
-    announcementBn: "সারাদেশে ক্যাশ অন ডেলিভারি • ১৫০০+ টাকায় ফ্রি ডেলিভারি",
-    announcementEn: "Nationwide Cash on Delivery • Free Delivery over BDT 1,500",
+    announcementBn: "সারাদেশে ক্যাশ অন ডেলিভারি · ৳১,৫০০+ অর্ডারে ফ্রি ডেলিভারি",
+    announcementEn: "Nationwide cash on delivery · Free delivery over ৳1,500",
     bannerImage: "/images/store/organic-grocery-banner.jpg",
     bannerBadgeBn: "১০০% খাঁটি ও প্রাকৃতিক",
-    bannerBadgeEn: "100% Pure & Natural",
+    bannerBadgeEn: "Lab-tested batches",
     bannerTitleBn: "সুন্দরবনের খলিশা মধু, আজওয়া খেজুর ও দেশি ঘি",
-    bannerTitleEn: "Raw Sundarban Honey, Ajwa Dates & Pure Ghee",
+    bannerTitleEn: "Raw Sundarban honey, Ajwa dates & pure ghee",
     bannerSubBn: "সরাসরি মৌয়াল ও বিশ্বস্ত খামার থেকে সংগৃহীত",
-    bannerSubEn: "Sourced directly from trusted local farms",
-    cartText: "৳ ১,৪৭০",
+    bannerSubEn: "Sourced directly from local collectors and farms",
+    cartText: "৳১,৪৭০",
     products: [
       {
         name: "সুন্দরবনের খলিশা মধু",
-        price: "৳ ৫৯০",
+        price: "৳৫৯০",
         img: "/images/store/sundarban-honey-hero.jpg",
       },
       {
         name: "মদিনার আজওয়া খেজুর",
-        price: "৳ ৮৮০",
+        price: "৳৮৮০",
         img: "/images/store/madinah-dates.jpg",
       },
       {
         name: "পাবনার খাঁটি গাওয়া ঘি",
-        price: "৳ ৭৬০",
+        price: "৳৭৬০",
         img: "/images/store/pabna-ghee.jpg",
       },
     ],
   },
   fashion: {
     tabBn: "ফ্যাশন লেবেল",
-    tabEn: "Fashion Label",
+    tabEn: "Fashion label",
     storeNameBn: "বাণিজ্য অ্যাটায়ার",
     storeNameEn: "Banijjo Attire",
-    announcementBn: "নতুন ঈদ ও ফেস্টিভ কালেকশন • ৭ দিনে সহজ সাইজ পরিবর্তন",
-    announcementEn: "New Festive Collection • Easy Doorstep Size Exchange",
+    announcementBn: "নতুন ঈদ ও ফেস্টিভ কালেকশন · ৭ দিনে সহজ সাইজ পরিবর্তন",
+    announcementEn: "New festive collection · 7-day doorstep size exchange",
     bannerImage: "/images/store/fashion-boutique-banner.jpg",
     bannerBadgeBn: "ফেস্টিভ কালেকশন",
-    bannerBadgeEn: "Festive Drop",
+    bannerBadgeEn: "Festive drop",
     bannerTitleBn: "হ্যান্ডলুম মসলিন জামদানি ও এমব্রয়ডারি পাঞ্জাবি",
-    bannerTitleEn: "Artisan Jamdani & Tailored Festive Panjabis",
+    bannerTitleEn: "Handloom Jamdani & tailored festive panjabis",
     bannerSubBn: "সকল সাইজে রেডি স্টক (S–XXL) ও দ্রুত হোম ডেলিভারি",
-    bannerSubEn: "Clear size selection & nationwide COD",
-    cartText: "৳ ২,৪৯০",
+    bannerSubEn: "Live size stock (S–XXL) with nationwide COD",
+    cartText: "৳২,৪৯০",
     products: [
       {
         name: "এমব্রয়ডারি কটন পাঞ্জাবি",
-        price: "৳ ২,৪৯০",
+        price: "৳২,৪৯০",
         img: "/images/store/mens-panjabi.jpg",
       },
       {
         name: "হ্যান্ডলুম মসলিন জামদানি",
-        price: "৳ ৬,৮০০",
+        price: "৳৬,৮০০",
         img: "/images/store/jamdani-saree.jpg",
       },
       {
         name: "অর্গানজা ফেস্টিভ কুর্তি",
-        price: "৳ ৩,২০০",
+        price: "৳৩,২০০",
         img: "/images/store/organza-kurti.jpg",
       },
     ],
   },
   cosmetics: {
     tabBn: "বিউটি স্টুডিও",
-    tabEn: "Beauty Studio",
+    tabEn: "Beauty studio",
     storeNameBn: "বাণিজ্য গ্লো স্টুডিও",
     storeNameEn: "Banijjo Glow Studio",
-    announcementBn: "অথেনটিক স্কিনকেয়ার • কুপন WELCOME10-এ ১০% ছাড়",
-    announcementEn: "Authentic Skincare • Save 10% with WELCOME10",
+    announcementBn: "অথেনটিক স্কিনকেয়ার · কুপন WELCOME10-এ ১০% ছাড়",
+    announcementEn: "Barcode-verified skincare · Save 10% with WELCOME10",
     bannerImage: "/images/store/cosmetics-banner.jpg",
     bannerBadgeBn: "ডার্মাটোলজিস্ট টেস্টেড",
-    bannerBadgeEn: "Authentic Care",
+    bannerBadgeEn: "Authentic care",
     bannerTitleBn: "কোরিয়ান সিরাম, সানস্ক্রিন ও ডেইলি স্কিন রুটিন",
-    bannerTitleEn: "Clinical Serums, Invisible SPF & Daily Care",
+    bannerTitleEn: "Clinical serums, invisible SPF & daily care",
     bannerSubBn: "উপাদান ও ব্যবহারের নিয়মসহ ভেরিফাইড পণ্য",
-    bannerSubEn: "Show every shade, size, and usage note clearly",
-    cartText: "৳ ২,০৪০",
+    bannerSubEn: "Every shade, volume, and usage note shown clearly",
+    cartText: "৳২,০৪০",
     products: [
       {
         name: "Niacinamide 10% Serum",
-        price: "৳ ৮৯০",
+        price: "৳৮৯০",
         img: "/images/store/serum-dropper.jpg",
       },
       {
         name: "Invisible Gel SPF 50+",
-        price: "৳ ১,১৫০",
+        price: "৳১,১৫০",
         img: "/images/store/skincare-sunscreen-tube.jpg",
       },
       {
         name: "Velvet Matte Lip Tint",
-        price: "৳ ৬৫০",
+        price: "৳৬৫০",
         img: "/images/store/velvet-lip-tint.jpg",
       },
     ],
   },
   tech: {
     tabBn: "আইটি ও গ্যাজেট",
-    tabEn: "IT & Gadgets",
+    tabEn: "IT & gadgets",
     storeNameBn: "বাণিজ্য টেক গিয়ার",
     storeNameEn: "Banijjo Tech Gear",
-    announcementBn: "১০০% অফিসিয়াল ওয়ারেন্টি • ৩০০০+ টাকায় ফ্রি ডেলিভারি",
-    announcementEn: "100% Official Warranty • Free Delivery over BDT 3,000",
+    announcementBn: "অফিসিয়াল ওয়ারেন্টি · ৳৩,০০০+ অর্ডারে ফ্রি ডেলিভারি",
+    announcementEn: "Official warranty · Free delivery over ৳3,000",
     bannerImage: "/images/store/tech-gadgets-banner.jpg",
     bannerBadgeBn: "অফিসিয়াল ওয়ারেন্টি",
-    bannerBadgeEn: "Official Gear",
+    bannerBadgeEn: "Official gear",
     bannerTitleBn: "ANC ইয়ারবাডস, স্মার্টওয়াচ ও মেকানিক্যাল কীবোর্ড",
-    bannerTitleEn: "ANC Earbuds, AMOLED Watches & Pro Keyboards",
+    bannerTitleEn: "ANC earbuds, AMOLED watches & mechanical keyboards",
     bannerSubBn: "ইনট্যাক্ট সিলড বক্স ও ৬–১২ মাসের রিপ্লেসমেন্ট ওয়ারেন্টি",
-    bannerSubEn: "Factory-sealed devices with verified warranty",
-    cartText: "৳ ৫,৯৪০",
+    bannerSubEn: "Factory-sealed devices with serial warranty",
+    cartText: "৳৫,৯৪০",
     products: [
       {
         name: "SonicPro 48dB ANC বাডস",
-        price: "৳ ২,৪৯০",
+        price: "৳২,৪৯০",
         img: "/images/store/tech-earbuds.jpg",
       },
       {
         name: "ApexFit AMOLED ওয়াচ",
-        price: "৳ ৩,৪৫০",
+        price: "৳৩,৪৫০",
         img: "/images/store/tech-smartwatch.jpg",
       },
       {
         name: "K75 মেকানিক্যাল কীবোর্ড",
-        price: "৳ ৪,৬৯০",
+        price: "৳৪,৬৯০",
         img: "/images/store/tech-keyboard.jpg",
       },
     ],
   },
   supershop: {
     tabBn: "সুপার শপ",
-    tabEn: "Super Shop",
+    tabEn: "Super shop",
     storeNameBn: "বাণিজ্য সুপার মার্ট",
     storeNameEn: "Banijjo Super Mart",
-    announcementBn: "৬০ মিনিটে হোম ডেলিভারি • ১৫০০+ টাকায় ডেলিভারি ফ্রি",
-    announcementEn: "60-Min Rapid Delivery • Free Shipping over BDT 1,500",
+    announcementBn: "৬০ মিনিটে হোম ডেলিভারি · ৳১,৫০০+ অর্ডারে ডেলিভারি ফ্রি",
+    announcementEn: "60-min local dispatch · Free delivery over ৳1,500",
     bannerImage: "/images/store/supershop-banner.jpg",
     bannerBadgeBn: "৬০ মিনিটে ডেলিভারি",
-    bannerBadgeEn: "60-Min Express",
+    bannerBadgeEn: "60-min express",
     bannerTitleBn: "মাসের পুরো বাজার, তাজা ফলমূল ও প্রতিদিনের পণ্য",
-    bannerTitleEn: "Monthly Bazar, Fresh Produce & Daily Essentials",
+    bannerTitleEn: "Monthly bazar, fresh produce & daily essentials",
     bannerSubBn: "খুচরা বাজারের চেয়েও কম দামে সরাসরি আপনার দরজায়",
     bannerSubEn: "Below-MRP family bundles delivered to your kitchen",
-    cartText: "৳ ২,৬৫০",
+    cartText: "৳২,৬৫০",
     products: [
       {
-        name: "মাসিক ফ্যামিলি বাজার বক্স",
-        price: "৳ ২,৬৫০",
+        name: "মাসিক ফ্যামিলি বাজার কম্বো",
+        price: "৳২,৬৫০",
         img: "/images/store/supershop-basket.jpg",
       },
       {
         name: "তাজা ফ্রুট বাস্কেট (৪ কেজি)",
-        price: "৳ ১,৩৮০",
+        price: "৳১,৩৮০",
         img: "/images/store/supershop-fruits.jpg",
       },
       {
         name: "কলম্বিয়ান অ্যারাবিকা কফি",
-        price: "৳ ৮৫০",
+        price: "৳৮৫০",
         img: "/images/store/supershop-beverages.jpg",
       },
     ],
@@ -257,30 +260,30 @@ const HERO_PRESET_SHOWCASE: Record<
     tabEn: "Appliances",
     storeNameBn: "বাণিজ্য হোম অ্যান্ড লিভিং",
     storeNameEn: "Banijjo Home & Living",
-    announcementBn: "২ বছরের অফিসিয়াল সার্ভিস ওয়ারেন্টি • সারাদেশে COD",
-    announcementEn: "2-Year Official Warranty • Safe Nationwide COD",
+    announcementBn: "২ বছরের অফিসিয়াল সার্ভিস ওয়ারেন্টি · সারাদেশে COD",
+    announcementEn: "2-year official warranty · Nationwide COD",
     bannerImage: "/images/store/home-appliances-banner.jpg",
     bannerBadgeBn: "স্মার্ট হোম গিয়ার",
-    bannerBadgeEn: "2-Year Warranty",
+    bannerBadgeEn: "2-year warranty",
     bannerTitleBn: "বারিস্তা এসপ্রেসো মেকার, কপার ব্লেন্ডার ও হোম লাইটিং",
-    bannerTitleEn: "Espresso Machines, Copper Blenders & Home Gear",
+    bannerTitleEn: "Espresso machines, copper blenders & home gear",
     bannerSubBn: "ফুড-গ্রেড স্টেইনলেস বডি ও ডাবল-বক্স নিরাপদ ডেলিভারি",
-    bannerSubEn: "Food-grade 304 steel & foam-armored courier safety",
-    cartText: "৳ ৪,২৯০",
+    bannerSubEn: "Food-grade 304 steel & foam-cushioned courier packing",
+    cartText: "৳৪,২৯০",
     products: [
       {
         name: "২০-বার এসপ্রেসো মেকার",
-        price: "৳ ১১,৯০০",
+        price: "৳১১,৯০০",
         img: "/images/store/appliance-coffee.jpg",
       },
       {
         name: "1200W কপার ব্লেন্ডার",
-        price: "৳ ৪,২৯০",
+        price: "৳৪,২৯০",
         img: "/images/store/appliance-blender.jpg",
       },
       {
         name: "ডাবল-ওয়াল স্মার্ট কেটলি",
-        price: "৳ ১,৬৯০",
+        price: "৳১,৬৯০",
         img: "/images/store/appliance-kettle.jpg",
       },
     ],
@@ -292,14 +295,14 @@ const FOUNDER_STORIES = [
     avatar: "/images/store/avatar-male-1.jpg",
     nameBn: "মাহমুদুল হাসান",
     nameEn: "Mahmudul Hasan",
-    roleBn: "ফাউন্ডার, অর্গানিক ফুড D2C ব্র্যান্ড • ঢাকা",
-    roleEn: "Founder, Organic Food D2C Brand • Dhaka",
+    roleBn: "ফাউন্ডার, অর্গানিক ফুড D2C ব্র্যান্ড · ঢাকা",
+    roleEn: "Founder, Organic Food D2C Brand · Dhaka",
     quoteBn:
-      "আগে ফেসবুক অ্যাডে হাজার টাকা খরচ করেও স্লো ওয়ার্ডপ্রেস সাইটের কারণে অর্ধেক ক্রেতাই ফিরে যেতেন। বাণিজ্য স্টুডিওতে সুইচ করার পর সাইট ০.৮ সেকেন্ডে ওপেন হয় এবং ১৫-সেকেন্ডের COD ফ্লোতে আমাদের ডেইলি কনফার্মড অর্ডার ২.৩ গুণ বেড়েছে!",
+      "আগে ফেসবুক অ্যাডে হাজার টাকা খরচ করেও স্লো ওয়ার্ডপ্রেস সাইটের কারণে অর্ধেক ক্রেতাই ফিরে যেতেন। বাণিজ্য স্টুডিওতে সুইচ করার পর সাইট ০.৮ সেকেন্ডে ওপেন হয় এবং ১৫-সেকেন্ডের COD ফ্লোতে আমাদের ডেইলি কনফার্মড অর্ডার ২.৩ গুণ বেড়েছে।",
     quoteEn:
       "Sluggish WordPress pages were burning half our Meta ad budget. Moving to Banijjo Studio dropped load times under 0.8s and lifted our daily confirmed COD orders by 2.3x within the first month.",
     metricBn: "২.৩x অ্যাড কনভার্সন গ্রোথ",
-    metricEn: "2.3x Ad Conversion Lift",
+    metricEn: "2.3x ad conversion lift",
   },
   {
     avatar: "/images/store/avatar-female-1.jpg",
@@ -308,24 +311,24 @@ const FOUNDER_STORIES = [
     roleBn: "ক্রিয়েটিভ ডিরেক্টর, ক্লোদিং ও পাঞ্জাবি লেবেল",
     roleEn: "Creative Director, Apparel & Modest Label",
     quoteBn:
-      "ঈদের মেগা ড্রপে আগে সাইজ ওভারসেল হয়ে কাস্টমারদের কাছে সরি বলতে হতো। এখন শেষ পিস বিক্রি হওয়ামাত্র অটো-লক হয়ে যায়, আর কোনো ডেভেলপার ছাড়াই আমি নিজেই রাত ১২টায় নতুন কালেকশন লাইভ করে দিতে পারি!",
+      "ঈদের মেগা ড্রপে আগে সাইজ ওভারসেল হয়ে কাস্টমারদের কাছে সরি বলতে হতো। এখন শেষ পিস বিক্রি হওয়ামাত্র অটো-লক হয়ে যায়, আর কোনো ডেভেলপার ছাড়াই আমি নিজেই রাত ১২টায় নতুন কালেকশন লাইভ করে দিতে পারি।",
     quoteEn:
       "Festive drops used to mean chaotic size oversells. Now our final piece locks automatically at checkout, and I launch midnight collection drops myself without waiting on developers.",
     metricBn: "০% ফ্ল্যাশ-সেল ওভারসেল",
-    metricEn: "0% Drop Oversells",
+    metricEn: "0% drop oversells",
   },
   {
     avatar: "/images/store/avatar-female-3.jpg",
     nameBn: "নুসরাত জাহান",
     nameEn: "Nusrat Jahan",
-    roleBn: "কো-ফাউন্ডার, স্কিনকেয়ার স্টুডিও • চট্টগ্রাম",
-    roleEn: "Co-Founder, Skincare Studio • Chattogram",
+    roleBn: "কো-ফাউন্ডার, স্কিনকেয়ার স্টুডিও · চট্টগ্রাম",
+    roleEn: "Co-Founder, Skincare Studio · Chattogram",
     quoteBn:
       "মাসে শত শত পার্সেল কুরিয়ারে যাওয়ার পর আসল প্রফিট মিলাতে হিমশিম খেতাম। বাণিজ্য স্টুডিওর ড্যাশবোর্ডে হাতে আসা Paid ক্যাশ আর কুরিয়ারে বকেয়া COD একদম আলাদা দেখায়—যা আমাদের পুরো বিজনেস স্কেলিং সহজ করে দিয়েছে।",
     quoteEn:
-      "Reconciling hundreds of weekly Steadfast parcels used to be a blind spot. Seeing Paid Cash vs. Pending Courier COD side-by-side gave us total financial control to scale faster.",
+      "Reconciling hundreds of weekly Steadfast parcels used to be a blind spot. Seeing Paid Cash vs. Pending Courier COD side-by-side gave us clear financial control to scale.",
     metricBn: "১০০% কুরিয়ার ক্যাশফ্লো ক্লিয়ারিটি",
-    metricEn: "100% COD Cash Clarity",
+    metricEn: "Clear COD cashflow",
   },
 ];
 
@@ -348,6 +351,9 @@ export default function BanijjoMarketingPage() {
   const [demoModalTarget, setDemoModalTarget] = useState<string | null>(null);
 
   const dropdownRef = useRef<HTMLDivElement>(null);
+  const [feedbackModalOpen, setFeedbackModalOpen] = useState(false);
+  const [copiedPresetLink, setCopiedPresetLink] = useState<string | null>(null);
+  const router = useRouter();
 
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -366,6 +372,7 @@ export default function BanijjoMarketingPage() {
       if (e.key === "Escape") {
         setLiveStoreDropdownOpen(false);
         setMobileMenuOpen(false);
+        setFeedbackModalOpen(false);
       }
     };
     document.addEventListener("mousedown", handleClickOutside);
@@ -395,14 +402,25 @@ export default function BanijjoMarketingPage() {
   });
 
   const generalWhatsAppUrl = buildWhatsAppUrl(
-    "Hello Banijjo Studio! I visited your website and would like to see a walkthrough & pricing details for bringing my shop online."
+    "Hello Banijjo Studio, I visited your website and would like to see a walkthrough and pricing details for bringing my shop online."
   );
 
   const launchLiveStorePreset = (preset: PresetCode = "food") => {
     setLiveStoreDropdownOpen(false);
     setMobileMenuOpen(false);
-    setActiveLiveStorePreset(preset);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    router.push(`/live-store/${preset}/`);
+  };
+
+  const copyPresetShareUrl = (preset: PresetCode) => {
+    if (typeof window !== "undefined" && navigator.clipboard) {
+      navigator.clipboard.writeText(
+        `${window.location.origin}/live-store/${preset}/`
+      );
+      setCopiedPresetLink(preset);
+      setTimeout(() => {
+        setCopiedPresetLink((prev) => (prev === preset ? null : prev));
+      }, 2200);
+    }
   };
 
   const handleOpenLiveDemo = (
@@ -532,10 +550,10 @@ export default function BanijjoMarketingPage() {
                   ].map((item) => {
                     const ItemIcon = item.icon;
                     return (
-                      <button
+                      <Link
                         key={item.code}
-                        type="button"
-                        onClick={() => launchLiveStorePreset(item.code)}
+                        href={`/live-store/${item.code}/`}
+                        onClick={() => setLiveStoreDropdownOpen(false)}
                         className="w-full flex items-center justify-between rounded-[6px] px-3 py-2.5 text-left hover:bg-[#FBF6EC] transition group"
                       >
                         <div className="flex items-center gap-2.5">
@@ -552,9 +570,23 @@ export default function BanijjoMarketingPage() {
                           </div>
                         </div>
                         <ArrowRight className="h-3.5 w-3.5 text-[#665C62] group-hover:text-[#650039] transition shrink-0" />
-                      </button>
+                      </Link>
                     );
                   })}
+                  <div className="border-t border-[#DAD1C7] pt-1.5 mt-1">
+                    <Link
+                      href="/live-store/"
+                      onClick={() => setLiveStoreDropdownOpen(false)}
+                      className="w-full flex items-center justify-between rounded-[6px] px-3 py-2 text-xs font-semibold text-[#650039] hover:bg-[#FBF6EC] transition-colors"
+                    >
+                      <span>
+                        {lang === "bn"
+                          ? "সকল ৬টি টেমপ্লেট ও শেয়ারেবল লিংক"
+                          : "All 6 templates & shareable URLs"}
+                      </span>
+                      <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+                    </Link>
+                  </div>
                 </div>
               )}
             </div>
@@ -578,6 +610,12 @@ export default function BanijjoMarketingPage() {
               {lang === "bn" ? "অন্যান্য সার্ভিস" : "Services"}
             </Link>
             <a
+              href="#client-feedback"
+              className="whitespace-nowrap hover:text-[#650039] transition-colors"
+            >
+              {lang === "bn" ? "ফিডব্যাক" : "Feedback"}
+            </a>
+            <a
               href="#faq"
               className="whitespace-nowrap hover:text-[#650039] transition-colors"
             >
@@ -587,13 +625,13 @@ export default function BanijjoMarketingPage() {
 
           {/* Right Controls: Language Toggle + Single Burgundy Primary Action */}
           <div className="flex items-center gap-3 shrink-0">
-            <div className="inline-flex items-center rounded-[6px] border border-[#DAD1C7] bg-[#FBF6EC] p-0.5 text-xs font-semibold shrink-0">
+            <div className="inline-flex items-center rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] p-0.5 text-xs font-medium shrink-0">
               <button
                 type="button"
                 onClick={() => setLang("bn")}
-                className={`rounded-[4px] px-2.5 py-1 whitespace-nowrap transition ${
+                className={`rounded-[6px] px-2.5 py-1 whitespace-nowrap transition-colors duration-150 ${
                   lang === "bn"
-                    ? "bg-white text-[#650039] shadow-2xs font-bold"
+                    ? "bg-white text-[#650039] shadow-2xs font-semibold"
                     : "text-[#665C62] hover:text-[#241C21]"
                 }`}
               >
@@ -602,9 +640,9 @@ export default function BanijjoMarketingPage() {
               <button
                 type="button"
                 onClick={() => setLang("en")}
-                className={`rounded-[4px] px-2.5 py-1 whitespace-nowrap transition ${
+                className={`rounded-[6px] px-2.5 py-1 whitespace-nowrap transition-colors duration-150 ${
                   lang === "en"
-                    ? "bg-white text-[#650039] shadow-2xs font-bold"
+                    ? "bg-white text-[#650039] shadow-2xs font-semibold"
                     : "text-[#665C62] hover:text-[#241C21]"
                 }`}
               >
@@ -614,17 +652,17 @@ export default function BanijjoMarketingPage() {
 
             <a
               href="#order-now"
-              className="hidden sm:inline-flex items-center gap-2 whitespace-nowrap rounded-[6px] bg-[#650039] hover:bg-[#4D002B] px-4.5 sm:px-5 py-2.5 text-xs sm:text-sm font-semibold text-white transition-colors"
+              className="hidden sm:inline-flex items-center gap-2 whitespace-nowrap rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-5 py-2.5 text-xs sm:text-sm font-medium text-white transition-colors duration-150"
             >
               <span>
-                {lang === "bn" ? "ব্র্যান্ড লঞ্চ করুন" : "Launch Your Brand"}
+                {lang === "bn" ? "ব্র্যান্ড লঞ্চ করুন" : "Launch your brand"}
               </span>
             </a>
 
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden rounded-[6px] border border-[#DAD1C7] bg-[#FBF6EC] p-2 text-[#241C21] shrink-0"
+              className="lg:hidden rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] p-2 text-[#241C21] shrink-0"
               aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? (
@@ -707,7 +745,11 @@ export default function BanijjoMarketingPage() {
                 },
                 {
                   href: "/services",
-                  label: lang === "bn" ? "অন্যান্য সার্ভিস" : "Other Services",
+                  label: lang === "bn" ? "অন্যান্য সার্ভিস" : "Other services",
+                },
+                {
+                  href: "#client-feedback",
+                  label: lang === "bn" ? "ক্লায়েন্ট ফিডব্যাক" : "Client feedback",
                 },
                 {
                   href: "#faq",
@@ -757,41 +799,38 @@ export default function BanijjoMarketingPage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
               {/* Left Copy */}
               <ScrollReveal variant="fade-up" className="lg:col-span-7 space-y-5 sm:space-y-6">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#DAD1C7] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#650039] shadow-2xs">
-                  <span className="h-2 w-2 rounded-full bg-[#FF6633]" />
-                  <span>
-                    {lang === "bn"
-                      ? "টপ সেলার ও আধুনিক D2C ব্র্যান্ডের গ্রোথ ইঞ্জিন"
-                      : "The Commerce Engine for Modern D2C Brands & Top Sellers"}
-                  </span>
-                </div>
+                <p className="text-xs font-medium text-[#650039]">
+                  {lang === "bn"
+                    ? "বাংলাদেশি মার্চেন্ট ও D2C ব্র্যান্ডের কমার্স প্ল্যাটফর্ম"
+                    : "Single-brand commerce platform for Bangladesh"}
+                </p>
 
-                <h1 className="brand-display text-[26px] sm:text-[34px] lg:text-[36px] xl:text-[38px] font-bold text-[#650039]">
+                <h1 className="brand-display text-[28px] sm:text-[36px] lg:text-[40px] font-semibold leading-[1.18] text-[#650039]">
                   {lang === "bn" ? (
                     <>
                       <span className="block">শুধু পেজে আটকে থাকবেন না</span>
                       <span className="block text-[#241C21]">
-                        গড়ুন নিজের ফ্ল্যাগশিপ ব্র্যান্ড।
+                        গড়ুন নিজের ফ্ল্যাগশিপ ব্র্যান্ড
                       </span>
                     </>
                   ) : (
                     <>
                       <span className="block">Outgrow the inbox</span>
                       <span className="block text-[#241C21]">
-                        Scale a flagship brand you own.
+                        Scale a flagship brand you own
                       </span>
                     </>
                   )}
                 </h1>
 
-                <p className="text-[15px] sm:text-[17px] text-[#665C62] leading-[1.72] max-w-xl">
+                <p className="text-base sm:text-lg text-[#665C62] leading-relaxed max-w-xl">
                   {lang === "bn"
-                    ? "স্লো ওয়ার্ডপ্রেসে অ্যাডের বাজেট নষ্ট করা কিংবা প্রতি মাসে ডলারে Shopify ভাড়া দেওয়ার দিন শেষ। ‘বাণিজ্য স্টুডিও’ দিচ্ছে ০.৮ সেকেন্ডে ওপেন হওয়া স্টোরফ্রন্ট, ১৫ সেকেন্ডে দ্রুত COD চেকআউট এবং কুরিয়ার ক্যাশফ্লো ড্যাশবোর্ড, আজীবন ০% কমিশনে।"
-                    : "Stop burning Meta and TikTok ad spend on sluggish WordPress plugins or recurring USD subscriptions. Banijjo Studio gives you a sub-second Next.js 15 storefront, 15-second COD checkout, and crystal-clear courier cashflow tracking with 0% commission forever."}
+                    ? "স্লো ওয়ার্ডপ্রেসে অ্যাডের বাজেট নষ্ট করা কিংবা প্রতি মাসে ডলারে Shopify ভাড়া দেওয়ার দিন শেষ। ‘বাণিজ্য স্টুডিও’ দিচ্ছে ০.৮ সেকেন্ডে ওপেন হওয়া স্টোরফ্রন্ট, ১৫ সেকেন্ডে COD চেকআউট এবং কুরিয়ার ক্যাশফ্লো ড্যাশবোর্ড—আজীবন ০% কমিশনে।"
+                    : "Stop losing Meta and TikTok ad spend to slow WordPress plugins or recurring USD subscriptions. Banijjo Studio gives you a sub-second Next.js 15 storefront, 15-second COD checkout, and courier cashflow ledger with 0% commission."}
                 </p>
 
                 {/* Primary & Secondary Actions */}
-                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
                   <button
                     type="button"
                     onClick={() =>
@@ -801,81 +840,61 @@ export default function BanijjoMarketingPage() {
                         heroPreset
                       )
                     }
-                    className="inline-flex items-center justify-center gap-2.5 rounded-[6px] bg-[#650039] hover:bg-[#4D002B] px-6 sm:px-7 py-3.5 sm:py-4 text-sm sm:text-base font-semibold text-white transition-all"
+                    className="inline-flex h-12 items-center justify-center gap-2 rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-6 text-sm sm:text-base font-medium text-white transition-colors duration-150"
                   >
-                    <MonitorPlay className="h-5 w-5" />
+                    <MonitorPlay className="h-4 w-4 shrink-0" strokeWidth={1.75} />
                     <span>
                       {lang === "bn"
                         ? "লাইভ ডেমো স্টোর দেখুন"
-                        : "Explore Live Demo Store"}
+                        : "Explore live demo store"}
                     </span>
-                    <ArrowRight className="h-4 w-4" />
+                    <ArrowRight className="h-4 w-4 shrink-0" strokeWidth={1.75} />
                   </button>
 
                   <a
                     href="#pricing"
-                    className="inline-flex items-center justify-center gap-2 rounded-[6px] border border-[#DAD1C7] bg-white hover:border-[#650039] px-6 py-3.5 sm:py-4 text-sm sm:text-base font-semibold text-[#241C21] transition-all"
+                    className="inline-flex h-12 items-center justify-center gap-2 rounded-[8px] border border-[#DAD1C7] bg-white hover:border-[#650039] px-6 text-sm sm:text-base font-medium text-[#241C21] transition-colors duration-150"
                   >
                     <span>
                       {lang === "bn"
                         ? "গ্রোথ প্ল্যান ও প্রাইসিং"
-                        : "Explore Growth Plans"}
+                        : "View pricing plans"}
                     </span>
                   </a>
                 </div>
 
-                {/* Merchant Trust Strip */}
-                <div className="pt-5 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 border-t border-[#DAD1C7]">
-                  <div className="flex items-center gap-3">
-                    <div className="flex -space-x-2">
-                      {[
-                        "/images/store/avatar-female-1.jpg",
-                        "/images/store/avatar-male-1.jpg",
-                        "/images/store/avatar-female-2.jpg",
-                        "/images/store/avatar-male-2.jpg",
-                      ].map((src, idx) => (
-                        <img
-                          key={src}
-                          src={src}
-                          alt={`Founder ${idx + 1}`}
-                          className="h-9 w-9 rounded-full object-cover ring-2 ring-[#FBF6EC]"
-                        />
-                      ))}
-                    </div>
-                    <div>
-                      <div className="flex items-center gap-1">
-                        {[...Array(5)].map((_, i) => (
-                          <Star
-                            key={i}
-                            className="h-3.5 w-3.5 fill-[#FF6633] text-[#FF6633]"
-                          />
-                        ))}
-                        <span className="ml-1 text-xs font-bold text-[#241C21] tabular-nums">
-                          4.9/5
-                        </span>
-                      </div>
-                      <p className="text-xs text-[#665C62]">
-                        {lang === "bn"
-                          ? "স্কেলিং ফাউন্ডার ও টপ সেলারদের প্রথম পছন্দ"
-                          : "Trusted by high-growth Bangladeshi brands"}
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="hidden sm:block h-8 w-px bg-[#DAD1C7]" />
-
-                  <div className="flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs font-semibold text-[#241C21]">
+                {/* Calm Verifiable Terms & Live Deployments */}
+                <div className="pt-5 space-y-2.5 border-t border-[#DAD1C7] text-xs">
+                  <div className="flex flex-wrap items-center gap-x-5 gap-y-1.5 font-medium text-[#241C21]">
                     <span className="inline-flex items-center gap-1.5">
-                      <CheckCircle2 className="h-4 w-4 text-[#146649]" />
-                      {lang === "bn" ? "আজীবন ০% কমিশন" : "0% Sales Commission"}
+                      <CheckCircle2 className="h-4 w-4 text-[#146649]" strokeWidth={1.75} />
+                      {lang === "bn" ? "আজীবন ০% কমিশন" : "0% sales commission"}
                     </span>
                     <span className="inline-flex items-center gap-1.5">
-                      <CheckCircle2 className="h-4 w-4 text-[#146649]" />
+                      <CheckCircle2 className="h-4 w-4 text-[#146649]" strokeWidth={1.75} />
                       {lang === "bn"
                         ? "৭২ ঘণ্টায় লঞ্চ রেডি"
-                        : "Launch Ready in 72h"}
+                        : "Ready in 72 hours"}
+                    </span>
+                    <span className="inline-flex items-center gap-1.5">
+                      <CheckCircle2 className="h-4 w-4 text-[#146649]" strokeWidth={1.75} />
+                      {lang === "bn"
+                        ? "নিজস্ব ডোমেইন ও PostgreSQL 17"
+                        : "Own domain & PostgreSQL 17"}
                     </span>
                   </div>
+
+                  <p className="text-[#665C62]">
+                    <span>
+                      {lang === "bn" ? "লাইভ প্রজেক্ট: " : "Live deployments: "}
+                    </span>
+                    <a
+                      href="#our-work"
+                      className="font-medium text-[#241C21] underline decoration-[#DAD1C7] underline-offset-4 hover:text-[#650039] hover:decoration-[#650039] transition-colors duration-150"
+                    >
+                      nexaamartbd.com · thelegalmax.com · foliobd.com →
+                    </a>
+                  </p>
                 </div>
               </ScrollReveal>
 
@@ -885,9 +904,9 @@ export default function BanijjoMarketingPage() {
                 delay={120}
                 className="lg:col-span-5"
               >
-                <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-3.5 sm:p-4 shadow-soft-xl">
+                <div className="rounded-[16px] border border-[#DAD1C7] bg-white p-4 shadow-soft-xl">
                   {/* 6-Preset Switcher (Clean 3x2 Compact Grid) */}
-                  <div className="grid grid-cols-3 gap-1 rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-1 mb-3">
+                  <div className="grid grid-cols-3 gap-1 rounded-[10px] bg-[#FBF6EC] border border-[#DAD1C7] p-1 mb-3">
                     {(
                       [
                         "food",
@@ -904,9 +923,9 @@ export default function BanijjoMarketingPage() {
                           key={code}
                           type="button"
                           onClick={() => setHeroPreset(code)}
-                          className={`rounded-[6px] px-2 py-1.5 text-[11px] font-semibold truncate transition-all ${
+                          className={`rounded-[8px] px-2 py-1.5 text-[11px] font-medium truncate transition-colors duration-150 ${
                             active
-                              ? "bg-[#650039] text-white shadow-2xs"
+                              ? "bg-[#650039] text-white font-semibold"
                               : "text-[#665C62] hover:text-[#241C21] hover:bg-white/70"
                           }`}
                         >
@@ -921,7 +940,7 @@ export default function BanijjoMarketingPage() {
                   {/* Mini Storefront Preview */}
                   <div
                     key={heroPreset}
-                    className="rounded-[8px] border border-[#DAD1C7] overflow-hidden bg-[#FBF6EC] animate-panel-reveal"
+                    className="rounded-[12px] border border-[#DAD1C7] overflow-hidden bg-[#FBF6EC] animate-panel-reveal"
                   >
                     <div className="bg-[#241C21] px-3.5 py-2 flex items-center justify-between text-[11px] text-white">
                       <div className="flex items-center gap-2 truncate">
@@ -935,16 +954,16 @@ export default function BanijjoMarketingPage() {
                       <button
                         type="button"
                         onClick={() => launchLiveStorePreset(heroPreset)}
-                        className="inline-flex items-center gap-1 rounded-[4px] bg-white/15 hover:bg-[#FF6633] hover:text-[#241C21] px-2 py-0.5 text-[10px] font-semibold text-white transition shrink-0"
+                        className="inline-flex items-center gap-1 rounded-[6px] bg-white/15 hover:bg-[#FF6633] hover:text-[#241C21] px-2 py-0.5 text-[10px] font-medium text-white transition-colors duration-150 shrink-0"
                       >
                         <span>
-                          {lang === "bn" ? "লাইভ প্রিভিউ" : "Open Live"}
+                          {lang === "bn" ? "লাইভ প্রিভিউ" : "Open live"}
                         </span>
-                        <ExternalLink className="h-2.5 w-2.5" />
+                        <ExternalLink className="h-2.5 w-2.5" strokeWidth={1.75} />
                       </button>
                     </div>
 
-                    <div className="bg-white border-b border-[#DAD1C7] px-3 py-1 text-[10px] font-medium text-[#665C62] text-center">
+                    <div className="bg-white border-b border-[#DAD1C7] px-3 py-1 text-[10px] font-medium text-[#665C62] text-center tabular-nums">
                       {lang === "bn"
                         ? currentHeroShowcase.announcementBn
                         : currentHeroShowcase.announcementEn}
@@ -955,21 +974,21 @@ export default function BanijjoMarketingPage() {
                         <img
                           src="/banijjo-favicon.png"
                           alt="Banijjo Symbol"
-                          className="h-6 w-6 rounded-[4px] object-contain border border-[#DAD1C7]"
+                          className="h-6 w-6 rounded-[6px] object-contain border border-[#DAD1C7]"
                         />
-                        <span className="text-xs font-bold text-[#241C21]">
+                        <span className="text-xs font-semibold text-[#241C21]">
                           {lang === "bn"
                             ? currentHeroShowcase.storeNameBn
                             : currentHeroShowcase.storeNameEn}
                         </span>
                       </div>
-                      <span className="rounded-[4px] bg-[#650039] px-2.5 py-1 text-[10px] font-semibold text-white">
-                        {lang === "bn" ? "কার্ট" : "Cart"} •{" "}
+                      <span className="rounded-[6px] bg-[#650039] px-2.5 py-1 text-[10px] font-medium text-white">
+                        {lang === "bn" ? "কার্ট" : "Cart"} ·{" "}
                         {currentHeroShowcase.cartText}
                       </span>
                     </div>
 
-                    <div className="p-3.5 space-y-3">
+                    <div className="p-3 space-y-3">
                       <div className="relative rounded-[8px] overflow-hidden p-4 text-white min-h-[108px] flex flex-col justify-end">
                         <img
                           src={currentHeroShowcase.bannerImage}
@@ -978,12 +997,12 @@ export default function BanijjoMarketingPage() {
                         />
                         <div className="absolute inset-0 bg-gradient-to-r from-[#241C21]/90 via-[#241C21]/70 to-[#241C21]/30" />
                         <div className="relative z-10">
-                          <span className="inline-block rounded-[4px] bg-[#FF6633] px-2 py-0.5 text-[10px] font-bold text-[#241C21]">
+                          <span className="inline-block rounded-[6px] bg-[#FF6633] px-2 py-0.5 text-[10px] font-semibold text-[#241C21]">
                             {lang === "bn"
                               ? currentHeroShowcase.bannerBadgeBn
                               : currentHeroShowcase.bannerBadgeEn}
                           </span>
-                          <div className="text-sm font-bold mt-1.5 leading-snug">
+                          <div className="text-sm font-semibold mt-1.5 leading-snug">
                             {lang === "bn"
                               ? currentHeroShowcase.bannerTitleBn
                               : currentHeroShowcase.bannerTitleEn}
@@ -996,29 +1015,29 @@ export default function BanijjoMarketingPage() {
                         </div>
                       </div>
 
-                      <div className="grid grid-cols-3 gap-2.5 tabular-nums">
+                      <div className="grid grid-cols-3 gap-2 tabular-nums">
                         {currentHeroShowcase.products.map((p) => (
                           <div
                             key={p.name}
                             onClick={() => launchLiveStorePreset(heroPreset)}
-                            className="cursor-pointer group rounded-[6px] border border-[#DAD1C7] bg-white overflow-hidden transition hover:border-[#650039]"
+                            className="cursor-pointer group rounded-[8px] border border-[#DAD1C7] bg-white overflow-hidden transition-colors duration-150 hover:border-[#650039]"
                           >
                             <div className="h-20 w-full overflow-hidden bg-[#FBF6EC]">
                               <img
                                 src={p.img}
                                 alt={p.name}
-                                className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                                className="h-full w-full object-cover"
                               />
                             </div>
                             <div className="p-2">
-                              <div className="text-[10px] font-semibold text-[#241C21] line-clamp-1">
+                              <div className="text-[10px] font-medium text-[#241C21] line-clamp-1">
                                 {p.name}
                               </div>
                               <div className="flex items-center justify-between mt-1">
-                                <span className="text-[11px] font-bold text-[#650039]">
+                                <span className="text-[11px] font-semibold text-[#650039]">
                                   {p.price}
                                 </span>
-                                <span className="text-[9px] font-semibold text-[#665C62] group-hover:text-[#650039]">
+                                <span className="text-[9px] font-medium text-[#665C62] group-hover:text-[#650039]">
                                   অর্ডার →
                                 </span>
                               </div>
@@ -1032,14 +1051,14 @@ export default function BanijjoMarketingPage() {
                   <button
                     type="button"
                     onClick={() => launchLiveStorePreset(heroPreset)}
-                    className="mt-3 w-full inline-flex items-center justify-between rounded-[6px] bg-[#FBF6EC] hover:bg-[#F6EBF1] border border-[#DAD1C7] hover:border-[#650039] px-4 py-3 text-xs font-semibold text-[#241C21] hover:text-[#650039] transition"
+                    className="mt-3 w-full inline-flex items-center justify-between rounded-[8px] bg-[#FBF6EC] hover:bg-[#F6EBF1] border border-[#DAD1C7] hover:border-[#650039] px-4 py-3 text-xs font-medium text-[#241C21] hover:text-[#650039] transition-colors duration-150"
                   >
                     <span>
                       {lang === "bn"
                         ? `লাইভ “${currentHeroShowcase.tabBn}” স্টোরে অর্ডার টেস্ট করুন`
                         : `Launch live ${currentHeroShowcase.tabEn} demo store`}
                     </span>
-                    <ArrowRight className="h-4 w-4 text-[#650039] shrink-0" />
+                    <ArrowRight className="h-4 w-4 text-[#650039] shrink-0" strokeWidth={1.75} />
                   </button>
                 </div>
               </ScrollReveal>
@@ -1057,12 +1076,12 @@ export default function BanijjoMarketingPage() {
               variant="fade-up"
               className="max-w-2xl mx-auto text-center mb-14"
             >
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#650039]">
+              <p className="text-xs font-medium text-[#650039]">
                 {lang === "bn"
-                  ? "জিরো টেক-হেডেক লঞ্চ"
-                  : "Zero-Friction Turnkey Launch"}
+                  ? "সহজ ৩-ধাপে লঞ্চ"
+                  : "Three-step launch"}
               </p>
-              <h2 className="brand-title mt-3 text-2xl sm:text-[40px] sm:leading-[48px] font-bold text-[#241C21]">
+              <h2 className="brand-title mt-2.5 text-2xl sm:text-4xl font-semibold text-[#241C21] leading-tight">
                 {lang === "bn"
                   ? "মাত্র ৭২ ঘণ্টায় সাধারণ পেজ থেকে ফ্ল্যাগশিপ ব্র্যান্ড"
                   : "From social page to flagship D2C brand in 72 hours"}
@@ -1073,17 +1092,17 @@ export default function BanijjoMarketingPage() {
               {[
                 {
                   step: "01",
-                  titleBn: "আপনার নিশের উইনিং থিম বেছে নিন",
-                  titleEn: "Pick your winning niche preset",
+                  titleBn: "আপনার নিশের থিম বেছে নিন",
+                  titleEn: "Pick your niche storefront",
                   descBn:
-                    "আইটি ও গ্যাজেট, সুপার শপ, অর্গানিক ফুড, ফ্যাশন কিংবা স্কিনকেয়ার—কনভার্সন-টেস্টেড ৬টি প্রিমিয়াম স্টোরফ্রন্ট থেকে আপনার ব্র্যান্ডের স্টাইলটি সিলেক্ট করুন।",
+                    "আইটি ও গ্যাজেট, সুপার শপ, অর্গানিক ফুড, ফ্যাশন কিংবা স্কিনকেয়ার—কনভার্সন-টেস্টেড ৬টি স্টোরফ্রন্ট থেকে আপনার ব্র্যান্ডের স্টাইলটি সিলেক্ট করুন।",
                   descEn:
-                    "Choose from 6 high-converting storefronts — IT & Gadgets, Super Shop, Organic Food, Apparel, Clean Beauty, or Home Appliances.",
+                    "Choose from 6 storefronts — IT & Gadgets, Super Shop, Organic Food, Apparel, Clean Beauty, or Home Appliances.",
                 },
                 {
                   step: "02",
-                  titleBn: "কুরিয়ার, পেমেন্ট ও CAPI অটো-সেটআপ",
-                  titleEn: "Plug in couriers, payments & CAPI",
+                  titleBn: "কুরিয়ার, পেমেন্ট ও CAPI সেটআপ",
+                  titleEn: "Connect couriers, payments & CAPI",
                   descBn:
                     "আপনার কাস্টম ডোমেইন, ব্র্যান্ড কালার, Steadfast/Pathao কুরিয়ার, bKash/SSLCommerz এবং Meta Server CAPI আমরাই রেডি করে দেই।",
                   descEn:
@@ -1091,28 +1110,28 @@ export default function BanijjoMarketingPage() {
                 },
                 {
                   step: "03",
-                  titleBn: "অ্যাড চালান, স্কেল করুন — ১০০% প্রফিট রাখুন",
+                  titleBn: "অ্যাড চালান, ১০০% প্রফিট নিজের রাখুন",
                   titleEn: "Scale orders & keep 100% of every sale",
                   descBn:
-                    "হাজারো অর্ডার অটো-পাইলটে রিসিভ করুন, কুরিয়ার ক্যাশফ্লো ট্র্যাক করুন এবং ডেভেলপার ছাড়াই নতুন ক্যাম্পেইন লাইভ করুন—০% কমিশনে।",
+                    "সারাদিন অর্ডার রিসিভ করুন, কুরিয়ার ক্যাশফ্লো ট্র্যাক করুন এবং ডেভেলপার ছাড়াই নতুন ক্যাম্পেইন লাইভ করুন—০% কমিশনে।",
                   descEn:
-                    "Capture orders 24/7, monitor real collected COD cash, and drop new campaigns anytime without paying a single taka in monthly commissions.",
+                    "Capture orders around the clock, monitor collected COD cash, and launch new campaigns without paying monthly commissions.",
                 },
               ].map((item, idx) => (
                 <ScrollReveal
                   key={item.step}
                   variant="fade-up"
                   delay={idx * 100}
-                  className="rounded-[12px] border border-[#DAD1C7] bg-white p-7 sm:p-8 shadow-soft-md flex flex-col justify-between"
+                  className="rounded-[12px] border border-[#DAD1C7] bg-white p-6 sm:p-8 flex flex-col justify-between"
                 >
                   <div>
-                    <span className="inline-flex h-9 w-9 items-center justify-center rounded-[6px] bg-[#650039] text-xs font-bold text-white tabular-nums">
+                    <span className="inline-flex h-8 w-8 items-center justify-center rounded-[6px] bg-[#650039] text-xs font-semibold text-white tabular-nums">
                       {item.step}
                     </span>
-                    <h3 className="mt-5 text-lg sm:text-xl font-bold text-[#241C21]">
+                    <h3 className="mt-5 text-lg font-semibold text-[#241C21]">
                       {lang === "bn" ? item.titleBn : item.titleEn}
                     </h3>
-                    <p className="mt-2.5 text-sm text-[#665C62] leading-relaxed">
+                    <p className="mt-2 text-sm text-[#665C62] leading-relaxed">
                       {lang === "bn" ? item.descBn : item.descEn}
                     </p>
                   </div>
@@ -1121,9 +1140,6 @@ export default function BanijjoMarketingPage() {
             </div>
           </div>
         </section>
-
-        {/* 4. SHOP PARTNER ASSISTANT BOT SECTION */}
-        
 
         {/* 5. INSIDE BANIJJO STUDIO — 4-SCREEN WORKSPACE & STOREFRONT TOUR */}
         <BanijjoRealUiShowcase
@@ -1147,18 +1163,18 @@ export default function BanijjoMarketingPage() {
               variant="fade-up"
               className="max-w-3xl mx-auto text-center mb-12 sm:mb-16"
             >
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#650039]">
-                {lang === "bn" ? "৮টি পাওয়ারহাউজ মডিউল" : "8 Powerhouse Capabilities"}
+              <p className="text-xs font-medium text-[#650039]">
+                {lang === "bn" ? "৮টি কোর প্ল্যাটফর্ম মডিউল" : "8 core platform modules"}
               </p>
-              <h2 className="brand-title mt-3 text-2xl sm:text-[40px] sm:leading-[48px] font-bold text-[#241C21]">
+              <h2 className="brand-title mt-2.5 text-2xl sm:text-4xl font-semibold text-[#241C21] leading-tight">
                 {lang === "bn"
-                  ? "টপ ১% ব্র্যান্ডের মতো স্কেল করার কমপ্লিট ইঞ্জিন"
-                  : "Engineered to outperform ordinary online stores"}
+                  ? "ডেইলি অর্ডার স্কেল করার কমপ্লিট কমার্স ইঞ্জিন"
+                  : "Built to handle daily ad traffic, stock locks, and COD"}
               </h2>
               <p className="mt-3 text-sm sm:text-base text-[#665C62] leading-relaxed">
                 {lang === "bn"
                   ? "ডেইলি ২০টি অর্ডার থেকে ২,০০০ অর্ডারে যাওয়ার পথে যেসব টেকনিক্যাল বাধার মুখে সেলাররা পড়েন—তার প্রতিটি সমাধান ভেতরে বিল্ট-ইন।"
-                  : "Explore how every layer of Banijjo Studio protects your ad spend, locks stock during viral drops, and clarifies your daily cashflow."}
+                  : "Every layer of Banijjo Studio protects your ad spend, locks stock during campaign drops, and clarifies your daily cashflow."}
               </p>
             </ScrollReveal>
 
@@ -1176,30 +1192,29 @@ export default function BanijjoMarketingPage() {
                       key={pillar.id}
                       type="button"
                       onClick={() => setActivePillarId(pillar.id)}
-                      className={`shrink-0 lg:w-full text-left rounded-[8px] px-4 py-3.5 transition-all border flex items-center justify-between gap-3 ${
+                      className={`shrink-0 lg:w-full text-left rounded-[8px] px-4 py-3.5 transition-colors duration-150 border flex items-center justify-between gap-3 ${
                         isActive
-                          ? "bg-[#650039] border-[#650039] text-white shadow-sm"
+                          ? "bg-[#650039] border-[#650039] text-white"
                           : "bg-[#FBF6EC] border-[#DAD1C7] text-[#241C21] hover:bg-white hover:border-[#650039]"
                       }`}
                     >
                       <div className="flex items-center gap-3 min-w-0">
                         <span
-                          className={`text-xs font-bold shrink-0 tabular-nums ${
+                          className={`text-xs font-semibold shrink-0 tabular-nums ${
                             isActive ? "text-[#FF6633]" : "text-[#665C62]"
                           }`}
                         >
                           0{idx + 1}
                         </span>
-                        <span className="text-xs sm:text-sm font-semibold truncate">
+                        <span className="text-xs sm:text-sm font-medium truncate">
                           {pillar.badge[lang]}
                         </span>
                       </div>
                       <ArrowRight
-                        className={`hidden lg:block h-4 w-4 shrink-0 transition-transform ${
-                          isActive
-                            ? "text-white translate-x-0.5"
-                            : "text-[#665C62]"
+                        className={`hidden lg:block h-4 w-4 shrink-0 ${
+                          isActive ? "text-white" : "text-[#665C62]"
                         }`}
+                        strokeWidth={1.75}
                       />
                     </button>
                   );
@@ -1219,18 +1234,18 @@ export default function BanijjoMarketingPage() {
                       key={pillar.id}
                       id={`capability-${pillar.id}`}
                       role="tabpanel"
-                      className={`rounded-[12px] border border-[#DAD1C7] bg-[#FBF6EC] p-6 sm:p-10 space-y-7 ${
+                      className={`rounded-[16px] border border-[#DAD1C7] bg-[#FBF6EC] p-6 sm:p-8 space-y-6 ${
                         isCurrent ? "block animate-panel-reveal" : "hidden"
                       }`}
                     >
                       <div>
-                        <span className="inline-block rounded-[4px] bg-[#FF6633] px-2.5 py-1 text-xs font-bold text-[#241C21]">
+                        <span className="inline-block rounded-[6px] bg-[#FF6633] px-2.5 py-1 text-xs font-semibold text-[#241C21]">
                           {pillar.badge[lang]}
                         </span>
-                        <h3 className="mt-3 text-xl sm:text-3xl font-bold text-[#241C21] leading-tight">
+                        <h3 className="mt-3 text-xl sm:text-2xl font-semibold text-[#241C21] leading-snug">
                           {pillar.title[lang]}
                         </h3>
-                        <p className="mt-2.5 text-sm sm:text-base text-[#665C62] leading-relaxed">
+                        <p className="mt-2 text-sm sm:text-base text-[#665C62] leading-relaxed">
                           {pillar.subtitle[lang]}
                         </p>
                       </div>
@@ -1243,9 +1258,9 @@ export default function BanijjoMarketingPage() {
                         {pillar.metrics.map((m) => (
                           <div
                             key={m.value}
-                            className="rounded-[8px] bg-white border border-[#DAD1C7] p-3.5 text-center"
+                            className="rounded-[10px] bg-white border border-[#DAD1C7] p-3.5 text-center"
                           >
-                            <div className="text-base sm:text-lg font-bold text-[#650039]">
+                            <div className="text-base sm:text-lg font-semibold text-[#650039]">
                               {m.value}
                             </div>
                             <div className="text-[11px] font-medium text-[#665C62] mt-0.5">
@@ -1261,7 +1276,7 @@ export default function BanijjoMarketingPage() {
                             key={point}
                             className="flex items-start gap-2.5 text-xs sm:text-sm text-[#241C21]"
                           >
-                            <CheckCircle2 className="h-4 w-4 text-[#146649] shrink-0 mt-1" />
+                            <CheckCircle2 className="h-4 w-4 text-[#146649] shrink-0 mt-1" strokeWidth={1.75} />
                             <span>{point}</span>
                           </li>
                         ))}
@@ -1280,21 +1295,21 @@ export default function BanijjoMarketingPage() {
           className="py-20 sm:py-28 bg-[#FBF6EC] border-b border-[#DAD1C7]"
         >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <ScrollReveal variant="fade-up" className="space-y-7 mb-10">
+            <ScrollReveal variant="fade-up" className="space-y-6 mb-10">
               <div className="max-w-3xl">
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#650039]">
+                <p className="text-xs font-medium text-[#650039]">
                   {lang === "bn"
-                    ? "কনভার্সন-টেস্টেড ৬টি ইন্ডাস্ট্রি থিম"
-                    : "6 Conversion-Tested Industry Themes"}
+                    ? "৬টি ইন্ডাস্ট্রি স্টোরফ্রন্ট থিম"
+                    : "6 industry storefront themes"}
                 </p>
-                <h2 className="brand-title mt-3 text-2xl sm:text-[40px] sm:leading-[48px] font-bold text-[#241C21]">
+                <h2 className="brand-title mt-2.5 text-2xl sm:text-4xl font-semibold text-[#241C21] leading-tight">
                   {lang === "bn"
                     ? "দেখলেই ফ্ল্যাগশিপ ব্র্যান্ড মনে হয় — প্রথম ভিজিটেই ক্রেতার আস্থা"
-                    : "Storefronts that make first-time visitors trust and buy"}
+                    : "Storefronts built so first-time visitors trust and order"}
                 </h2>
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-1.5 rounded-[10px] border border-[#DAD1C7] bg-white p-1.5">
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-1.5 rounded-[12px] border border-[#DAD1C7] bg-white p-1.5">
                 {INDUSTRY_PRESETS.map((preset) => {
                   const active = preset.id === activePreset.id;
                   return (
@@ -1302,9 +1317,9 @@ export default function BanijjoMarketingPage() {
                       key={preset.id}
                       type="button"
                       onClick={() => setActivePresetId(preset.id)}
-                      className={`rounded-[6px] px-3 py-2.5 text-xs font-semibold text-center transition-all ${
+                      className={`rounded-[8px] px-3 py-2.5 text-xs font-medium text-center transition-colors duration-150 ${
                         active
-                          ? "bg-[#650039] text-white shadow-2xs"
+                          ? "bg-[#650039] text-white font-semibold"
                           : "text-[#665C62] hover:text-[#241C21] hover:bg-[#FBF6EC]"
                       }`}
                     >
@@ -1335,7 +1350,7 @@ export default function BanijjoMarketingPage() {
                     }
                   >
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-                      <div className="lg:col-span-8 relative min-h-[300px] sm:min-h-[340px] rounded-[12px] overflow-hidden border border-[#DAD1C7] flex items-end p-6 sm:p-10 text-white shadow-soft-md">
+                      <div className="lg:col-span-8 relative min-h-[300px] sm:min-h-[340px] rounded-[16px] overflow-hidden border border-[#DAD1C7] flex items-end p-6 sm:p-10 text-white">
                         <img
                           src={heroBanner.imageUrl}
                           alt={heroBanner.title[lang]}
@@ -1345,10 +1360,10 @@ export default function BanijjoMarketingPage() {
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-[#241C21]/90 via-[#241C21]/45 to-transparent" />
                         <div className="relative z-10 max-w-xl space-y-3">
-                          <span className="inline-block rounded-[4px] bg-[#FF6633] px-3 py-1 text-xs font-bold text-[#241C21]">
+                          <span className="inline-block rounded-[6px] bg-[#FF6633] px-3 py-1 text-xs font-semibold text-[#241C21]">
                             {presetItem.badgeText}
                           </span>
-                          <h3 className="text-2xl sm:text-3xl font-bold leading-tight">
+                          <h3 className="text-2xl sm:text-3xl font-semibold leading-tight">
                             {heroBanner.title[lang]}
                           </h3>
                           <p className="text-xs sm:text-sm text-white/90 leading-relaxed">
@@ -1358,28 +1373,28 @@ export default function BanijjoMarketingPage() {
                       </div>
 
                       {/* Right Info Panel */}
-                      <div className="lg:col-span-4 rounded-[12px] border border-[#DAD1C7] bg-white p-6 sm:p-8 flex flex-col justify-between">
+                      <div className="lg:col-span-4 rounded-[16px] border border-[#DAD1C7] bg-white p-6 sm:p-8 flex flex-col justify-between">
                         <div className="space-y-4">
-                          <span className="text-xs font-semibold uppercase tracking-wider text-[#650039]">
-                            {lang === "bn" ? "যাদের জন্য তৈরি" : "Built For"}
+                          <span className="text-xs font-medium text-[#650039]">
+                            {lang === "bn" ? "যাদের জন্য তৈরি" : "Built for"}
                           </span>
-                          <h4 className="text-xl font-bold text-[#241C21]">
+                          <h4 className="text-xl font-semibold text-[#241C21]">
                             {presetItem.name[lang]}
                           </h4>
                           <p className="text-sm text-[#665C62] leading-relaxed">
                             {presetItem.bestFor[lang]}
                           </p>
                           <div className="pt-2">
-                            <div className="text-xs font-semibold text-[#665C62] mb-2">
+                            <div className="text-xs font-medium text-[#665C62] mb-2">
                               {lang === "bn"
                                 ? "প্রস্তুত ক্যাটাগরি:"
-                                : "Sample Categories:"}
+                                : "Sample categories:"}
                             </div>
                             <div className="flex flex-wrap gap-1.5">
                               {presetItem.sampleCategories.map((cat) => (
                                 <span
                                   key={cat}
-                                  className="rounded-[4px] bg-[#FBF6EC] border border-[#DAD1C7] px-2.5 py-1 text-[11px] font-medium text-[#241C21]"
+                                  className="rounded-[6px] bg-[#FBF6EC] border border-[#DAD1C7] px-2.5 py-1 text-[11px] font-medium text-[#241C21]"
                                 >
                                   {cat}
                                 </span>
@@ -1390,32 +1405,53 @@ export default function BanijjoMarketingPage() {
 
                         <div className="pt-6 space-y-2.5">
                           <Link
-                            href={`/live-store/?preset=${presetItem.id}`}
-                            onClick={(e) => {
-                              e.preventDefault();
-                              launchLiveStorePreset(
-                                presetItem.id as PresetCode
-                              );
-                            }}
-                            className="w-full inline-flex items-center justify-center gap-2 rounded-[6px] bg-[#650039] hover:bg-[#4D002B] px-5 py-3.5 text-xs sm:text-sm font-semibold text-white transition"
+                            href={`/live-store/${presetItem.id}/`}
+                            className="w-full inline-flex items-center justify-center gap-2 rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-5 py-3 text-xs sm:text-sm font-medium text-white transition-colors duration-150"
                           >
-                            <MonitorPlay className="h-4 w-4" />
+                            <MonitorPlay className="h-4 w-4" strokeWidth={1.75} />
                             <span>
                               {lang === "bn"
-                                ? "এই দোকানটি চালিয়ে দেখুন"
-                                : "Preview this theme live"}
+                                ? "এই ওয়েবসাইটটি লাইভ দেখুন"
+                                : "Open standalone live store"}
                             </span>
                           </Link>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              copyPresetShareUrl(presetItem.id as PresetCode)
+                            }
+                            className="w-full inline-flex items-center justify-center gap-1.5 rounded-[8px] border border-[#DAD1C7] bg-white hover:border-[#650039] px-5 py-2.5 text-xs font-medium text-[#241C21] transition-colors duration-150"
+                          >
+                            {copiedPresetLink === presetItem.id ? (
+                              <>
+                                <Check className="h-3.5 w-3.5 text-emerald-600" />
+                                <span className="text-emerald-700 font-semibold">
+                                  {lang === "bn"
+                                    ? "শেয়ারেবল লিংক কপি হয়েছে"
+                                    : "Shareable URL copied"}
+                                </span>
+                              </>
+                            ) : (
+                              <>
+                                <Copy className="h-3.5 w-3.5 text-[#650039]" />
+                                <span>
+                                  {lang === "bn"
+                                    ? "ওয়েবসাইট লিংক কপি করুন"
+                                    : "Copy template URL"}
+                                </span>
+                              </>
+                            )}
+                          </button>
                           <a
                             href="#order-now"
-                            className="w-full inline-flex items-center justify-center gap-1.5 rounded-[6px] border border-[#DAD1C7] bg-[#FBF6EC] hover:border-[#650039] px-5 py-3 text-xs sm:text-sm font-semibold text-[#241C21] transition"
+                            className="w-full inline-flex items-center justify-center gap-1.5 rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] hover:border-[#650039] px-5 py-2.5 text-xs sm:text-sm font-medium text-[#241C21] transition-colors duration-150"
                           >
                             <span>
                               {lang === "bn"
                                 ? "এই থিমে দোকান নিন"
                                 : "Start with this theme"}
                             </span>
-                            <ArrowRight className="h-3.5 w-3.5" />
+                            <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} />
                           </a>
                         </div>
                       </div>
@@ -1429,7 +1465,7 @@ export default function BanijjoMarketingPage() {
                           onClick={() =>
                             launchLiveStorePreset(presetItem.id as PresetCode)
                           }
-                          className="cursor-pointer group rounded-[8px] border border-[#DAD1C7] bg-white overflow-hidden transition hover:border-[#650039] flex flex-col justify-between"
+                          className="cursor-pointer group rounded-[12px] border border-[#DAD1C7] bg-white overflow-hidden transition-colors duration-150 hover:border-[#650039] flex flex-col justify-between"
                         >
                           <div>
                             <div className="relative h-36 sm:h-48 w-full bg-[#FBF6EC] overflow-hidden">
@@ -1438,14 +1474,14 @@ export default function BanijjoMarketingPage() {
                                 alt={prod.name}
                                 loading="lazy"
                                 decoding="async"
-                                className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                                className="h-full w-full object-cover"
                               />
-                              <span className="absolute top-3 left-3 rounded-[4px] bg-white px-2.5 py-1 text-[10px] font-semibold text-[#241C21] shadow-2xs">
+                              <span className="absolute top-3 left-3 rounded-[6px] bg-white px-2.5 py-1 text-[10px] font-medium text-[#241C21] border border-[#DAD1C7]/80">
                                 {prod.tag}
                               </span>
                             </div>
                             <div className="p-4 pb-2">
-                              <h4 className="text-xs sm:text-sm font-semibold text-[#241C21] line-clamp-2">
+                              <h4 className="text-xs sm:text-sm font-medium text-[#241C21] line-clamp-2">
                                 {prod.name}
                               </h4>
                               <p className="text-[11px] text-[#665C62] mt-1">
@@ -1455,16 +1491,16 @@ export default function BanijjoMarketingPage() {
                           </div>
                           <div className="px-4 pb-4 pt-2 flex items-center justify-between border-t border-[#DAD1C7]/60 mt-2">
                             <div>
-                              <span className="text-sm sm:text-base font-bold text-[#650039]">
+                              <span className="text-sm sm:text-base font-semibold text-[#650039]">
                                 {prod.price}
                               </span>
                               <span className="ml-2 text-xs text-[#665C62] line-through">
                                 {prod.oldPrice}
                               </span>
                             </div>
-                            <span className="text-xs font-semibold text-[#650039] inline-flex items-center gap-1">
+                            <span className="text-xs font-medium text-[#650039] inline-flex items-center gap-1">
                               <span>{lang === "bn" ? "দেখুন" : "View"}</span>
-                              <ArrowRight className="h-3.5 w-3.5" />
+                              <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} />
                             </span>
                           </div>
                         </div>
@@ -1482,16 +1518,29 @@ export default function BanijjoMarketingPage() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <ScrollReveal
               variant="fade-up"
-              className="max-w-2xl mx-auto text-center mb-14"
+              className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12"
             >
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#650039]">
-                {lang === "bn" ? "টপ সেলারদের বাস্তব অভিজ্ঞতা" : "Proven by Scaling Founders"}
-              </p>
-              <h2 className="brand-title mt-3 text-2xl sm:text-[40px] sm:leading-[48px] font-bold text-[#241C21]">
-                {lang === "bn"
-                  ? "সাধারণ পেজ থেকে আজ যারা স্বয়ংসম্পূর্ণ D2C ব্র্যান্ড"
-                  : "Why ambitious Bangladeshi sellers made the switch"}
-              </h2>
+              <div className="max-w-2xl">
+                <p className="text-xs font-medium text-[#650039]">
+                  {lang === "bn" ? "মার্চেন্টদের বাস্তব অভিজ্ঞতা" : "Merchant feedback"}
+                </p>
+                <h2 className="brand-title mt-2 text-2xl sm:text-4xl font-semibold text-[#241C21] leading-tight">
+                  {lang === "bn"
+                    ? "সাধারণ পেজ থেকে আজ যারা স্বয়ংসম্পূর্ণ D2C ব্র্যান্ড"
+                    : "Why Bangladeshi sellers made the switch"}
+                </h2>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setFeedbackModalOpen(true)}
+                className="inline-flex items-center gap-2 rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] hover:border-[#650039] px-4 py-3 text-xs sm:text-sm font-medium text-[#241C21] transition-colors duration-150 self-start sm:self-auto shrink-0"
+              >
+                <span>
+                  {lang === "bn" ? "আপনার রিভিউ জমা দিন" : "Submit a review"}
+                </span>
+                <ArrowRight className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+              </button>
             </ScrollReveal>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -1500,12 +1549,12 @@ export default function BanijjoMarketingPage() {
                   key={story.nameEn}
                   variant="fade-up"
                   delay={idx * 100}
-                  className="rounded-[12px] border border-[#DAD1C7] bg-[#FBF6EC] p-7 sm:p-8 flex flex-col justify-between"
+                  className="rounded-[12px] border border-[#DAD1C7] bg-[#FBF6EC] p-6 sm:p-8 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="flex items-center justify-between mb-5">
-                      <Quote className="h-6 w-6 text-[#650039]/40" />
-                      <span className="rounded-[4px] bg-[#EAF4F0] px-2.5 py-1 text-[11px] font-semibold text-[#146649]">
+                    <div className="flex items-center justify-between mb-6">
+                      <Quote className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+                      <span className="rounded-[6px] bg-[#EAF4F0] px-3 py-1 text-[11px] font-medium text-[#146649] tabular-nums">
                         {lang === "bn" ? story.metricBn : story.metricEn}
                       </span>
                     </div>
@@ -1514,29 +1563,140 @@ export default function BanijjoMarketingPage() {
                     </p>
                   </div>
 
-                  <div className="mt-6 pt-5 border-t border-[#DAD1C7] flex items-center justify-between">
-                    <div className="flex items-center gap-3">
-                      <img
-                        src={story.avatar}
-                        alt={story.nameEn}
-                        loading="lazy"
-                        decoding="async"
-                        className="h-11 w-11 rounded-full object-cover border border-[#DAD1C7]"
-                      />
-                      <div>
-                        <div className="text-sm font-bold text-[#241C21]">
-                          {lang === "bn" ? story.nameBn : story.nameEn}
-                        </div>
-                        <div className="text-xs text-[#665C62]">
-                          {lang === "bn" ? story.roleBn : story.roleEn}
-                        </div>
+                  <div className="mt-6 pt-4 border-t border-[#DAD1C7] flex items-center gap-3">
+                    <img
+                      src={story.avatar}
+                      alt={story.nameEn}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-10 w-10 rounded-[8px] object-cover border border-[#DAD1C7]"
+                    />
+                    <div>
+                      <div className="text-sm font-semibold text-[#241C21]">
+                        {lang === "bn" ? story.nameBn : story.nameEn}
+                      </div>
+                      <div className="text-xs text-[#665C62]">
+                        {lang === "bn" ? story.roleBn : story.roleEn}
                       </div>
                     </div>
-                    <BrandThreeDots size={5} color="#FF6633" />
                   </div>
                 </ScrollReveal>
               ))}
             </div>
+
+            {/* Prominent Unslop-Guided Asymmetric Split Client Feedback Banner */}
+            <ScrollReveal
+              variant="fade-up"
+              className="mt-12"
+            >
+              <div
+                id="client-feedback"
+                className="scroll-mt-24 rounded-[16px] border border-[#DAD1C7] bg-[#FBF6EC] p-6 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
+              >
+                {/* Left Copy & Clear Primary/Secondary Actions */}
+                <div className="lg:col-span-6 space-y-4">
+                  <p className="text-xs font-medium text-[#650039]">
+                    {lang === "bn"
+                      ? "ক্লায়েন্ট ফিডব্যাক ও প্রজেক্ট রিভিউ"
+                      : "Client feedback & project review"}
+                  </p>
+
+                  <h3 className="brand-title text-2xl sm:text-3xl font-semibold text-[#241C21] leading-tight">
+                    {lang === "bn"
+                      ? "আমাদের সাথে স্টোর বা ওয়েবসাইট তৈরি করেছেন? আপনার অভিজ্ঞতা জানান"
+                      : "Built your store or website with us? Share your experience"}
+                  </h3>
+
+                  <p className="text-sm sm:text-base text-[#665C62] leading-relaxed">
+                    {lang === "bn"
+                      ? "কোনো জিমেইল লগইন ছাড়াই মাত্র ১ মিনিটে আমাদের কাজের মান, ডেলিভারি গতি ও সাপোর্ট নিয়ে আপনার সংক্ষিপ্ত মতামত দিন।"
+                      : "Rate our delivery speed, engineering quality, and support in one minute — directly on our site with no login required."}
+                  </p>
+
+                  <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <button
+                      type="button"
+                      onClick={() => setFeedbackModalOpen(true)}
+                      className="inline-flex h-12 items-center justify-center gap-2 rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-6 text-sm font-medium text-white transition-colors duration-150"
+                    >
+                      <span>
+                        {lang === "bn"
+                          ? "এখনই ফিডব্যাক ফর্ম পূরণ করুন"
+                          : "Write project feedback"}
+                      </span>
+                      <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
+                    </button>
+
+                    <Link
+                      href="/feedback/"
+                      className="inline-flex h-12 items-center justify-center gap-2 rounded-[8px] border border-[#DAD1C7] bg-white hover:border-[#650039] px-4 text-sm font-medium text-[#241C21] transition-colors duration-150"
+                    >
+                      <span>
+                        {lang === "bn"
+                          ? "আলাদা পেজে খুলুন"
+                          : "Open feedback page"}
+                      </span>
+                      <ExternalLink
+                        className="h-4 w-4 text-[#665C62]"
+                        strokeWidth={1.5}
+                      />
+                    </Link>
+                  </div>
+                </div>
+
+                {/* Right Framed Brand Banner Visual (Clickable to Open Form) */}
+                <div className="lg:col-span-6">
+                  <div
+                    role="button"
+                    tabIndex={0}
+                    onClick={() => setFeedbackModalOpen(true)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        setFeedbackModalOpen(true);
+                      }
+                    }}
+                    className="cursor-pointer group rounded-[12px] border border-[#DAD1C7] bg-white overflow-hidden hover:border-[#650039] transition-colors duration-150"
+                  >
+                    <div className="bg-[#241C21] px-4 py-3 flex items-center justify-between gap-3 text-xs text-white">
+                      <div className="flex items-center gap-3 min-w-0">
+                        <BrandThreeDots size={6} color="#FF6633" />
+                        <span className="font-mono text-[11px] text-white/85 truncate">
+                          nexterax-digital.com/feedback
+                        </span>
+                      </div>
+                      <span className="text-[11px] font-medium text-white/80 shrink-0">
+                        {lang === "bn" ? "১ মিনিটে পূরণযোগ্য" : "1-min form"}
+                      </span>
+                    </div>
+
+                    <div className="p-3 sm:p-4 bg-[#FAEDE8] border-b border-[#DAD1C7]">
+                      <img
+                        src="/images/feedback-header-banner.jpg"
+                        alt="Banijjo Studio — Client Feedback & Project Review"
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full h-auto rounded-[8px] border border-[#DAD1C7]/70 block"
+                      />
+                    </div>
+
+                    <div className="px-4 py-3 bg-white flex items-center justify-between gap-4 text-xs">
+                      <span className="text-[#665C62]">
+                        {lang === "bn"
+                          ? "বাংলা ও English উভয় ভাষায় সরাসরি রিভিউ জমা দিন"
+                          : "Submit directly in Bangla or English"}
+                      </span>
+                      <span className="inline-flex items-center gap-1 font-semibold text-[#650039] group-hover:underline shrink-0">
+                        <span>
+                          {lang === "bn" ? "ফর্ম খুলুন" : "Open form"}
+                        </span>
+                        <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
           </div>
         </section>
 
@@ -1551,37 +1711,37 @@ export default function BanijjoMarketingPage() {
                 variant="fade-up"
                 className="max-w-3xl mx-auto text-center mb-12"
               >
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#650039]">
-                  {lang === "bn" ? "স্মার্ট ফাউন্ডারদের হিসাব" : "The Smart Founder’s Math"}
+                <p className="text-xs font-medium text-[#650039]">
+                  {lang === "bn" ? "প্ল্যাটফর্ম তুলনা" : "Platform comparison"}
                 </p>
-                <h2 className="brand-title mt-3 text-2xl sm:text-[40px] sm:leading-[48px] font-bold text-[#241C21]">
+                <h2 className="brand-title mt-2.5 text-2xl sm:text-4xl font-semibold text-[#241C21] leading-tight">
                   {lang === "bn"
-                    ? "কেন টপ সেলাররা স্লো WooCommerce ও ব্যয়বহুল Shopify ছাড়ছেন?"
-                    : "Why high-growth sellers outgrow WooCommerce & Shopify"}
+                    ? "কেন সেলাররা স্লো WooCommerce ও মাসিক Shopify ছাড়ছেন"
+                    : "Why sellers outgrow WooCommerce & monthly rentals"}
                 </h2>
               </ScrollReveal>
 
               <ScrollReveal
                 variant="scale-up"
                 delay={100}
-                className="overflow-x-auto rounded-[12px] border border-[#DAD1C7] bg-white shadow-soft-md"
+                className="overflow-x-auto rounded-[12px] border border-[#DAD1C7] bg-white"
               >
-                <table className="w-full text-left border-collapse min-w-[680px]">
+                <table className="w-full text-left border-collapse min-w-[680px] tabular-nums">
                   <thead>
                     <tr className="border-b border-[#DAD1C7] bg-[#FBF6EC] text-xs sm:text-sm">
-                      <th className="py-4 px-6 font-semibold text-[#665C62]">
+                      <th className="py-4 px-6 font-medium text-[#665C62]">
                         {lang === "bn" ? "বিষয়" : "Criteria"}
                       </th>
-                      <th className="py-4 px-6 font-bold text-[#650039] bg-[#F6EBF1] border-x border-[#DAD1C7]">
+                      <th className="py-4 px-6 font-semibold text-[#650039] bg-[#F6EBF1] border-x border-[#DAD1C7]">
                         <span className="inline-flex items-center gap-1.5">
-                          <Award className="h-4 w-4 text-[#650039]" />
+                          <Award className="h-4 w-4 text-[#650039]" strokeWidth={1.75} />
                           <span>Banijjo Studio</span>
                         </span>
                       </th>
-                      <th className="py-4 px-6 font-semibold text-[#665C62]">
+                      <th className="py-4 px-6 font-medium text-[#665C62]">
                         WordPress / WooCommerce
                       </th>
-                      <th className="py-4 px-6 font-semibold text-[#665C62]">
+                      <th className="py-4 px-6 font-medium text-[#665C62]">
                         Shopify (Monthly USD)
                       </th>
                     </tr>
@@ -1590,14 +1750,14 @@ export default function BanijjoMarketingPage() {
                     {COMPARISON_ROWS.map((row) => (
                       <tr
                         key={row.feature.en}
-                        className="hover:bg-[#FBF6EC]/60 transition-colors"
+                        className="hover:bg-[#FBF6EC]/60 transition-colors duration-150"
                       >
-                        <td className="py-4 px-6 font-semibold text-[#241C21]">
+                        <td className="py-4 px-6 font-medium text-[#241C21]">
                           {row.feature[lang]}
                         </td>
-                        <td className="py-4 px-6 font-semibold text-[#241C21] bg-[#F6EBF1]/40 border-x border-[#DAD1C7]">
+                        <td className="py-4 px-6 font-medium text-[#241C21] bg-[#F6EBF1]/40 border-x border-[#DAD1C7]">
                           <span className="inline-flex items-start gap-2">
-                            <CheckCircle2 className="h-4 w-4 text-[#146649] shrink-0 mt-0.5" />
+                            <CheckCircle2 className="h-4 w-4 text-[#146649] shrink-0 mt-0.5" strokeWidth={1.75} />
                             <span>{row.banijjo[lang]}</span>
                           </span>
                         </td>
@@ -1619,12 +1779,12 @@ export default function BanijjoMarketingPage() {
               <div id="modules">
                 <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
                   <div className="max-w-xl">
-                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#650039]">
+                    <p className="text-xs font-medium text-[#650039]">
                       {lang === "bn"
-                        ? "নির্ভরযোগ্য প্রযুক্তি"
-                        : "Dependable Architecture"}
+                        ? "সিস্টেম আর্কিটেকচার"
+                        : "System architecture"}
                     </p>
-                    <h3 className="mt-2 text-2xl sm:text-3xl font-bold text-[#241C21]">
+                    <h3 className="mt-2 text-2xl sm:text-3xl font-semibold text-[#241C21]">
                       {lang === "bn"
                         ? "২২+ ফুল-স্ট্যাক মডিউল ভেতরে অন্তর্ভুক্ত"
                         : "22+ modules built into every shop"}
@@ -1632,11 +1792,11 @@ export default function BanijjoMarketingPage() {
                     <p className="mt-2 text-sm text-[#665C62]">
                       {lang === "bn"
                         ? "আলাদা কোনো পেইড প্লাগইন কেনার প্রয়োজন নেই — Next.js 15 ফ্রন্টএন্ড এবং PostgreSQL 17 ব্যাকএন্ড একসাথে কাজ করে।"
-                        : "Clean two-project foundation: Next.js 15 storefront + Express, Prisma & PostgreSQL 17 API server."}
+                        : "Two-service foundation: Next.js 15 storefront paired with an Express, Prisma & PostgreSQL 17 API server."}
                     </p>
                   </div>
 
-                  <div className="flex flex-wrap gap-1.5">
+                  <div className="flex flex-wrap gap-1.5 tabular-nums">
                     {(
                       [
                         "All",
@@ -1653,9 +1813,9 @@ export default function BanijjoMarketingPage() {
                           key={cat}
                           type="button"
                           onClick={() => setModuleFilter(cat)}
-                          className={`rounded-[6px] px-3.5 py-2 text-xs font-semibold transition ${
+                          className={`rounded-[8px] px-3.5 py-2 text-xs font-medium transition-colors duration-150 ${
                             active
-                              ? "bg-[#650039] text-white"
+                              ? "bg-[#650039] text-white font-semibold"
                               : "bg-white border border-[#DAD1C7] text-[#665C62] hover:text-[#241C21]"
                           }`}
                         >
@@ -1671,12 +1831,12 @@ export default function BanijjoMarketingPage() {
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
-                  <div className="rounded-[8px] border border-[#DAD1C7] bg-white p-4 flex items-start gap-3.5">
-                    <div className="rounded-[6px] bg-[#FBF6EC] border border-[#DAD1C7] p-2.5 text-[#650039] shrink-0">
-                      <Code2 className="h-5 w-5" />
+                  <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-4 flex items-start gap-3.5">
+                    <div className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-2.5 text-[#665C62] shrink-0">
+                      <Code2 className="h-4 w-4" strokeWidth={1.5} />
                     </div>
                     <div>
-                      <div className="text-xs sm:text-sm font-bold text-[#241C21]">
+                      <div className="text-xs sm:text-sm font-semibold text-[#241C21]">
                         Frontend — Next.js 15, React 19, Tailwind CSS
                       </div>
                       <p className="text-xs text-[#665C62] mt-1">
@@ -1686,12 +1846,12 @@ export default function BanijjoMarketingPage() {
                       </p>
                     </div>
                   </div>
-                  <div className="rounded-[8px] border border-[#DAD1C7] bg-white p-4 flex items-start gap-3.5">
-                    <div className="rounded-[6px] bg-[#FBF6EC] border border-[#DAD1C7] p-2.5 text-[#241C21] shrink-0">
-                      <Server className="h-5 w-5" />
+                  <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-4 flex items-start gap-3.5">
+                    <div className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-2.5 text-[#665C62] shrink-0">
+                      <Server className="h-4 w-4" strokeWidth={1.5} />
                     </div>
                     <div>
-                      <div className="text-xs sm:text-sm font-bold text-[#241C21]">
+                      <div className="text-xs sm:text-sm font-semibold text-[#241C21]">
                         Backend — Node.js 22, Express, Prisma & PostgreSQL 17
                       </div>
                       <p className="text-xs text-[#665C62] mt-1">
@@ -1713,10 +1873,10 @@ export default function BanijjoMarketingPage() {
                       className="flex items-center justify-between rounded-[8px] border border-[#DAD1C7] bg-white px-4 py-3 text-xs"
                     >
                       <div className="flex items-center gap-2.5 font-medium text-[#241C21] min-w-0">
-                        <Check className="h-4 w-4 text-[#146649] shrink-0" />
+                        <Check className="h-4 w-4 text-[#146649] shrink-0" strokeWidth={1.75} />
                         <span className="truncate">{mod.name}</span>
                       </div>
-                      <span className="rounded-[4px] bg-[#FBF6EC] border border-[#DAD1C7] px-2 py-0.5 text-[10px] font-semibold text-[#665C62] shrink-0 ml-2">
+                      <span className="rounded-[6px] bg-[#FBF6EC] border border-[#DAD1C7] px-2 py-0.5 text-[10px] font-medium text-[#665C62] shrink-0 ml-2">
                         {mod.category}
                       </span>
                     </div>
@@ -1727,9 +1887,7 @@ export default function BanijjoMarketingPage() {
           </div>
         </section>
 
-        {/* 10. PRICING PLANS — Brand Identity Manual p.16, p.19 & p.32
-             "Show currency, billing period and included limits together."
-             Burgundy 25% share showcased on the featured plan, Warm Coral callout with Charcoal text (5.70:1 AA). */}
+        {/* 10. PRICING PLANS */}
         <section
           id="pricing"
           className="py-20 sm:py-28 bg-white border-b border-[#DAD1C7]"
@@ -1739,28 +1897,28 @@ export default function BanijjoMarketingPage() {
               variant="fade-up"
               className="max-w-3xl mx-auto text-center mb-14"
             >
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#650039]">
+              <p className="text-xs font-medium text-[#650039]">
                 {lang === "bn"
-                  ? "ওয়ান-টাইম ব্র্যান্ড ইনভেস্টমেন্ট"
-                  : "One-Time Brand Investment"}
+                  ? "এককালীন ইনভেস্টমেন্ট"
+                  : "One-time ownership"}
               </p>
-              <h2 className="brand-title mt-3 text-2xl sm:text-[40px] sm:leading-[48px] font-bold text-[#241C21]">
+              <h2 className="brand-title mt-2.5 text-2xl sm:text-4xl font-semibold text-[#241C21] leading-tight">
                 {lang === "bn"
                   ? "মাসিক ভাড়া নয়, নিজের অ্যাসেট গড়ুন — আজীবন ০% কমিশনে"
-                  : "Stop renting your storefront. Own the asset forever."}
+                  : "Stop renting your storefront — own the asset outright"}
               </h2>
               <p className="mt-3 text-sm sm:text-base text-[#665C62]">
                 {lang === "bn"
-                  ? "মাত্র একবার ইনভেস্ট করুন — আপনার প্রতি মাসের লাখ টাকার সেলসের পুরোটাই থাকুক আপনার নিজের পকেটে।"
-                  : "Invest once in a flagship platform and keep 100% of every order your brand generates."}
+                  ? "একবার ইনভেস্ট করুন — প্রতি মাসের সেলসের পুরোটাই থাকুক আপনার নিজের ব্যবসার হিসাবে।"
+                  : "Invest once in your own platform and keep 100% of every order your brand generates."}
               </p>
             </ScrollReveal>
 
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
               {PRICING_TIERS.map((tier, idx) => {
                 const isPopular = Boolean(tier.popular);
                 const whatsappDirectUrl = buildWhatsAppUrl(
-                  `Hello Banijjo Studio! I want to discuss the *${tier.name.en}* (${tier.price.en}) package.`
+                  `Hello Banijjo Studio, I want to discuss the *${tier.name.en}* (${tier.price.en}) package.`
                 );
 
                 return (
@@ -1768,22 +1926,22 @@ export default function BanijjoMarketingPage() {
                     key={tier.id}
                     variant="fade-up"
                     delay={idx * 100}
-                    className={`rounded-[12px] p-7 sm:p-9 flex flex-col justify-between transition-all relative ${
+                    className={`rounded-[16px] p-7 sm:p-8 flex flex-col justify-between relative ${
                       isPopular
-                        ? "surface-dark bg-[#650039] text-white shadow-soft-xl lg:-translate-y-2"
+                        ? "surface-dark bg-[#650039] text-white shadow-soft-xl"
                         : "border border-[#DAD1C7] bg-[#FBF6EC] text-[#241C21]"
                     }`}
                   >
-                    {/* Coral Callout with Charcoal #241C21 text (5.70:1 AA contrast per Manual p.19) */}
+                    {/* Coral Callout with Charcoal #241C21 text (5.70:1 AA contrast) */}
                     {tier.badge && (
-                      <div className="absolute -top-3.5 left-7 rounded-[4px] bg-[#FF6633] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#241C21] shadow-2xs">
+                      <div className="absolute -top-3 left-7 rounded-[6px] bg-[#FF6633] px-3 py-1 text-[11px] font-semibold text-[#241C21]">
                         {tier.badge[lang]}
                       </div>
                     )}
 
                     <div>
                       <h3
-                        className={`text-lg sm:text-xl font-bold ${
+                        className={`text-lg sm:text-xl font-semibold ${
                           isPopular ? "text-white" : "text-[#241C21]"
                         }`}
                       >
@@ -1792,7 +1950,7 @@ export default function BanijjoMarketingPage() {
 
                       <div className="mt-4 flex flex-wrap items-baseline gap-2 tabular-nums">
                         <span
-                          className={`text-3xl sm:text-4xl font-bold ${
+                          className={`text-3xl sm:text-4xl font-semibold ${
                             isPopular ? "text-white" : "text-[#650039]"
                           }`}
                         >
@@ -1808,11 +1966,11 @@ export default function BanijjoMarketingPage() {
                       </div>
 
                       <div
-                        className={`mt-2 inline-flex items-center gap-1.5 text-xs font-semibold ${
+                        className={`mt-2 inline-flex items-center gap-1.5 text-xs font-medium ${
                           isPopular ? "text-[#FF6633]" : "text-[#650039]"
                         }`}
                       >
-                        <Clock className="h-3.5 w-3.5" />
+                        <Clock className="h-3.5 w-3.5" strokeWidth={1.75} />
                         <span>{tier.deliveryTime[lang]}</span>
                       </div>
 
@@ -1843,6 +2001,7 @@ export default function BanijjoMarketingPage() {
                                   ? "text-[#FF6633]"
                                   : "text-[#146649]"
                               }`}
+                              strokeWidth={1.75}
                             />
                             <span>{feat}</span>
                           </li>
@@ -1855,13 +2014,13 @@ export default function BanijjoMarketingPage() {
                         href={whatsappDirectUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className={`w-full inline-flex items-center justify-center gap-2 rounded-[6px] px-5 py-3.5 text-sm font-semibold transition-all ${
+                        className={`w-full inline-flex items-center justify-center gap-2 rounded-[8px] px-5 py-3 text-sm font-medium transition-colors duration-150 ${
                           isPopular
-                            ? "bg-white hover:bg-[#FBF6EC] text-[#650039] font-bold"
+                            ? "bg-white hover:bg-[#FBF6EC] text-[#650039] font-semibold"
                             : "bg-[#650039] hover:bg-[#4D002B] text-white"
                         }`}
                       >
-                        <MessageCircle className="h-4 w-4" />
+                        <MessageCircle className="h-4 w-4" strokeWidth={1.75} />
                         <span>
                           {lang === "bn"
                             ? "এই প্যাকেজটি নিন"
@@ -1872,7 +2031,7 @@ export default function BanijjoMarketingPage() {
                       <a
                         href="#order-now"
                         onClick={() => setSelectedPlanId(tier.id)}
-                        className={`w-full inline-flex items-center justify-center gap-1.5 rounded-[6px] px-4 py-2.5 text-xs font-semibold transition-colors ${
+                        className={`w-full inline-flex items-center justify-center gap-1.5 rounded-[8px] px-4 py-2.5 text-xs font-medium transition-colors duration-150 ${
                           isPopular
                             ? "border border-white/25 bg-white/10 hover:bg-white/15 text-white"
                             : "border border-[#DAD1C7] bg-white hover:border-[#650039] text-[#241C21]"
@@ -1881,9 +2040,9 @@ export default function BanijjoMarketingPage() {
                         <span>
                           {lang === "bn"
                             ? "নিচে অ্যাড-অন যোগ করুন"
-                            : "Customize below"}
+                            : "Customize add-ons below"}
                         </span>
-                        <ArrowDown className="h-3.5 w-3.5" />
+                        <ArrowDown className="h-3.5 w-3.5" strokeWidth={1.75} />
                       </a>
                     </div>
                   </ScrollReveal>
@@ -1913,13 +2072,13 @@ export default function BanijjoMarketingPage() {
         >
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
             <ScrollReveal variant="fade-up" className="text-center mb-12">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#650039]">
-                {lang === "bn" ? "ফাউন্ডারদের সাধারণ প্রশ্ন" : "Founder FAQs"}
+              <p className="text-xs font-medium text-[#650039]">
+                {lang === "bn" ? "সাধারণ প্রশ্নোত্তর" : "Founder FAQs"}
               </p>
-              <h2 className="brand-title mt-3 text-2xl sm:text-[40px] sm:leading-[48px] font-bold text-[#241C21]">
+              <h2 className="brand-title mt-2.5 text-2xl sm:text-4xl font-semibold text-[#241C21] leading-tight">
                 {lang === "bn"
-                  ? "স্কেল করার আগে যে প্রশ্নগুলো আপনার মনে ঘুরছে"
-                  : "Straight answers before you make the move"}
+                  ? "শুরু করার আগে জরুরি প্রশ্নগুলোর উত্তর"
+                  : "Straight answers before you launch"}
               </h2>
             </ScrollReveal>
 
@@ -1929,7 +2088,7 @@ export default function BanijjoMarketingPage() {
                 return (
                   <div
                     key={item.q.en}
-                    className={`rounded-[8px] border transition-colors overflow-hidden ${
+                    className={`rounded-[10px] border transition-colors duration-150 overflow-hidden ${
                       isOpen
                         ? "border-[#650039] bg-[#FBF6EC]"
                         : "border-[#DAD1C7] bg-white hover:border-[#650039]/60"
@@ -1939,13 +2098,14 @@ export default function BanijjoMarketingPage() {
                       type="button"
                       aria-expanded={isOpen}
                       onClick={() => setOpenFaqIndex(isOpen ? -1 : idx)}
-                      className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left text-sm sm:text-base font-semibold text-[#241C21]"
+                      className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left text-sm sm:text-base font-medium text-[#241C21]"
                     >
                       <span>{item.q[lang]}</span>
                       <ChevronDown
-                        className={`h-5 w-5 text-[#665C62] shrink-0 transition-transform duration-200 ${
+                        className={`h-4 w-4 text-[#665C62] shrink-0 transition-transform duration-200 ${
                           isOpen ? "rotate-180 text-[#650039]" : ""
                         }`}
+                        strokeWidth={1.75}
                       />
                     </button>
                     <div
@@ -1969,12 +2129,12 @@ export default function BanijjoMarketingPage() {
               className="mt-14 pt-10 border-t border-[#DAD1C7] grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-[#665C62] leading-relaxed"
             >
               <div id="buy-ecommerce-website-bangladesh">
-                <h3 className="font-bold text-[#241C21] mb-1.5 flex items-center gap-1.5">
-                  <Zap className="h-3.5 w-3.5 text-[#650039]" />
+                <h3 className="font-semibold text-[#241C21] mb-1.5 flex items-center gap-1.5">
+                  <Zap className="h-3.5 w-3.5 text-[#665C62]" strokeWidth={1.5} />
                   <span>
                     {lang === "bn"
                       ? "ওয়েবসাইট বা ই-কমার্স স্টোর বানাতে চান?"
-                      : "Build Your Website or E-Commerce Store"}
+                      : "Build your website or e-commerce store"}
                   </span>
                 </h3>
                 <p>
@@ -1982,22 +2142,22 @@ export default function BanijjoMarketingPage() {
                     ? "বাংলাদেশে দ্রুতগতির ই-কমার্স ওয়েবসাইট (ফুড, ফ্যাশন, বিউটি, আইটি ও সুপার শপ), কর্পোরেট ওয়েবসাইট, পোর্টফোলিও এবং কাস্টম সফটওয়্যার তৈরির নির্ভরযোগ্য ঠিকানা NexteraX Digital।"
                     : "NexteraX Digital builds sub-second Next.js 15 online stores, business websites, personal & corporate portfolios, CRMs, and ERP platforms across Bangladesh."}
                 </p>
-                <div className="mt-2 flex flex-wrap gap-3 font-semibold text-[#650039]">
+                <div className="mt-2 flex flex-wrap gap-3 font-medium text-[#650039]">
                   <Link href="/live-store/" className="hover:underline">
-                    {lang === "bn" ? "লাইভ ডেমো স্টোর →" : "Live Demo Store →"}
+                    {lang === "bn" ? "লাইভ ডেমো স্টোর →" : "Live demo store →"}
                   </Link>
                   <Link href="/services/" className="hover:underline">
-                    {lang === "bn" ? "কাস্টম ওয়েবসাইট ও CRM →" : "Custom Web & CRM →"}
+                    {lang === "bn" ? "কাস্টম ওয়েবসাইট ও CRM →" : "Custom web & CRM →"}
                   </Link>
                 </div>
               </div>
               <div>
-                <h3 className="font-bold text-[#241C21] mb-1.5 flex items-center gap-1.5">
-                  <ShoppingBag className="h-3.5 w-3.5 text-[#650039]" />
+                <h3 className="font-semibold text-[#241C21] mb-1.5 flex items-center gap-1.5">
+                  <ShoppingBag className="h-3.5 w-3.5 text-[#665C62]" strokeWidth={1.5} />
                   <span>
                     {lang === "bn"
                       ? "দেশীয় কুরিয়ার, বিকাশ ও ১৫-সেকেন্ড COD"
-                      : "BD Couriers, bKash & 15-Sec COD"}
+                      : "BD couriers, bKash & 15-sec COD"}
                   </span>
                 </h3>
                 <p>
@@ -2007,33 +2167,35 @@ export default function BanijjoMarketingPage() {
                 </p>
               </div>
               <div>
-                <h3 className="font-bold text-[#241C21] mb-1.5 flex items-center gap-1.5">
-                  <Layers className="h-3.5 w-3.5 text-[#650039]" />
+                <h3 className="font-semibold text-[#241C21] mb-1.5 flex items-center gap-1.5">
+                  <Layers className="h-3.5 w-3.5 text-[#665C62]" strokeWidth={1.5} />
                   <span>
                     {lang === "bn"
                       ? "১০০% নিজস্ব ডোমেইন ও ০% কমিশন"
-                      : "100% Owned Domain & 0% Commission"}
+                      : "100% owned domain & 0% commission"}
                   </span>
                 </h3>
                 <p>
                   {lang === "bn"
                     ? "মাসিক ডলার ভাড়া বা সেলস কমিশন ছাড়াই এককালীন ইনভেস্টমেন্টে আপনার নিজস্ব ডোমেইন ও আলাদা PostgreSQL 17 ডাটাবেজে পূর্ণ মালিকানা।"
-                    : "Own your custom domain and isolated PostgreSQL 17 database outright with 0% monthly sales commission forever."}
+                    : "Own your custom domain and isolated PostgreSQL 17 database outright with 0% monthly sales commission."}
                 </p>
               </div>
             </ScrollReveal>
           </div>
         </section>
-<ShopOwnerAdvisorBot
+
+        <ShopOwnerAdvisorBot
           lang={lang}
           onLaunchPreset={launchLiveStorePreset}
         />
-        {/* 13. BURGUNDY CLOSING CAMPAIGN & FOUNDER PANEL — Brand Manual p.15, p.24, p.31, p.35 */}
+
+        {/* 13. BURGUNDY CLOSING CAMPAIGN & FOUNDER PANEL */}
         <section className="py-16 sm:py-24 bg-[#FBF6EC] border-t border-[#DAD1C7]">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
             <ScrollReveal
               variant="scale-up"
-              className="surface-dark rounded-[12px] bg-[#650039] text-white p-7 sm:p-12 shadow-soft-xl relative overflow-hidden"
+              className="surface-dark rounded-[16px] bg-[#650039] text-white p-7 sm:p-12 shadow-soft-xl relative overflow-hidden"
             >
               {/* Solid White Reverse Signature + Three Coral Dots */}
               <div className="flex items-center justify-between border-b border-white/20 pb-6 mb-8">
@@ -2052,23 +2214,23 @@ export default function BanijjoMarketingPage() {
                     alt="Towhidul Islam — Founder & CEO, NexteraX Digital"
                     loading="lazy"
                     decoding="async"
-                    className="h-20 w-20 rounded-[8px] object-cover border-2 border-white/30 shrink-0"
+                    className="h-20 w-20 rounded-[10px] object-cover border border-white/30 shrink-0"
                   />
                   <div className="space-y-2">
-                    <span className="inline-block rounded-[4px] bg-[#FF6633] px-2.5 py-0.5 text-[11px] font-bold text-[#241C21]">
+                    <span className="inline-block rounded-[6px] bg-[#FF6633] px-2.5 py-0.5 text-[11px] font-semibold text-[#241C21]">
                       {lang === "bn"
                         ? "ফাউন্ডার টু ফাউন্ডার"
-                        : "Founder to Founder"}
+                        : "Founder to founder"}
                     </span>
-                    <h3 className="text-xl sm:text-2xl font-bold text-white">
+                    <h3 className="text-xl sm:text-2xl font-semibold text-white">
                       {lang === "bn"
                         ? "আপনার পরবর্তী ১০,০০০ অর্ডারের ফ্ল্যাগশিপ স্টোরটি আজই শুরু করুন"
-                        : "Ready to build a brand that scales past 10,000 orders?"}
+                        : "Ready to launch a store built for 10,000+ orders?"}
                     </h3>
                     <p className="text-xs sm:text-sm text-white/85 leading-relaxed max-w-xl">
                       {lang === "bn"
                         ? "কোনো জেনেরিক সেলস কল নয় — আমি Towhidul Islam (Founder & CEO, NexteraX Digital) এবং আমাদের কোর ইঞ্জিনিয়ারিং টিম সরাসরি আপনার বর্তমান অ্যাড ফানেল ও ব্র্যান্ড গোল বুঝে লাইভ ডেমো দেখাব।"
-                        : "Skip generic sales reps. Speak directly with Towhidul Islam (Founder & CEO, NexteraX Digital) and our core engineers for a live 1-on-1 store & admin walkthrough."}
+                        : "Speak directly with Towhidul Islam (Founder & CEO, NexteraX Digital) and our core engineers for a live 1-on-1 store and admin walkthrough."}
                     </p>
                   </div>
                 </div>
@@ -2078,18 +2240,18 @@ export default function BanijjoMarketingPage() {
                     href={generalWhatsAppUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 rounded-[6px] bg-white hover:bg-[#FBF6EC] px-6 py-3.5 text-sm font-bold text-[#650039] transition"
+                    className="inline-flex items-center justify-center gap-2 rounded-[8px] bg-white hover:bg-[#FBF6EC] px-6 py-3 text-sm font-semibold text-[#650039] transition-colors duration-150"
                   >
-                    <MessageCircle className="h-4 w-4" />
+                    <MessageCircle className="h-4 w-4" strokeWidth={1.75} />
                     <span>WhatsApp: {PHONE_DISPLAY}</span>
                   </a>
                   <a
                     href={`tel:+${WHATSAPP_NUMBER}`}
-                    className="inline-flex items-center justify-center gap-2 rounded-[6px] border border-white/30 bg-white/10 hover:bg-white/20 px-5 py-3.5 text-sm font-semibold text-white transition"
+                    className="inline-flex items-center justify-center gap-2 rounded-[8px] border border-white/30 bg-white/10 hover:bg-white/20 px-5 py-3 text-sm font-medium text-white transition-colors duration-150"
                   >
-                    <Phone className="h-4 w-4 text-[#FF6633]" />
+                    <Phone className="h-4 w-4 text-[#FF6633]" strokeWidth={1.75} />
                     <span>
-                      {lang === "bn" ? "ফোন করুন" : "Call Directly"}
+                      {lang === "bn" ? "ফোন করুন" : "Call directly"}
                     </span>
                   </a>
                 </div>
@@ -2111,14 +2273,14 @@ export default function BanijjoMarketingPage() {
               />
               <p className="text-xs text-[#665C62] leading-relaxed max-w-sm">
                 {lang === "bn"
-                  ? "নতুন প্রজন্মের D2C ব্র্যান্ড ও টপ সেলারদের জন্য তৈরি হাই-পারফরম্যান্স ই-কমার্স ইঞ্জিন। শুধু পেজ নয়, নিজের ব্র্যান্ড গড়ুন।"
-                  : "High-performance white-label commerce platform engineered for next-gen D2C brands & top sellers by NexteraX Digital."}
+                  ? "নতুন প্রজন্মের D2C ব্র্যান্ড ও মার্চেন্টদের জন্য তৈরি হাই-পারফরম্যান্স ই-কমার্স ইঞ্জিন। শুধু পেজ নয়, নিজের ব্র্যান্ড গড়ুন।"
+                  : "Single-brand Next.js 15 commerce platform and custom software engineered in Dhaka by NexteraX Digital."}
               </p>
               <BrandThreeDots size={6} color="#FF6633" />
             </div>
 
             <div className="md:col-span-2 space-y-2">
-              <div className="font-bold text-[#241C21]">
+              <div className="font-semibold text-[#241C21]">
                 {lang === "bn" ? "প্ল্যাটফর্ম" : "Platform"}
               </div>
               <ul className="space-y-1.5">
@@ -2144,52 +2306,61 @@ export default function BanijjoMarketingPage() {
                 </li>
                 <li>
                   <a href="#our-work" className="hover:text-[#650039]">
-                    {lang === "bn" ? "আমাদের কাজ" : "Selected Work"}
+                    {lang === "bn" ? "আমাদের কাজ" : "Selected work"}
                   </a>
                 </li>
                 <li>
                   <Link href="/services" className="hover:text-[#650039]">
-                    {lang === "bn" ? "অন্যান্য সার্ভিস" : "Other Services"}
+                    {lang === "bn" ? "অন্যান্য সার্ভিস" : "Other services"}
                   </Link>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => setFeedbackModalOpen(true)}
+                    className="hover:text-[#650039] text-left"
+                  >
+                    {lang === "bn" ? "ক্লায়েন্ট ফিডব্যাক" : "Client feedback"}
+                  </button>
                 </li>
               </ul>
             </div>
 
             <div className="md:col-span-2 space-y-2">
-              <div className="font-bold text-[#241C21]">
-                {lang === "bn" ? "লাইভ দোকান" : "Live Demos"}
+              <div className="font-semibold text-[#241C21]">
+                {lang === "bn" ? "লাইভ দোকান" : "Live demos"}
               </div>
               <ul className="space-y-1.5">
                 {[
                   {
                     code: "food" as PresetCode,
                     bn: "অর্গানিক ফুড শপ",
-                    en: "Organic Food Shop",
+                    en: "Organic food shop",
                   },
                   {
                     code: "fashion" as PresetCode,
                     bn: "পোশাক ও বুটিক শপ",
-                    en: "Clothing & Boutique",
+                    en: "Clothing & boutique",
                   },
                   {
                     code: "cosmetics" as PresetCode,
                     bn: "স্কিনকেয়ার ও বিউটি",
-                    en: "Skincare & Beauty",
+                    en: "Skincare & beauty",
                   },
                   {
                     code: "tech" as PresetCode,
                     bn: "আইটি ও গ্যাজেট শপ",
-                    en: "IT & Gadgets Shop",
+                    en: "IT & gadgets shop",
                   },
                   {
                     code: "supershop" as PresetCode,
                     bn: "সুপার শপ ও মার্ট",
-                    en: "Super Shop & Mart",
+                    en: "Super shop & mart",
                   },
                   {
                     code: "electronics" as PresetCode,
                     bn: "হোম অ্যাপ্লায়েন্স",
-                    en: "Home Appliances",
+                    en: "Home appliances",
                   },
                 ].map((item) => (
                   <li key={item.code}>
@@ -2206,7 +2377,7 @@ export default function BanijjoMarketingPage() {
             </div>
 
             <div className="md:col-span-3 space-y-2 tabular-nums">
-              <div className="font-bold text-[#241C21]">
+              <div className="font-semibold text-[#241C21]">
                 {lang === "bn" ? "যোগাযোগ" : "Contact"}
               </div>
               <p>
@@ -2214,7 +2385,7 @@ export default function BanijjoMarketingPage() {
                   href={generalWhatsAppUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-semibold text-[#650039] hover:underline"
+                  className="font-medium text-[#650039] hover:underline"
                 >
                   WhatsApp: {PHONE_DISPLAY}
                 </a>
@@ -2228,17 +2399,43 @@ export default function BanijjoMarketingPage() {
                 </a>
               </p>
               <p className="text-[#665C62]">
-                NexteraX Digital • Dhaka, Bangladesh
+                NexteraX Digital · Dhaka, Bangladesh
               </p>
             </div>
           </div>
 
-          <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[#665C62]">
+          <div className="pt-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-[#665C62]">
             <span>
               © {new Date().getFullYear()} Banijjo Studio — A NexteraX Digital
               Product.
             </span>
-            <span>Merchant commerce / Bangladesh</span>
+
+            <nav
+              aria-label="Legal and policy links"
+              className="flex flex-wrap items-center gap-x-5 gap-y-2"
+            >
+              <Link href="/privacy/" className="hover:text-[#650039]">
+                {lang === "bn" ? "প্রাইভেসি পলিসি" : "Privacy Policy"}
+              </Link>
+              <Link href="/terms/" className="hover:text-[#650039]">
+                {lang === "bn" ? "ব্যবহারের শর্তাবলী" : "Terms of Service"}
+              </Link>
+              <Link href="/refund-policy/" className="hover:text-[#650039]">
+                {lang === "bn"
+                  ? "রিফান্ড ও ডেলিভারি নীতিমালা"
+                  : "Refund & Delivery"}
+              </Link>
+              <Link href="/cookie-policy/" className="hover:text-[#650039]">
+                {lang === "bn" ? "কুকি নীতিমালা" : "Cookie Policy"}
+              </Link>
+              <button
+                type="button"
+                onClick={openCookieSettingsModal}
+                className="hover:text-[#650039] underline decoration-[#DAD1C7] underline-offset-4"
+              >
+                {lang === "bn" ? "কুকি সেটিংস" : "Cookie settings"}
+              </button>
+            </nav>
           </div>
         </div>
       </footer>
@@ -2249,65 +2446,106 @@ export default function BanijjoMarketingPage() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
-        className="surface-dark fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-[6px] bg-[#650039] hover:bg-[#4D002B] px-4 sm:px-5 py-3 text-xs sm:text-sm font-semibold text-white shadow-soft-xl transition-transform hover:-translate-y-0.5"
+        className="surface-dark fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-4 sm:px-5 py-3 text-xs sm:text-sm font-medium text-white shadow-soft-xl transition-colors duration-150"
       >
-        <MessageCircle className="h-4 w-4 text-[#FF6633]" />
+        <MessageCircle className="h-4 w-4 text-[#FF6633]" strokeWidth={1.75} />
         <span className="hidden sm:inline">
           {lang === "bn" ? "WhatsApp-এ কথা বলুন" : "Chat on WhatsApp"}
         </span>
       </a>
 
+      {/* Native Client Feedback Modal on Home Page */}
+      {feedbackModalOpen && (
+        <div
+          onClick={() => setFeedbackModalOpen(false)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#241C21]/75 backdrop-blur-sm p-4 sm:p-6"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative w-full max-w-3xl rounded-[16px] border border-[#DAD1C7] bg-white overflow-hidden shadow-xl animate-panel-reveal"
+          >
+            <div className="bg-[#241C21] px-4 sm:px-6 py-3 flex items-center justify-between gap-3 text-white">
+              <div className="flex items-center gap-3 min-w-0">
+                <BrandThreeDots size={6} color="#FF6633" />
+                <span className="text-xs sm:text-sm font-semibold truncate">
+                  {lang === "bn"
+                    ? "ক্লায়েন্ট ফিডব্যাক ও প্রজেক্ট রিভিউ"
+                    : "Client feedback & project review"}
+                </span>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setFeedbackModalOpen(false)}
+                className="rounded-[6px] bg-white/10 hover:bg-white/20 p-2 text-white transition-colors"
+                aria-label="Close feedback form"
+              >
+                <X className="h-4 w-4" strokeWidth={1.5} />
+              </button>
+            </div>
+
+            <div className="max-h-[82vh] overflow-y-auto">
+              <ClientFeedbackNativeForm
+                lang={lang}
+                showBanner={true}
+                onSubmittedClose={() => setFeedbackModalOpen(false)}
+              />
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Optional Demo Modal */}
       {demoModalTarget && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#241C21]/60 backdrop-blur-sm p-4">
-          <div className="relative w-full max-w-lg rounded-[12px] border border-[#DAD1C7] bg-white p-6 sm:p-8 shadow-2xl">
+          <div className="relative w-full max-w-lg rounded-[16px] border border-[#DAD1C7] bg-white p-6 sm:p-8 shadow-2xl">
             <button
               type="button"
               onClick={() => setDemoModalTarget(null)}
-              className="absolute top-4 right-4 rounded-[6px] bg-[#FBF6EC] hover:bg-[#DAD1C7]/50 p-2 text-[#241C21]"
+              className="absolute top-4 right-4 rounded-[8px] bg-[#FBF6EC] hover:bg-[#DAD1C7]/50 p-2 text-[#241C21] transition-colors duration-150"
               aria-label="Close modal"
             >
               <X className="h-4 w-4" />
             </button>
 
-            <span className="inline-flex items-center gap-2 rounded-[4px] bg-[#FF6633] px-3 py-1 text-xs font-bold text-[#241C21]">
-              <MonitorPlay className="h-3.5 w-3.5" />
+            <span className="inline-flex items-center gap-2 rounded-[6px] bg-[#FF6633] px-3 py-1 text-xs font-semibold text-[#241C21]">
+              <MonitorPlay className="h-3.5 w-3.5" strokeWidth={1.75} />
               <span>{demoModalTarget}</span>
             </span>
 
-            <h3 className="mt-4 text-xl sm:text-2xl font-bold text-[#241C21]">
+            <h3 className="mt-4 text-xl sm:text-2xl font-semibold text-[#241C21]">
               {lang === "bn"
                 ? "লাইভ ওয়ার্কস্পেস লিংক নিন"
-                : "Get Live Workspace Access"}
+                : "Get live workspace access"}
             </h3>
 
             <p className="mt-2 text-xs sm:text-sm text-[#665C62] leading-relaxed">
               {lang === "bn"
                 ? "WhatsApp-এ মেসেজ দিলে আমরা সাথে সাথে আপনাকে লাইভ লিংক ও লগইন তথ্য পাঠিয়ে দেব।"
-                : "Message us on WhatsApp and we will share the live workspace link and login details right away."}
+                : "Message us on WhatsApp and we will share the live workspace link and login details."}
             </p>
 
             <div className="mt-6 flex flex-col sm:flex-row gap-3">
               <a
                 href={buildWhatsAppUrl(
-                  `Hello Banijjo Studio! Please share the *Live Demo & Login* for: ${demoModalTarget}.`
+                  `Hello Banijjo Studio, please share the *Live Demo & Login* for: ${demoModalTarget}.`
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setDemoModalTarget(null)}
-                className="flex-1 inline-flex items-center justify-center gap-2 rounded-[6px] bg-[#650039] hover:bg-[#4D002B] px-5 py-3.5 text-xs sm:text-sm font-semibold text-white"
+                className="flex-1 inline-flex items-center justify-center gap-2 rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-5 py-3 text-xs sm:text-sm font-medium text-white transition-colors duration-150"
               >
-                <MessageCircle className="h-4 w-4" />
+                <MessageCircle className="h-4 w-4" strokeWidth={1.75} />
                 <span>
                   {lang === "bn"
                     ? "WhatsApp-এ ডেমো লিংক নিন"
-                    : "Request Access on WhatsApp"}
+                    : "Request access on WhatsApp"}
                 </span>
               </a>
               <button
                 type="button"
                 onClick={() => setDemoModalTarget(null)}
-                className="rounded-[6px] border border-[#DAD1C7] bg-[#FBF6EC] px-5 py-3.5 text-xs sm:text-sm font-semibold text-[#241C21]"
+                className="rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] px-5 py-3 text-xs sm:text-sm font-medium text-[#241C21] transition-colors duration-150"
               >
                 {lang === "bn" ? "বন্ধ করুন" : "Close"}
               </button>

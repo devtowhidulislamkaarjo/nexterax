@@ -109,22 +109,22 @@ export function WhatsAppOrderConfigurator({
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <ScrollReveal
           variant="fade-up"
-          className="max-w-2xl mx-auto text-center mb-12 sm:mb-14"
+          className="max-w-2xl mx-auto text-center mb-12"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#650039]">
+          <p className="text-xs font-medium text-[#650039]">
             {lang === "bn"
               ? "কাস্টম লঞ্চ ব্লুপ্রিন্ট"
-              : "Custom Launch Blueprint"}
+              : "Custom launch blueprint"}
           </p>
-          <h2 className="brand-title mt-3 text-2xl sm:text-[40px] sm:leading-[48px] font-bold text-[#241C21]">
+          <h2 className="brand-title mt-2 text-2xl sm:text-4xl font-semibold text-[#241C21]">
             {lang === "bn"
               ? "৬০ সেকেন্ডে আপনার ফ্ল্যাগশিপ স্টোর কনফিগার করুন"
-              : "Build your launch blueprint in 60 seconds"}
+              : "Configure your store launch in 60 seconds"}
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#665C62] leading-relaxed">
             {lang === "bn"
-              ? "কোনো সাইনআপ বা অগ্রিম কার্ড পেমেন্ট লাগবে না। আপনার পছন্দের প্ল্যান, নিশ থিম ও ইন্টিগ্রেশন সিলেক্ট করে সরাসরি আমাদের ইঞ্জিনিয়ারিং টিমের সাথে লাইভ ডেমো বুক করুন।"
-              : "Zero upfront card or account signup. Select your growth tier, niche preset, and integrations — then connect directly with our engineering team on WhatsApp."}
+              ? "কোনো সাইনআপ বা অগ্রিম কার্ড পেমেন্ট লাগবে না। আপনার পছন্দের প্ল্যান, থিম ও ইন্টিগ্রেশন সিলেক্ট করে সরাসরি আমাদের ইঞ্জিনিয়ারিং টিমের সাথে কথা বলুন।"
+              : "No account signup or card required. Select your tier, niche theme, and integrations to connect directly with our engineering team on WhatsApp."}
           </p>
         </ScrollReveal>
 
@@ -132,16 +132,16 @@ export function WhatsAppOrderConfigurator({
           {/* Left Column: Configurator Form */}
           <ScrollReveal
             variant="fade-up"
-            delay={80}
-            className="lg:col-span-7 space-y-7 rounded-[12px] border border-[#DAD1C7] bg-white p-6 sm:p-8 shadow-soft-md"
+            delay={60}
+            className="lg:col-span-7 space-y-6 rounded-[16px] border border-[#DAD1C7] bg-white p-6 sm:p-8 shadow-soft-md"
           >
             {/* Step 1: Package */}
             <div>
-              <div className="flex items-center gap-2.5 mb-3.5">
-                <span className="flex h-6 w-6 items-center justify-center rounded-[4px] bg-[#650039] text-[11px] font-bold text-white tabular-nums">
+              <div className="flex items-center gap-2.5 mb-3">
+                <span className="flex h-6 w-6 items-center justify-center rounded-[6px] bg-[#650039] text-xs font-medium text-white tabular-nums">
                   01
                 </span>
-                <span className="text-sm sm:text-base font-bold text-[#241C21]">
+                <span className="text-sm sm:text-base font-semibold text-[#241C21]">
                   {lang === "bn"
                     ? "প্যাকেজ নির্বাচন করুন"
                     : "Choose your package"}
@@ -155,14 +155,14 @@ export function WhatsAppOrderConfigurator({
                       key={tier.id}
                       type="button"
                       onClick={() => onSelectPlan(tier.id)}
-                      className={`text-left rounded-[8px] p-4 border transition-all ${
+                      className={`text-left rounded-[10px] p-4 border transition-colors duration-150 ${
                         active
-                          ? "border-[#650039] bg-[#F6EBF1] ring-1 ring-[#650039]"
+                          ? "border-[#650039] bg-[#F6EBF1]"
                           : "border-[#DAD1C7] bg-[#FBF6EC] hover:bg-white"
                       }`}
                     >
                       <div className="flex items-start justify-between gap-1">
-                        <span className="text-xs font-semibold text-[#241C21] leading-snug">
+                        <span className="text-xs font-medium text-[#241C21] leading-snug">
                           {tier.name[lang]}
                         </span>
                         <span
@@ -172,13 +172,13 @@ export function WhatsAppOrderConfigurator({
                               : "border-[#DAD1C7] bg-white"
                           }`}
                         >
-                          {active && <Check className="h-2.5 w-2.5 stroke-[3]" />}
+                          {active && <Check className="h-2.5 w-2.5 stroke-[2.5]" />}
                         </span>
                       </div>
-                      <div className="mt-2 text-sm font-bold text-[#650039]">
+                      <div className="mt-2 text-sm font-semibold text-[#650039]">
                         {tier.price[lang]}
                       </div>
-                      <div className="mt-0.5 text-[11px] text-[#665C62]">
+                      <div className="mt-0.5 text-xs text-[#665C62]">
                         {tier.deliveryTime[lang]}
                       </div>
                     </button>
@@ -189,11 +189,11 @@ export function WhatsAppOrderConfigurator({
 
             {/* Step 2: Industry Theme */}
             <div className="pt-4 border-t border-[#DAD1C7]">
-              <div className="flex items-center gap-2.5 mb-3.5">
-                <span className="flex h-6 w-6 items-center justify-center rounded-[4px] bg-[#650039] text-[11px] font-bold text-white tabular-nums">
+              <div className="flex items-center gap-2.5 mb-3">
+                <span className="flex h-6 w-6 items-center justify-center rounded-[6px] bg-[#650039] text-xs font-medium text-white tabular-nums">
                   02
                 </span>
-                <span className="text-sm sm:text-base font-bold text-[#241C21]">
+                <span className="text-sm sm:text-base font-semibold text-[#241C21]">
                   {lang === "bn"
                     ? "দোকানের ধরন বেছে নিন"
                     : "Select your shop theme"}
@@ -207,14 +207,14 @@ export function WhatsAppOrderConfigurator({
                       key={preset.id}
                       type="button"
                       onClick={() => setSelectedIndustry(preset.id)}
-                      className={`text-left rounded-[8px] p-4 border transition-all ${
+                      className={`text-left rounded-[10px] p-4 border transition-colors duration-150 ${
                         active
-                          ? "border-[#650039] bg-[#F6EBF1] ring-1 ring-[#650039]"
+                          ? "border-[#650039] bg-[#F6EBF1]"
                           : "border-[#DAD1C7] bg-[#FBF6EC] hover:bg-white"
                       }`}
                     >
                       <div className="flex items-start justify-between gap-1">
-                        <span className="text-xs font-semibold text-[#241C21] leading-snug">
+                        <span className="text-xs font-medium text-[#241C21] leading-snug">
                           {preset.name[lang]}
                         </span>
                         <span
@@ -224,10 +224,10 @@ export function WhatsAppOrderConfigurator({
                               : "border-[#DAD1C7] bg-white"
                           }`}
                         >
-                          {active && <Check className="h-2.5 w-2.5 stroke-[3]" />}
+                          {active && <Check className="h-2.5 w-2.5 stroke-[2.5]" />}
                         </span>
                       </div>
-                      <div className="mt-1.5 text-[11px] text-[#665C62]">
+                      <div className="mt-1.5 text-xs text-[#665C62]">
                         {preset.badgeText}
                       </div>
                     </button>
@@ -238,18 +238,18 @@ export function WhatsAppOrderConfigurator({
 
             {/* Step 3: Optional Integrations */}
             <div className="pt-4 border-t border-[#DAD1C7]">
-              <div className="flex items-center justify-between mb-3.5">
+              <div className="flex items-center justify-between mb-3">
                 <div className="flex items-center gap-2.5">
-                  <span className="flex h-6 w-6 items-center justify-center rounded-[4px] bg-[#650039] text-[11px] font-bold text-white tabular-nums">
+                  <span className="flex h-6 w-6 items-center justify-center rounded-[6px] bg-[#650039] text-xs font-medium text-white tabular-nums">
                     03
                   </span>
-                  <span className="text-sm sm:text-base font-bold text-[#241C21]">
+                  <span className="text-sm sm:text-base font-semibold text-[#241C21]">
                     {lang === "bn"
                       ? "অতিরিক্ত সুবিধাসমূহ"
                       : "Optional integrations"}
                   </span>
                 </div>
-                <span className="text-xs font-medium text-[#665C62]">
+                <span className="text-xs text-[#665C62]">
                   {lang === "bn" ? "ঐচ্ছিক" : "Optional"}
                 </span>
               </div>
@@ -261,9 +261,9 @@ export function WhatsAppOrderConfigurator({
                       key={addon.id}
                       type="button"
                       onClick={() => toggleAddon(addon.id)}
-                      className={`flex items-center gap-3 rounded-[6px] px-3.5 py-3 text-left text-xs border transition-all ${
+                      className={`flex items-center gap-3 rounded-[8px] px-3.5 py-3 text-left text-xs border transition-colors duration-150 ${
                         checked
-                          ? "border-[#650039] bg-[#F6EBF1] text-[#241C21] font-semibold"
+                          ? "border-[#650039] bg-[#F6EBF1] text-[#241C21] font-medium"
                           : "border-[#DAD1C7] bg-[#FBF6EC] text-[#241C21] hover:bg-white"
                       }`}
                     >
@@ -274,7 +274,7 @@ export function WhatsAppOrderConfigurator({
                             : "border border-[#DAD1C7] bg-white"
                         }`}
                       >
-                        {checked && <Check className="h-3 w-3 stroke-[3]" />}
+                        {checked && <Check className="h-3 w-3 stroke-[2.5]" />}
                       </span>
                       <span className="leading-snug">{addon[lang]}</span>
                     </button>
@@ -372,39 +372,39 @@ export function WhatsAppOrderConfigurator({
 
           {/* Right Column: Clean Proposal Summary Card */}
           <ScrollReveal
-            variant="scale-up"
-            delay={160}
-            className="lg:col-span-5 rounded-[12px] border border-[#DAD1C7] bg-white p-6 sm:p-8 shadow-soft-xl lg:sticky lg:top-24"
+            variant="fade-up"
+            delay={120}
+            className="lg:col-span-5 rounded-[16px] border border-[#DAD1C7] bg-white p-6 sm:p-8 shadow-soft-xl lg:sticky lg:top-24"
           >
             <div className="flex items-start justify-between gap-4 border-b border-[#DAD1C7] pb-5">
               <div>
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-[#650039]">
-                  {lang === "bn" ? "আপনার লঞ্চ সামারি" : "Your Launch Blueprint"}
+                <span className="text-xs font-medium text-[#650039]">
+                  {lang === "bn" ? "আপনার লঞ্চ সামারি" : "Your launch blueprint"}
                 </span>
-                <h3 className="text-lg sm:text-xl font-bold text-[#241C21] mt-1">
+                <h3 className="text-lg sm:text-xl font-semibold text-[#241C21] mt-1">
                   {activePlan.name[lang]}
                 </h3>
-                <div className="mt-1 inline-flex items-center gap-1.5 text-xs font-medium text-[#665C62]">
-                  <Clock className="h-3.5 w-3.5 text-[#650039]" />
+                <div className="mt-1 inline-flex items-center gap-1.5 text-xs text-[#665C62]">
+                  <Clock className="h-3.5 w-3.5 text-[#665C62]" strokeWidth={1.5} />
                   <span>{activePlan.deliveryTime[lang]}</span>
                 </div>
               </div>
               <div className="text-right shrink-0 tabular-nums">
-                <div className="text-xl sm:text-2xl font-bold text-[#650039]">
+                <div className="text-xl sm:text-2xl font-semibold text-[#650039]">
                   {activePlan.price[lang]}
                 </div>
-                <div className="text-[11px] font-semibold text-[#146649] mt-0.5">
-                  {lang === "bn" ? "আজীবন ০% কমিশন" : "0% Commission"}
+                <div className="text-xs font-medium text-[#146649] mt-0.5">
+                  {lang === "bn" ? "আজীবন ০% কমিশন" : "0% commission"}
                 </div>
               </div>
             </div>
 
-            <div className="py-5 space-y-3.5 border-b border-[#DAD1C7] text-xs sm:text-sm">
+            <div className="py-5 space-y-3 border-b border-[#DAD1C7] text-xs sm:text-sm">
               <div className="flex items-center justify-between gap-3">
                 <span className="text-[#665C62]">
-                  {lang === "bn" ? "নির্বাচিত থিম" : "Selected Theme"}
+                  {lang === "bn" ? "নির্বাচিত থিম" : "Selected theme"}
                 </span>
-                <span className="font-semibold text-[#241C21] text-right">
+                <span className="font-medium text-[#241C21] text-right">
                   {activePreset.name[lang]}
                 </span>
               </div>
@@ -412,9 +412,9 @@ export function WhatsAppOrderConfigurator({
               {businessName.trim() && (
                 <div className="flex items-center justify-between gap-3">
                   <span className="text-[#665C62]">
-                    {lang === "bn" ? "দোকানের নাম" : "Shop Name"}
+                    {lang === "bn" ? "দোকানের নাম" : "Shop name"}
                   </span>
-                  <span className="font-semibold text-[#241C21] text-right">
+                  <span className="font-medium text-[#241C21] text-right">
                     {businessName.trim()}
                   </span>
                 </div>
@@ -424,16 +424,19 @@ export function WhatsAppOrderConfigurator({
                 <span className="block text-[#665C62] mb-2">
                   {lang === "bn"
                     ? "নির্বাচিত সুবিধাসমূহ"
-                    : "Included Add-ons"}
+                    : "Included add-ons"}
                 </span>
                 {selectedAddonObjects.length > 0 ? (
                   <div className="flex flex-wrap gap-1.5">
                     {selectedAddonObjects.map((item) => (
                       <span
                         key={item.id}
-                        className="inline-flex items-center gap-1 rounded-[4px] bg-[#FBF6EC] border border-[#DAD1C7] px-2.5 py-1 text-[11px] font-medium text-[#241C21]"
+                        className="inline-flex items-center gap-1.5 rounded-[6px] bg-[#FBF6EC] border border-[#DAD1C7] px-2.5 py-1 text-xs text-[#241C21]"
                       >
-                        <CheckCircle2 className="h-3 w-3 text-[#146649] shrink-0" />
+                        <CheckCircle2
+                          className="h-3.5 w-3.5 text-[#146649] shrink-0"
+                          strokeWidth={1.5}
+                        />
                         <span>{item[lang]}</span>
                       </span>
                     ))}
@@ -449,22 +452,19 @@ export function WhatsAppOrderConfigurator({
             </div>
 
             {/* Clean Message Preview */}
-            <div className="my-5 rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-4">
-              <div className="flex items-center justify-between mb-1.5">
-                <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-[#650039]">
-                  <MessageCircle className="h-3.5 w-3.5" />
-                  <span>
-                    {lang === "bn"
-                      ? "মেসেজ প্রিভিউ"
-                      : "WhatsApp Message Preview"}
-                  </span>
+            <div className="my-5 rounded-[10px] bg-[#FBF6EC] border border-[#DAD1C7] p-4">
+              <div className="flex items-center gap-1.5 mb-1.5 text-xs font-medium text-[#650039]">
+                <MessageCircle className="h-3.5 w-3.5" strokeWidth={1.5} />
+                <span>
+                  {lang === "bn"
+                    ? "মেসেজ প্রিভিউ"
+                    : "WhatsApp message preview"}
                 </span>
-                <BrandThreeDots size={5} color="#FF6633" />
               </div>
               <p className="text-xs text-[#241C21] leading-relaxed">
                 {lang === "bn"
-                  ? `হ্যালো Banijjo Studio! আমি "${activePlan.name.bn}" প্যাকেজে "${activePreset.name.bn}" থিমে আমার দোকান অনলাইনে চালু করতে চাই।`
-                  : `Hello Banijjo Studio! I'd like to set up my "${activePreset.name.en}" shop on the ${activePlan.name.en} package.`}
+                  ? `হ্যালো Banijjo Studio, আমি "${activePlan.name.bn}" প্যাকেজে "${activePreset.name.bn}" থিমে আমার দোকান অনলাইনে চালু করতে চাই।`
+                  : `Hello Banijjo Studio, I would like to set up my "${activePreset.name.en}" shop on the ${activePlan.name.en} package.`}
               </p>
             </div>
 
@@ -472,13 +472,13 @@ export function WhatsAppOrderConfigurator({
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full inline-flex items-center justify-center gap-2 rounded-[6px] bg-[#650039] hover:bg-[#4D002B] px-6 py-4 text-sm sm:text-base font-semibold text-white transition-all"
+              className="w-full inline-flex items-center justify-center gap-2 rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-6 py-3.5 text-sm sm:text-base font-medium text-white transition-colors duration-150"
             >
-              <Send className="h-4 w-4" />
+              <Send className="h-4 w-4" strokeWidth={1.5} />
               <span>
                 {lang === "bn"
                   ? "লাইভ ডেমো ও লঞ্চ স্লট বুক করুন"
-                  : "Lock In Your Launch Walkthrough"}
+                  : "Request launch walkthrough"}
               </span>
             </a>
 

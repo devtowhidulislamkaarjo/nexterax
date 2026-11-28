@@ -19,10 +19,10 @@ export function OtherServicesSection({ lang }: { lang: Lang }) {
         <ScrollReveal variant="fade-up">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-[#DAD1C7]">
             <div>
-              <p className="text-xs font-medium uppercase tracking-[0.14em] text-[#665C62]">
-                {lang === "bn" ? "অন্যান্য সার্ভিস" : "Other Services"}
+              <p className="text-xs font-medium text-[#665C62]">
+                {lang === "bn" ? "অন্যান্য সার্ভিস" : "Other services"}
               </p>
-              <h2 className="brand-title mt-2 text-2xl sm:text-[32px] sm:leading-[40px] font-bold text-[#241C21]">
+              <h2 className="brand-title mt-2 text-2xl sm:text-3xl font-semibold text-[#241C21]">
                 {lang === "bn"
                   ? "কাস্টম ওয়েবসাইট ও সফটওয়্যার ডেভেলপমেন্ট"
                   : "Custom websites, internal tools, and enterprise systems"}

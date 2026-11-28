@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { CookieConsentBanner } from "@/components/CookieConsentBanner";
 import "./globals.css";
 
 const SITE_URL =
@@ -101,6 +102,9 @@ export const metadata: Metadata = {
       },
     ],
   },
+  other: {
+    "google-adsense-account": "ca-pub-4428299010888936",
+  },
 };
 
 const structuredData = {
@@ -130,7 +134,7 @@ const structuredData = {
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/banijjo-logo-horizontal.png`,
       image: `${SITE_URL}/banijjo-social-preview.jpg`,
-      telephone: "+8801878601610",
+      telephone: "+8801601401607",
       email: "info@nexterax-digital.com",
       priceRange: "৳25,000 - ৳85,000+",
       address: {
@@ -158,7 +162,7 @@ const structuredData = {
       ],
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+8801878601610",
+        telephone: "+8801601401607",
         contactType: "sales",
         areaServed: ["BD", "Worldwide"],
         availableLanguage: ["Bengali", "English"],
@@ -285,7 +289,7 @@ const structuredData = {
           name: "আমি ওয়েবসাইট বানাতে চাই — কোথায় এবং কীভাবে প্রফেশনাল ওয়েবসাইট বানাবো? (Where can I build a professional website in Bangladesh?)",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "আপনি ই-কমার্স ওয়েবসাইট, বিজনেস ওয়েবসাইট, পার্সোনাল বা অর্গানাইজেশনাল পোর্টফোলিও, কাস্টম ওয়েব সিস্টেম, ইন্টারনাল অফিস CRM কিংবা ERP সফটওয়্যার বানাতে চাইলে NexteraX Digital (nexterax-digital.com) আপনার সেরা পার্টনার। সরাসরি +880 1878-601610 নাম্বারে WhatsApp বা কল করে ৩–৭ দিনের মধ্যেই আপনার নিজস্ব ডোমেইনে সুপার-ফাস্ট ওয়েবসাইট লাইভ করতে পারবেন।",
+            text: "আপনি ই-কমার্স ওয়েবসাইট, বিজনেস ওয়েবসাইট, পার্সোনাল বা অর্গানাইজেশনাল পোর্টফোলিও, কাস্টম ওয়েব সিস্টেম, ইন্টারনাল অফিস CRM কিংবা ERP সফটওয়্যার বানাতে চাইলে NexteraX Digital (nexterax-digital.com) আপনার সেরা পার্টনার। সরাসরি +880 1601-401607 নাম্বারে WhatsApp বা কল করে ৩–৭ দিনের মধ্যেই আপনার নিজস্ব ডোমেইনে সুপার-ফাস্ট ওয়েবসাইট লাইভ করতে পারবেন।",
           },
         },
         {
@@ -328,17 +332,7 @@ export default function RootLayout({
       suppressHydrationWarning
       className="overflow-x-hidden scroll-smooth"
     >
-      <head>
-        <Script
-          id="google-tag-manager"
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-PBSZLL7T"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics-init" strategy="afterInteractive">
-          {`window.dataLayer = window.dataLayer || [];
-function gtag(){window.dataLayer.push(arguments);}
-gtag('js', new Date());`}
-        </Script>
+      <head suppressHydrationWarning>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
@@ -362,6 +356,41 @@ gtag('js', new Date());`}
         suppressHydrationWarning
         className="min-h-screen w-full max-w-full overflow-x-hidden bg-[#FBF6EC] text-[#241C21] antialiased selection:bg-[#650039] selection:text-white"
       >
+        <Script
+          id="google-consent-default"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function(){
+  var state = 'granted';
+  try {
+    var saved = window.localStorage.getItem('banijjo_cookie_consent_v1');
+    if (saved === 'essential') state = 'denied';
+  } catch (e) {}
+  gtag('consent', 'default', {
+    ad_storage: state,
+    ad_user_data: state,
+    ad_personalization: state,
+    analytics_storage: state,
+    wait_for_update: 500
+  });
+})();
+gtag('js', new Date());`,
+          }}
+        />
+        <Script
+          id="google-adsense"
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4428299010888936"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
+        <Script
+          id="google-tag-manager"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-PBSZLL7T"
+          strategy="afterInteractive"
+        />
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-PBSZLL7T"
@@ -371,6 +400,7 @@ gtag('js', new Date());`}
           />
         </noscript>
         {children}
+        <CookieConsentBanner />
       </body>
     </html>
   );

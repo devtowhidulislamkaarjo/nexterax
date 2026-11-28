@@ -31,101 +31,102 @@ export function FeatureMockup({
 }) {
   if (type === "builder") {
     return (
-      <div className="rounded-[8px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
+      <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#DAD1C7] pb-3 mb-4">
-          <div className="flex items-center gap-2.5">
-            <BrandThreeDots size={7} color="#FF6633" />
-            <span className="text-xs font-semibold text-[#241C21]">
-              Banijjo Builder • Draft #14
+          <div className="flex items-center gap-2">
+            <BrandThreeDots size={6} color="#FF6633" />
+            <span className="text-xs font-medium text-[#241C21]">
+              Banijjo Builder · Draft 14
             </span>
           </div>
-          <div className="flex items-center gap-1.5">
-            <span className="inline-flex items-center gap-1 rounded-[6px] border border-[#DAD1C7] bg-[#FBF6EC] px-2.5 py-1 text-[11px] font-medium text-[#241C21]">
-              <RotateCcw className="h-3 w-3 text-[#665C62]" /> Rollback
+          <div className="flex items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] px-3 py-1 text-xs font-medium text-[#241C21]">
+              <RotateCcw className="h-3.5 w-3.5 text-[#665C62]" strokeWidth={1.5} />
+              <span>Rollback</span>
             </span>
-            <span className="inline-flex items-center gap-1 rounded-[6px] border border-[#DAD1C7] bg-[#FBF6EC] px-2.5 py-1 text-[11px] font-medium text-[#241C21]">
-              <Eye className="h-3 w-3 text-[#665C62]" /> Preview
+            <span className="inline-flex items-center gap-1.5 rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] px-3 py-1 text-xs font-medium text-[#241C21]">
+              <Eye className="h-3.5 w-3.5 text-[#665C62]" strokeWidth={1.5} />
+              <span>Preview</span>
             </span>
-            <span className="inline-flex items-center gap-1 rounded-[6px] bg-[#650039] px-3 py-1 text-[11px] font-semibold text-white">
+            <span className="inline-flex items-center rounded-[8px] bg-[#650039] px-3 py-1 text-xs font-medium text-white">
               Publish
             </span>
           </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-12 gap-3">
-          <div className="sm:col-span-5 space-y-1.5 rounded-[8px] bg-[#FBF6EC] p-3 border border-[#DAD1C7]">
-            <div className="text-[10px] font-semibold uppercase tracking-wider text-[#665C62] mb-2">
-              {lang === "bn" ? "হোমপেজ সেকশন" : "Storefront Sections"}
+          <div className="sm:col-span-5 space-y-2 rounded-[10px] bg-[#FBF6EC] p-3 border border-[#DAD1C7]">
+            <div className="text-xs font-medium text-[#665C62] mb-2">
+              {lang === "bn" ? "হোমপেজ সেকশন" : "Storefront sections"}
             </div>
             {[
-              "1. Hero Banner",
-              "2. Category Grid (6)",
-              "3. Featured Products",
-              "4. Promotion Callout",
-              "5. Shop Notes & FAQ",
+              "1. Hero banner",
+              "2. Category grid (6)",
+              "3. Featured products",
+              "4. Promotion callout",
+              "5. Shop notes & FAQ",
             ].map((item, i) => (
               <div
                 key={item}
-                className={`flex items-center justify-between rounded-[6px] px-2.5 py-2 text-xs ${
+                className={`flex items-center justify-between rounded-[8px] px-3 py-2 text-xs ${
                   i === 1
-                    ? "bg-[#650039] text-white font-semibold"
+                    ? "bg-[#650039] text-white font-medium"
                     : "bg-white text-[#241C21] border border-[#DAD1C7]"
                 }`}
               >
                 <span className="truncate">{item}</span>
                 <MoveVertical
-                  className={`h-3.5 w-3.5 shrink-0 ${
+                  className={`h-4 w-4 shrink-0 ${
                     i === 1 ? "text-white/75" : "text-[#665C62]"
                   }`}
+                  strokeWidth={1.5}
                 />
               </div>
             ))}
           </div>
 
-          <div className="sm:col-span-7 rounded-[8px] bg-[#FBF6EC] p-3.5 border border-[#DAD1C7] flex flex-col justify-between">
+          <div className="sm:col-span-7 rounded-[10px] bg-[#FBF6EC] p-4 border border-[#DAD1C7] flex flex-col justify-between">
             <div>
-              <div className="flex items-center justify-between mb-2.5">
-                <span className="rounded-[4px] bg-[#EAF4F0] px-2 py-0.5 text-[10px] font-semibold text-[#146649]">
-                  Live Preview
+              <div className="flex items-center justify-between mb-3">
+                <span className="rounded-[6px] bg-[#EAF4F0] px-2 py-0.5 text-xs font-medium text-[#146649]">
+                  Live preview
                 </span>
-                <span className="text-[11px] font-medium text-[#665C62]">
+                <span className="text-xs text-[#665C62]">
                   Desktop / Mobile
                 </span>
               </div>
               <div className="rounded-[8px] bg-[#650039] p-4 mb-3 text-white">
-                <div className="text-[10px] font-medium text-white/80">
-                  Your shop, online.
+                <div className="text-xs text-white/80">
+                  Banijjo Organic Food
                 </div>
-                <div className="text-sm font-bold text-white mt-0.5">
+                <div className="text-sm font-semibold text-white mt-1">
                   Sundarban Honey & Pure Ghee
                 </div>
-                <div className="mt-2.5 inline-block rounded-[6px] bg-white px-2.5 py-1 text-[10px] font-semibold text-[#650039]">
-                  Explore Collection
+                <div className="mt-3 inline-block rounded-[6px] bg-white px-3 py-1 text-xs font-medium text-[#650039]">
+                  Explore collection
                 </div>
               </div>
               <div className="grid grid-cols-3 gap-2 tabular-nums">
                 {[
-                  { name: "Honey", price: "BDT 1,250" },
-                  { name: "Ghee", price: "BDT 980" },
-                  { name: "Oil", price: "BDT 1,420" },
+                  { name: "Honey", price: "৳1,250" },
+                  { name: "Ghee", price: "৳980" },
+                  { name: "Oil", price: "৳1,420" },
                 ].map((p) => (
                   <div
                     key={p.name}
-                    className="rounded-[6px] bg-white border border-[#DAD1C7] p-2 text-center"
+                    className="rounded-[8px] bg-white border border-[#DAD1C7] p-2 text-center"
                   >
-                    <div className="text-[10px] font-medium text-[#665C62]">
-                      {p.name}
-                    </div>
-                    <div className="text-[11px] font-bold text-[#241C21] mt-0.5">
+                    <div className="text-xs text-[#665C62]">{p.name}</div>
+                    <div className="text-xs font-semibold text-[#241C21] mt-0.5">
                       {p.price}
                     </div>
                   </div>
                 ))}
               </div>
             </div>
-            <div className="mt-3 pt-2 border-t border-[#DAD1C7] flex items-center justify-between text-[11px] text-[#665C62]">
-              <span>Food • Fashion • Beauty</span>
-              <span className="text-[#146649] font-semibold">Safe Restore</span>
+            <div className="mt-3 pt-2 border-t border-[#DAD1C7] flex items-center justify-between text-xs text-[#665C62]">
+              <span>6 ready themes</span>
+              <span className="text-[#146649] font-medium">1-click restore</span>
             </div>
           </div>
         </div>
@@ -135,71 +136,71 @@ export function FeatureMockup({
 
   if (type === "storefront") {
     return (
-      <div className="rounded-[8px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
-        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-3.5">
+      <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
+        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-4">
           <div className="flex items-center gap-2">
-            <ShoppingBag className="h-4 w-4 text-[#650039]" />
-            <span className="text-xs font-semibold text-[#241C21]">
-              1-Step Guest COD Order
+            <ShoppingBag className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+            <span className="text-xs font-medium text-[#241C21]">
+              1-step guest COD order
             </span>
           </div>
-          <span className="rounded-[4px] bg-[#EAF4F0] px-2.5 py-0.5 text-[10px] font-semibold text-[#146649]">
-            Verified BD Phone
+          <span className="rounded-[6px] bg-[#EAF4F0] px-2.5 py-0.5 text-xs font-medium text-[#146649]">
+            Verified BD phone
           </span>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div className="space-y-2 rounded-[8px] bg-[#FBF6EC] p-3.5 border border-[#DAD1C7]">
-            <div className="text-xs font-semibold text-[#241C21]">
+          <div className="space-y-2 rounded-[10px] bg-[#FBF6EC] p-4 border border-[#DAD1C7]">
+            <div className="text-xs font-medium text-[#241C21]">
               {lang === "bn"
                 ? "ক্রেতার তথ্য (লগইন ছাড়াই)"
-                : "Buyer Details (No Login Needed)"}
+                : "Buyer details (no login needed)"}
             </div>
-            <div className="rounded-[6px] bg-white border border-[#DAD1C7] px-3 py-2 text-xs text-[#241C21]">
+            <div className="rounded-[8px] bg-white border border-[#DAD1C7] px-3 py-2 text-xs text-[#241C21]">
               নাম: মো: রাহাত ইসলাম
             </div>
-            <div className="rounded-[6px] bg-[#EAF4F0] border border-[#146649]/40 px-3 py-2 text-xs text-[#241C21] font-semibold flex items-center justify-between tabular-nums">
-              <span>01878601610</span>
-              <span className="inline-flex items-center gap-1 text-[#146649] text-[11px]">
-                <Check className="h-3.5 w-3.5" /> Valid
+            <div className="rounded-[8px] bg-[#EAF4F0] border border-[#146649]/40 px-3 py-2 text-xs text-[#241C21] font-medium flex items-center justify-between tabular-nums">
+              <span>01601401607</span>
+              <span className="inline-flex items-center gap-1 text-[#146649] text-xs">
+                <Check className="h-3.5 w-3.5" strokeWidth={1.5} /> Valid
               </span>
             </div>
-            <div className="rounded-[6px] bg-white border border-[#DAD1C7] px-3 py-2 text-xs text-[#241C21]">
-              ধানমন্ডি, ঢাকা - ১২০৯
+            <div className="rounded-[8px] bg-white border border-[#DAD1C7] px-3 py-2 text-xs text-[#241C21]">
+              ধানমন্ডি, ঢাকা ১২0৯
             </div>
-            <div className="flex gap-2 text-[11px] tabular-nums">
-              <span className="flex-1 rounded-[6px] bg-[#650039] px-2.5 py-1.5 text-center font-semibold text-white">
+            <div className="flex gap-2 text-xs tabular-nums">
+              <span className="flex-1 rounded-[8px] bg-[#650039] px-3 py-2 text-center font-medium text-white">
                 ঢাকা সিটি (৳60)
               </span>
-              <span className="flex-1 rounded-[6px] bg-white border border-[#DAD1C7] px-2.5 py-1.5 text-center text-[#665C62] font-medium">
+              <span className="flex-1 rounded-[8px] bg-white border border-[#DAD1C7] px-3 py-2 text-center text-[#665C62]">
                 ঢাকার বাইরে (৳120)
               </span>
             </div>
           </div>
 
-          <div className="rounded-[8px] bg-[#FBF6EC] p-3.5 border border-[#DAD1C7] flex flex-col justify-between tabular-nums">
+          <div className="rounded-[10px] bg-[#FBF6EC] p-4 border border-[#DAD1C7] flex flex-col justify-between tabular-nums">
             <div className="space-y-2">
-              <div className="text-xs font-semibold text-[#241C21]">
-                Order #1008 Summary
+              <div className="text-xs font-medium text-[#241C21]">
+                Order #1008 summary
               </div>
               <div className="flex justify-between text-xs text-[#665C62]">
                 <span>Sundarban Honey (1kg)</span>
-                <span className="font-semibold text-[#241C21]">BDT 1,250</span>
+                <span className="font-medium text-[#241C21]">৳1,250</span>
               </div>
               <div className="flex justify-between text-xs text-[#146649] font-medium">
-                <span>Discount (WELCOME100)</span>
-                <span>- BDT 100</span>
+                <span>Discount (WELCOME10)</span>
+                <span>-৳125</span>
               </div>
               <div className="flex justify-between text-xs text-[#665C62]">
                 <span>Delivery (Inside Dhaka)</span>
-                <span>BDT 60</span>
+                <span>৳60</span>
               </div>
-              <div className="border-t border-[#DAD1C7] pt-2 flex justify-between text-sm font-bold text-[#241C21]">
-                <span>Total Due (COD)</span>
-                <span className="text-[#650039]">BDT 1,210</span>
+              <div className="border-t border-[#DAD1C7] pt-2 flex justify-between text-sm font-semibold text-[#241C21]">
+                <span>Total due (COD)</span>
+                <span className="text-[#650039]">৳1,185</span>
               </div>
             </div>
-            <div className="mt-3 rounded-[6px] bg-[#650039] py-2.5 text-center text-xs font-semibold text-white inline-flex items-center justify-center gap-1.5">
-              <CheckCircle2 className="h-3.5 w-3.5" />
+            <div className="mt-3 rounded-[8px] bg-[#650039] py-2.5 text-center text-xs font-medium text-white inline-flex items-center justify-center gap-2">
+              <CheckCircle2 className="h-4 w-4" strokeWidth={1.5} />
               <span>অর্ডার নিশ্চিত করুন</span>
             </div>
           </div>
@@ -210,44 +211,44 @@ export function FeatureMockup({
 
   if (type === "categories") {
     return (
-      <div className="rounded-[8px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
-        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-3.5">
+      <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
+        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-4">
           <div className="flex items-center gap-2">
-            <FolderTree className="h-4 w-4 text-[#650039]" />
-            <span className="text-xs font-semibold text-[#241C21]">
-              Nested Category Tree & Auto Redirects
+            <FolderTree className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+            <span className="text-xs font-medium text-[#241C21]">
+              Nested category tree & auto redirects
             </span>
           </div>
-          <span className="rounded-[4px] bg-[#FBF6EC] border border-[#DAD1C7] px-2.5 py-0.5 text-[10px] font-semibold text-[#665C62]">
-            Drag & Reorder
+          <span className="rounded-[6px] bg-[#FBF6EC] border border-[#DAD1C7] px-2.5 py-0.5 text-xs text-[#665C62]">
+            Drag to reorder
           </span>
         </div>
         <div className="space-y-2 text-xs">
-          <div className="rounded-[6px] bg-[#FBF6EC] border border-[#DAD1C7] p-2.5 flex items-center justify-between">
-            <span className="inline-flex items-center gap-1.5 font-semibold text-[#241C21]">
-              <Folder className="h-3.5 w-3.5 text-[#650039]" />
-              <span>Organic Foods</span>
+          <div className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-3 flex items-center justify-between">
+            <span className="inline-flex items-center gap-2 font-medium text-[#241C21]">
+              <Folder className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+              <span>Organic foods</span>
             </span>
-            <span className="text-[#665C62] font-mono text-[11px]">
+            <span className="text-[#665C62] font-mono text-xs">
               /categories/organic-foods
             </span>
           </div>
-          <div className="ml-5 rounded-[6px] bg-[#F6EBF1] border border-[#650039]/30 p-2.5 flex items-center justify-between">
-            <span className="inline-flex items-center gap-1.5 font-semibold text-[#650039]">
-              <CornerDownRight className="h-3.5 w-3.5 text-[#650039]" />
-              <span>Natural Honey</span>
+          <div className="ml-6 rounded-[8px] bg-[#F6EBF1] border border-[#650039]/30 p-3 flex items-center justify-between">
+            <span className="inline-flex items-center gap-2 font-medium text-[#650039]">
+              <CornerDownRight className="h-4 w-4 text-[#650039]" strokeWidth={1.5} />
+              <span>Natural honey</span>
             </span>
-            <span className="text-[#650039] font-mono text-[11px]">
+            <span className="text-[#650039] font-mono text-xs">
               /organic-foods/honey
             </span>
           </div>
-          <div className="ml-10 rounded-[6px] bg-[#FBF6EC] border border-[#DAD1C7] p-2.5 flex items-center justify-between">
-            <span className="inline-flex items-center gap-1.5 text-[#241C21]">
-              <CornerDownRight className="h-3.5 w-3.5 text-[#665C62]" />
-              <span>Sundarban Raw Honey</span>
+          <div className="ml-12 rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-3 flex items-center justify-between">
+            <span className="inline-flex items-center gap-2 text-[#241C21]">
+              <CornerDownRight className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+              <span>Sundarban raw honey</span>
             </span>
-            <span className="rounded-[4px] bg-[#EAF4F0] px-2 py-0.5 text-[10px] font-semibold text-[#146649]">
-              308 Redirect Active
+            <span className="rounded-[6px] bg-[#EAF4F0] px-2 py-0.5 text-xs font-medium text-[#146649]">
+              308 redirect active
             </span>
           </div>
         </div>
@@ -257,50 +258,44 @@ export function FeatureMockup({
 
   if (type === "inventory") {
     return (
-      <div className="rounded-[8px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
-        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-3.5">
+      <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
+        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-4">
           <div className="flex items-center gap-2">
-            <Layers className="h-4 w-4 text-[#650039]" />
-            <span className="text-xs font-semibold text-[#241C21]">
-              PostgreSQL 17 Stock & Order Safeguards
+            <Layers className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+            <span className="text-xs font-medium text-[#241C21]">
+              PostgreSQL 17 stock & order safeguards
             </span>
           </div>
-          <span className="rounded-[4px] bg-[#EAF4F0] px-2.5 py-0.5 text-[10px] font-semibold text-[#146649]">
-            Protected
+          <span className="rounded-[6px] bg-[#EAF4F0] px-2.5 py-0.5 text-xs font-medium text-[#146649]">
+            ACID protected
           </span>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
           <div className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-3">
-            <div className="text-[#665C62] font-medium text-[11px]">
-              Order Reference
+            <div className="text-[#665C62]">Order reference</div>
+            <div className="font-semibold text-[#241C21] mt-1">
+              No duplicate orders
             </div>
-            <div className="font-bold text-[#241C21] mt-1">
-              No Duplicate Orders
-            </div>
-            <p className="text-[11px] text-[#665C62] mt-1 leading-relaxed">
+            <p className="text-xs text-[#665C62] mt-1 leading-relaxed">
               Repeated mobile taps keep the same order reference instead of creating duplicates.
             </p>
           </div>
           <div className="rounded-[8px] bg-[#F6EBF1] border border-[#650039]/25 p-3">
-            <div className="text-[#650039] font-semibold text-[11px]">
-              Stock Lock
+            <div className="text-[#650039] font-medium">Stock lock</div>
+            <div className="font-semibold text-[#241C21] mt-1">
+              0% overselling
             </div>
-            <div className="font-bold text-[#241C21] mt-1">
-              0% Overselling
-            </div>
-            <p className="text-[11px] text-[#665C62] mt-1 leading-relaxed">
+            <p className="text-xs text-[#665C62] mt-1 leading-relaxed">
               Locks the final item in stock so two buyers never claim the same piece.
             </p>
           </div>
           <div className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-3">
-            <div className="text-[#665C62] font-medium text-[11px]">
-              Exact Totals
+            <div className="text-[#665C62]">Exact totals</div>
+            <div className="font-semibold text-[#241C21] mt-1">
+              Verified prices
             </div>
-            <div className="font-bold text-[#241C21] mt-1">
-              Verified Prices
-            </div>
-            <p className="text-[11px] text-[#665C62] mt-1 leading-relaxed">
-              Prices, discounts, and delivery fees are always verified on the server.
+            <p className="text-xs text-[#665C62] mt-1 leading-relaxed">
+              Prices, discounts, and delivery fees are verified on the server.
             </p>
           </div>
         </div>
@@ -310,62 +305,56 @@ export function FeatureMockup({
 
   if (type === "admin") {
     return (
-      <div className="rounded-[8px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
-        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-3.5">
+      <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
+        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-4">
           <div className="flex items-center gap-2">
-            <TrendingUp className="h-4 w-4 text-[#650039]" />
-            <span className="text-xs font-semibold text-[#241C21]">
-              Merchant Workspace — COD & Cash Breakdown
+            <TrendingUp className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+            <span className="text-xs font-medium text-[#241C21]">
+              Merchant workspace · COD & cash breakdown
             </span>
           </div>
-          <span className="text-[11px] font-medium text-[#665C62]">
-            Today • BDT
-          </span>
+          <span className="text-xs text-[#665C62]">Today · BDT</span>
         </div>
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-3 tabular-nums">
-          <div className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-2.5">
-            <div className="text-[10px] font-medium text-[#665C62]">
-              Placed Orders
-            </div>
-            <div className="text-sm font-bold text-[#241C21] mt-0.5">
-              ৳ 4,85,200
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-3 tabular-nums">
+          <div className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-3">
+            <div className="text-xs text-[#665C62]">Placed orders</div>
+            <div className="text-sm font-semibold text-[#241C21] mt-1">
+              ৳485,200
             </div>
           </div>
-          <div className="rounded-[8px] bg-[#EAF4F0] border border-[#146649]/25 p-2.5">
-            <div className="text-[10px] font-semibold text-[#146649]">
-              Paid (Collected)
+          <div className="rounded-[8px] bg-[#EAF4F0] border border-[#146649]/25 p-3">
+            <div className="text-xs font-medium text-[#146649]">
+              Paid (collected)
             </div>
-            <div className="text-sm font-bold text-[#146649] mt-0.5">
-              ৳ 3,92,500
+            <div className="text-sm font-semibold text-[#146649] mt-1">
+              ৳392,500
             </div>
           </div>
-          <div className="rounded-[8px] bg-[#FDF5E6] border border-[#805100]/25 p-2.5">
-            <div className="text-[10px] font-semibold text-[#805100]">
+          <div className="rounded-[8px] bg-[#FDF5E6] border border-[#805100]/25 p-3">
+            <div className="text-xs font-medium text-[#805100]">
               Pending COD
             </div>
-            <div className="text-sm font-bold text-[#805100] mt-0.5">
-              ৳ 78,400
+            <div className="text-sm font-semibold text-[#805100] mt-1">
+              ৳78,400
             </div>
           </div>
-          <div className="rounded-[8px] bg-[#FBECEE] border border-[#A22A3A]/25 p-2.5">
-            <div className="text-[10px] font-semibold text-[#A22A3A]">
-              Returned
-            </div>
-            <div className="text-sm font-bold text-[#A22A3A] mt-0.5">
-              ৳ 14,300
+          <div className="rounded-[8px] bg-[#FBECEE] border border-[#A22A3A]/25 p-3">
+            <div className="text-xs font-medium text-[#A22A3A]">Returned</div>
+            <div className="text-sm font-semibold text-[#A22A3A] mt-1">
+              ৳14,300
             </div>
           </div>
         </div>
-        <div className="rounded-[6px] bg-[#FBF6EC] border border-[#DAD1C7] p-2.5 flex flex-wrap items-center justify-between gap-1.5 text-[11px] font-medium text-[#241C21]">
-          <span className="text-[#805100] font-semibold">Pending</span>
-          <ArrowRight className="h-3 w-3 text-[#665C62]" />
-          <span className="text-[#245C82] font-semibold">In review</span>
-          <ArrowRight className="h-3 w-3 text-[#665C62]" />
+        <div className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-3 flex flex-wrap items-center justify-between gap-2 text-xs font-medium text-[#241C21]">
+          <span className="text-[#805100]">Pending</span>
+          <ArrowRight className="h-3.5 w-3.5 text-[#665C62]" strokeWidth={1.5} />
+          <span className="text-[#245C82]">In review</span>
+          <ArrowRight className="h-3.5 w-3.5 text-[#665C62]" strokeWidth={1.5} />
           <span>Shipped</span>
-          <ArrowRight className="h-3 w-3 text-[#665C62]" />
-          <span className="inline-flex items-center gap-1 rounded-[4px] bg-[#EAF4F0] px-2 py-0.5 text-[#146649] font-semibold">
+          <ArrowRight className="h-3.5 w-3.5 text-[#665C62]" strokeWidth={1.5} />
+          <span className="inline-flex items-center gap-1 rounded-[6px] bg-[#EAF4F0] px-2 py-0.5 text-[#146649]">
             <span>Paid / Delivered</span>
-            <Check className="h-3 w-3" />
+            <Check className="h-3.5 w-3.5" strokeWidth={1.5} />
           </span>
         </div>
       </div>
@@ -374,45 +363,46 @@ export function FeatureMockup({
 
   if (type === "security") {
     return (
-      <div className="rounded-[8px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
-        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-3.5">
+      <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
+        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-4">
           <div className="flex items-center gap-2">
-            <ShieldCheck className="h-4 w-4 text-[#650039]" />
-            <span className="text-xs font-semibold text-[#241C21]">
-              Team Roles & Encrypted API Vault
+            <ShieldCheck className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+            <span className="text-xs font-medium text-[#241C21]">
+              Team roles & encrypted API vault
             </span>
           </div>
-          <span className="rounded-[4px] bg-[#EAF4F0] px-2.5 py-0.5 text-[10px] font-semibold text-[#146649]">
-            2FA Enabled
+          <span className="rounded-[6px] bg-[#EAF4F0] px-2.5 py-0.5 text-xs font-medium text-[#146649]">
+            2FA enabled
           </span>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
           {[
             {
-              role: "Shop Owner",
-              access: "Full Settings + 2FA + Encrypted Keys",
+              role: "Shop owner",
+              access: "Full settings, 2FA & encrypted keys",
             },
             {
-              role: "Store Manager",
-              access: "Products, Orders, Discounts & Reports",
+              role: "Store manager",
+              access: "Products, orders, discounts & reports",
             },
             {
-              role: "Order Operator",
-              access: "Confirm & Ship Orders Only",
+              role: "Order operator",
+              access: "Confirm & ship parcels only",
             },
             {
-              role: "Content Editor",
-              access: "Storefront Pages, Photos & SEO Only",
+              role: "Content editor",
+              access: "Storefront pages, photos & SEO only",
             },
           ].map((r) => (
             <div
               key={r.role}
               className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-3"
             >
-              <div className="flex items-center gap-1.5 font-semibold text-[#241C21]">
-                <Lock className="h-3.5 w-3.5 text-[#650039]" /> {r.role}
+              <div className="flex items-center gap-2 font-medium text-[#241C21]">
+                <Lock className="h-3.5 w-3.5 text-[#665C62]" strokeWidth={1.5} />
+                <span>{r.role}</span>
               </div>
-              <div className="text-[11px] text-[#665C62] mt-1">{r.access}</div>
+              <div className="text-xs text-[#665C62] mt-1">{r.access}</div>
             </div>
           ))}
         </div>
@@ -422,30 +412,30 @@ export function FeatureMockup({
 
   if (type === "seo") {
     return (
-      <div className="rounded-[8px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
-        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-3.5">
+      <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
+        <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-4">
           <div className="flex items-center gap-2">
-            <Search className="h-4 w-4 text-[#650039]" />
-            <span className="text-xs font-semibold text-[#241C21]">
-              Search & Link Preview Output
+            <Search className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+            <span className="text-xs font-medium text-[#241C21]">
+              Search & link preview output
             </span>
           </div>
-          <span className="rounded-[4px] bg-[#EBF2F7] px-2.5 py-0.5 text-[10px] font-semibold text-[#245C82]">
-            JSON-LD Schema
+          <span className="rounded-[6px] bg-[#EBF2F7] px-2.5 py-0.5 text-xs font-medium text-[#245C82]">
+            JSON-LD schema
           </span>
         </div>
-        <div className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-3.5 space-y-2">
-          <div className="text-[11px] font-medium text-[#146649]">
+        <div className="rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-4 space-y-2">
+          <div className="text-xs text-[#146649]">
             https://yourshop.com › products › sundarban-honey
           </div>
-          <div className="text-sm font-bold text-[#650039]">
-            Sundarban Raw Khalisha Honey (1kg) — Pure & Natural
+          <div className="text-sm font-semibold text-[#650039]">
+            Sundarban Raw Khalisha Honey (1kg)
           </div>
           <div className="text-xs text-[#665C62] leading-relaxed tabular-nums">
-            <span className="text-[#146649] font-semibold">
-              In Stock · BDT 1,250.00
+            <span className="text-[#146649] font-medium">
+              In stock · ৳1,250
             </span>{" "}
-            — Show a price, a photo, and the exact details buyers ask for in search and social previews.
+            — Live price, stock status, and structured product details in Google and social previews.
           </div>
         </div>
       </div>
@@ -453,30 +443,33 @@ export function FeatureMockup({
   }
 
   return (
-    <div className="rounded-[8px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
-      <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-3.5">
+    <div className="rounded-[12px] border border-[#DAD1C7] bg-white p-4 sm:p-5 shadow-soft-md text-[#241C21]">
+      <div className="flex items-center justify-between border-b border-[#DAD1C7] pb-3 mb-4">
         <div className="flex items-center gap-2">
-          <Globe className="h-4 w-4 text-[#650039]" />
-          <span className="text-xs font-semibold text-[#241C21]">
-            A Shop of Your Own
+          <Globe className="h-4 w-4 text-[#665C62]" strokeWidth={1.5} />
+          <span className="text-xs font-medium text-[#241C21]">
+            Single-brand deployment
           </span>
         </div>
-        <span className="rounded-[4px] bg-[#EAF4F0] px-2.5 py-0.5 text-[10px] font-semibold text-[#146649]">
-          100% Isolated
+        <span className="rounded-[6px] bg-[#EAF4F0] px-2.5 py-0.5 text-xs font-medium text-[#146649]">
+          100% isolated
         </span>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
         {[
-          "Your Own Custom Domain & SSL",
-          "Dedicated PostgreSQL Database",
-          "Guided Shop Setup Wizard",
-          "0% Sales Commission Forever",
+          "Your own custom domain & SSL",
+          "Dedicated PostgreSQL 17 database",
+          "Guided shop setup wizard",
+          "0% sales commission forever",
         ].map((item) => (
           <div
             key={item}
-            className="flex items-center gap-2 rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-3 font-semibold text-[#241C21]"
+            className="flex items-center gap-2 rounded-[8px] bg-[#FBF6EC] border border-[#DAD1C7] p-3 font-medium text-[#241C21]"
           >
-            <CheckCircle2 className="h-4 w-4 text-[#146649] shrink-0" />
+            <CheckCircle2
+              className="h-4 w-4 text-[#146649] shrink-0"
+              strokeWidth={1.5}
+            />
             <span>{item}</span>
           </div>
         ))}
