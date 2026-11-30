@@ -32,9 +32,9 @@ export default function ClientFeedbackPage() {
   );
 
   return (
-    <div className="min-h-screen w-full max-w-full overflow-x-hidden flex flex-col bg-[#FBF6EC] text-[#241C21]">
+    <div className="min-h-screen w-full max-w-full overflow-x-hidden flex flex-col pt-[72px] bg-[#FBF6EC] text-[#241C21]">
       {/* Branded Header */}
-      <header className="sticky top-0 z-50 border-b border-[#DAD1C7] bg-white/95 backdrop-blur-md">
+      <header className="fixed top-0 inset-x-0 z-50 border-b border-[#DAD1C7] bg-white/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8 h-[72px]">
           <Link
             href="/"

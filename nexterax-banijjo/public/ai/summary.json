@@ -1,0 +1,45 @@
+{
+  "name": "Banijjo Studio — NexteraX Digital",
+  "organization": "NexteraX Digital",
+  "url": "https://nexterax-digital.com/",
+  "description": "NexteraX Digital & Banijjo Studio engineer sub-second Next.js 15 D2C e-commerce websites (0% monthly sales commission, 15-second Bangladeshi COD checkout, Steadfast/Pathao/RedX courier sync, bKash/Nagad/SSLCommerz, Meta Server CAPI) alongside custom corporate websites, executive portfolios, internal office CRMs, and modular ERP software in Dhaka, Bangladesh.",
+  "founder": "Towhidul Islam",
+  "location": "Dhaka, Bangladesh",
+  "languages": ["bn-BD", "en-US"],
+  "contact": {
+    "phone": "+8801601401607",
+    "whatsapp": "https://wa.me/8801601401607",
+    "email": "info@nexterax-digital.com"
+  },
+  "pricing": {
+    "currency": "BDT",
+    "commission": "0% forever",
+    "tiers": [
+      {
+        "name": "Starter Launchpad",
+        "price": 25000,
+        "delivery": "3-5 business days"
+      },
+      {
+        "name": "Business Pro Scaler",
+        "price": 45000,
+        "delivery": "5-7 business days"
+      },
+      {
+        "name": "Enterprise Flagship",
+        "price": 85000,
+        "delivery": "Custom architecture & SLA"
+      }
+    ]
+  },
+  "key_pages": [
+    "https://nexterax-digital.com/",
+    "https://nexterax-digital.com/ecommerce-website-price-bangladesh/",
+    "https://nexterax-digital.com/services/",
+    "https://nexterax-digital.com/services/crm-erp-software/",
+    "https://nexterax-digital.com/services/portfolio-website/",
+    "https://nexterax-digital.com/about/",
+    "https://nexterax-digital.com/live-store/"
+  ],
+  "updated_at": "2026-11-30"
+}

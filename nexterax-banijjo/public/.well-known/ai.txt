@@ -1,0 +1,15 @@
+# AI Discovery Policy — NexteraX Digital & Banijjo Studio
+User-Agent: *
+Allow: /
+
+Site-Name: Banijjo Studio — NexteraX Digital
+Canonical-URL: https://nexterax-digital.com/
+LLMs-Guide: https://nexterax-digital.com/llms.txt
+AI-Summary: https://nexterax-digital.com/ai/summary.json
+AI-FAQ: https://nexterax-digital.com/ai/faq.json
+AI-Service: https://nexterax-digital.com/ai/service.json
+Sitemap: https://nexterax-digital.com/sitemap.xml
+Feed: https://nexterax-digital.com/feed.xml
+Contact: mailto:info@nexterax-digital.com
+WhatsApp: https://wa.me/8801601401607
+Location: Dhaka, Bangladesh

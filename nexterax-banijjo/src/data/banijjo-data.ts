@@ -710,14 +710,13 @@ export const PRICING_TIERS: PricingTier[] = [
     price: { en: "৳25,000", bn: "৳২৫,০০০" },
     deliveryTime: { en: "Live in 3–5 days", bn: "৩–৫ দিনেই লাইভ স্টোর" },
     description: {
-      en: "Move beyond inbox chaos with a fast, brand-owned Next.js store, visual builder, and 1-step COD checkout.",
+      en: "Move beyond inbox chaos with a fast, brand-owned Next.js store, product & order dashboard, and 1-step COD checkout.",
       bn: "ফেসবুক পেজ থেকে নিজের নামে প্রফেশনাল D2C ব্র্যান্ড শুরু করার কমপ্লিট ও দ্রুতগতির ফাউন্ডেশন।",
     },
     features: {
       en: [
         "Dedicated Next.js 15 Storefront + Express/PostgreSQL 17 Engine",
         "1 Conversion-Tested Niche Theme (IT, Super Shop, Food, Fashion, Beauty or Home)",
-        "No-Code Visual Studio with 12+ Drag & Drop Sections",
         "Unlimited Nested Categories & Custom Mega Menus",
         "15-Second Guest COD Checkout & Dhaka/Nationwide Zones",
         "Merchant Workspace, Order Pipeline & Promo Code Engine",
@@ -726,7 +725,6 @@ export const PRICING_TIERS: PricingTier[] = [
       bn: [
         "নিজস্ব ডোমেইনে সুপার-ফাস্ট Next.js 15 স্টোরফ্রন্ট ও PostgreSQL ব্যাকএন্ড",
         "যেকোনো ১টি প্রিমিয়াম নিশ থিম (আইটি, সুপার শপ, ফুড, ফ্যাশন, বিউটি বা হোম)",
-        "১২+ সেকশনসহ নো-কোড ভিজ্যুয়াল স্টোর বিল্ডার",
         "আনলিমিটেড ক্যাটাগরি ট্রি ও কাস্টম মেগা মেনু",
         "১৫-সেকেন্ড গেস্ট COD চেকআউট ও ডেলিভারি জোন রুলস",
         "অর্ডার ও ক্যাশফ্লো ড্যাশবোর্ড এবং প্রোমো কুপন ইঞ্জিন",
@@ -741,13 +739,14 @@ export const PRICING_TIERS: PricingTier[] = [
     price: { en: "৳45,000", bn: "৳৪৫,০০০" },
     deliveryTime: { en: "5–7 days turnkey setup", bn: "৫–৭ দিনে ফুল রেডি লঞ্চ" },
     description: {
-      en: "Our most popular turnkey setup for brands running paid Meta/TikTok ads who want automated couriers, payments & catalog launch.",
-      bn: "যারা নিয়মিত অ্যাড চালান এবং কুরিয়ার, পেমেন্ট, Meta Pixel ও প্রোডাক্টসহ সম্পূর্ণ রেডি ফ্ল্যাগশিপ স্টোর চান—তাদের জন্য সেরা প্ল্যান।",
+      en: "Our most popular turnkey setup for brands running paid Meta/TikTok ads who want the 12+ block visual builder, couriers, payments & catalog launch.",
+      bn: "যারা নিয়মিত অ্যাড চালান এবং নো-কোড ভিজ্যুয়াল বিল্ডার, কুরিয়ার, পেমেন্ট, Meta Pixel ও প্রোডাক্টসহ সম্পূর্ণ রেডি ফ্ল্যাগশিপ স্টোর চান—তাদের জন্য সেরা প্ল্যান।",
     },
     popular: true,
     features: {
       en: [
         "Everything in Starter Launchpad",
+        "No-Code Visual Studio with 12+ Drag & Drop Sections & 1-Click Rollback",
         "All 6 Niche Themes Unlocked + Tailored Brand Palette & Styling",
         "Courier Integration (Steadfast / Pathao / RedX) + bKash / SSLCommerz",
         "4 Staff Roles (Owner, Manager, Moderator, Designer) + 2FA Security",
@@ -757,6 +756,7 @@ export const PRICING_TIERS: PricingTier[] = [
       ],
       bn: [
         "স্টার্টার লঞ্চপ্যাডের সকল ফিচার অন্তর্ভুক্ত",
+        "১২+ সেকশনসহ নো-কোড ভিজ্যুয়াল স্টোর বিল্ডার ও ১-ক্লিক সেফ রোলব্যাক",
         "৬টি প্রো থিম আনলক + আপনার ব্র্যান্ড গাইডলাইন অনুযায়ী কাস্টম স্টাইলিং",
         "Steadfast / Pathao / RedX কুরিয়ার ও bKash / SSLCommerz গেটওয়ে ইন্টিগ্রেশন",
         "মডারেটর ও টিমের জন্য ৪টি আলাদা রোল + ওনার 2FA সিকিউরিটি",

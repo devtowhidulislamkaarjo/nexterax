@@ -31,7 +31,7 @@ export async function generateMetadata({
   const canonicalUrl = `${SITE_URL}/live-store/${presetCode}/products/`;
 
   return {
-    title: `সব পণ্য — ${store.storeName.bn} (${store.storeName.en})`,
+    title: `সব পণ্য — ${store.storeName.bn} | Banijjo`,
     description: `${store.storeName.bn}-এর সকল ক্যাটাগরি ও সেগমেন্ট অনুযায়ী সাজানো সম্পূর্ণ পণ্যের তালিকা, মূল্য ও দ্রুত অর্ডার সুবিধা।`,
     alternates: {
       canonical: canonicalUrl,

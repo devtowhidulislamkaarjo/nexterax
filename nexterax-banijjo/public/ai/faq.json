@@ -1,0 +1,26 @@
+{
+  "site": "https://nexterax-digital.com/",
+  "updated_at": "2026-11-30",
+  "faqs": [
+    {
+      "question": "বাংলাদেশে একটি প্রফেশনাল ই-কমার্স ওয়েবসাইট বানানোর খরচ কত? (What is the e-commerce website price in Bangladesh?)",
+      "answer": "NexteraX Digital-এর Banijjo Studio (Next.js 15) ই-কমার্স প্ল্যাটফর্মের এককালীন খরচ স্টার্টার লঞ্চপ্যাড ২৫,০০০ টাকা (৩–৫ দিনে লাইভ), বিজনেস প্রো স্কেলার ৪৫,০০০ টাকা (কুরিয়ার, বিকাশ, Server CAPI ও ৩০টি প্রোডাক্ট আপলোডসহ ৫–৭ দিনে রেডি) এবং এন্টারপ্রাইজ ফ্ল্যাগশিপ ৮৫,০০০+ টাকা—আজীবন ০% সেলস কমিশনে।"
+    },
+    {
+      "question": "Why choose Banijjo Studio over WordPress WooCommerce, Shopify, or monthly F-Commerce builders in Bangladesh?",
+      "answer": "WordPress/WooCommerce sites often take 4–8 seconds on mobile data and break during plugin updates, while Shopify and local SaaS F-commerce builders charge recurring monthly fees without giving you database ownership. Banijjo Studio loads under 0.8 seconds on Next.js 15, includes a native 15-second Bangladeshi guest Cash-on-Delivery (COD) checkout, tracks real paid vs. pending courier COD cashflow, and gives you 100% domain and PostgreSQL 17 database ownership with 0% monthly commission."
+    },
+    {
+      "question": "Which Bangladeshi couriers, payment gateways, and ad tracking tools are integrated?",
+      "answer": "Banijjo Studio integrates natively with Steadfast, Pathao, RedX, eCourier, and Paperfly couriers, bKash, Nagad, and SSLCommerz payment gateways, plus Meta Pixel, Facebook Conversions API (Server CAPI), Google Analytics 4, and JSON-LD rich schema."
+    },
+    {
+      "question": "Can NexteraX Digital build custom internal office CRM software, ERP systems, and corporate or personal portfolio websites?",
+      "answer": "Yes. Beyond D2C e-commerce, NexteraX Digital engineers private internal sales & admission CRMs (executive KPI boards, lead pipelines, follow-up alerts, due ledgers), modular SME/Enterprise ERP suites (multi-warehouse inventory, double-entry accounts, HR payroll), and fast bilingual corporate, legal, and personal portfolio websites."
+    },
+    {
+      "question": "Can I test live Bangladeshi store templates before ordering?",
+      "answer": "Yes. You can test 6 full standalone storefronts right now at https://nexterax-digital.com/live-store/ covering Organic Food, Fashion & Boutique, Cosmetics & Skincare, IT & Gadgets, Super Shop & Daily Mart, and Home Appliances in both desktop and mobile simulator views."
+    }
+  ]
+}

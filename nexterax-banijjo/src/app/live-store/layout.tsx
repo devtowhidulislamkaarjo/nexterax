@@ -4,8 +4,7 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 export const metadata: Metadata = {
-  title:
-    "লাইভ ই-কমার্স ডেমো স্টোর — ফুড, ফ্যাশন, বিউটি, আইটি ও সুপার শপ থিম | Banijjo Studio",
+  title: "Banijjo Studio — ৬টি লাইভ ই-কমার্স ডেমো স্টোর",
   description:
     "Banijjo Studio-র ৬টি লাইভ ই-কমার্স ওয়েবসাইট থিম (অর্গানিক ফুড, ফ্যাশন ও বুটিক, বিউটি স্টুডিও, আইটি ও গ্যাজেট শপ, সুপার শপ এবং হোম অ্যাপ্লায়েন্স) ও ১৫-সেকেন্ড COD চেকআউট সরাসরি চালিয়ে দেখুন।",
   keywords: [

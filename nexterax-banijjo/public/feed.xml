@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Banijjo Studio — NexteraX Digital Updates &amp; Guides</title>
+    <link>https://nexterax-digital.com/</link>
+    <description>Sub-second Next.js 15 e-commerce storefronts, transparent Bangladesh website pricing guides, custom CRM/ERP software, and portfolio engineering by NexteraX Digital in Dhaka.</description>
+    <language>bn-BD</language>
+    <lastBuildDate>Mon, 30 Nov 2026 17:00:00 +0600</lastBuildDate>
+    <atom:link href="https://nexterax-digital.com/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>E-Commerce Website Price in Bangladesh (2026 Guide): Next.js 15 vs. WooCommerce &amp; Monthly SaaS</title>
+      <link>https://nexterax-digital.com/ecommerce-website-price-bangladesh/</link>
+      <guid isPermaLink="true">https://nexterax-digital.com/ecommerce-website-price-bangladesh/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 +0600</pubDate>
+      <description>Complete breakdown of e-commerce website costs in Bangladesh (BDT 25,000 to BDT 85,000+), 3-year ownership savings vs. recurring SaaS builders, courier &amp; bKash integrations, and 6 live store demos.</description>
+    </item>
+
+    <item>
+      <title>Custom Internal Sales CRM &amp; Modular ERP Software Engineering in Bangladesh</title>
+      <link>https://nexterax-digital.com/services/crm-erp-software/</link>
+      <guid isPermaLink="true">https://nexterax-digital.com/services/crm-erp-software/</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 +0600</pubDate>
+      <description>How Bangladeshi education consultancies, agencies, and trading houses replace spreadsheets with private lead pipelines, executive call KPI boards, due ledgers, and multi-warehouse ERP software with zero per-seat monthly rent.</description>
+    </item>
+
+    <item>
+      <title>Corporate, Legal &amp; Personal Portfolio Website Development in Dhaka</title>
+      <link>https://nexterax-digital.com/services/portfolio-website/</link>
+      <guid isPermaLink="true">https://nexterax-digital.com/services/portfolio-website/</guid>
+      <pubDate>Mon, 30 Nov 2026 14:00:00 +0600</pubDate>
+      <description>Fast bilingual corporate websites, chamber &amp; tax portals with interactive calculators, and custom personal domains engineered on Next.js 15.</description>
+    </item>
+
+    <item>
+      <title>6 Standalone Bangladeshi E-Commerce Storefront Demos Live with Mobile Viewport Simulator</title>
+      <link>https://nexterax-digital.com/live-store/</link>
+      <guid isPermaLink="true">https://nexterax-digital.com/live-store/</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 +0600</pubDate>
+      <description>Test Organic Food, Fashion &amp; Boutique, Cosmetics, IT &amp; Gadgets, Super Shop, and Home Appliances storefronts with 15-second COD checkout and bKash/SSLCommerz flows.</description>
+    </item>
+  </channel>
+</rss>

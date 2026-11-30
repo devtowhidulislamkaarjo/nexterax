@@ -31,7 +31,7 @@ export async function generateMetadata({
   const canonicalUrl = `${SITE_URL}/live-store/${presetCode}/categories/`;
 
   return {
-    title: `সকল ক্যাটাগরি — ${store.storeName.bn} (${store.storeName.en})`,
+    title: `সকল ক্যাটাগরি — ${store.storeName.bn} | Banijjo`,
     description: `${store.storeName.bn}-এর ${store.categories.length}টি প্রধান ক্যাটাগরি ও সাব-ক্যাটাগরি অনুযায়ী পণ্য ব্রাউজ করুন।`,
     alternates: {
       canonical: canonicalUrl,

@@ -5,8 +5,7 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 export const metadata: Metadata = {
-  title:
-    "গোপনীয়তা নীতিমালা (Privacy Policy) — Banijjo Studio | NexteraX Digital",
+  title: "গোপনীয়তা নীতিমালা (Privacy) — Banijjo Studio",
   description:
     "NexteraX Digital ও Banijjo Studio-এর গোপনীয়তা নীতিমালা, ডাটা সুরক্ষা, Google AdSense বিজ্ঞাপন কুকিজ এবং ব্যবহারকারীর অধিকার সংক্রান্ত বিস্তারিত তথ্য।",
   alternates: {

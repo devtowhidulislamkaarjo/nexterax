@@ -2,6 +2,19 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Hybrid Brand Subset:
+   Strictly maps ONLY Bengali digits ০-৯ (U+09E6-09EF) and Taka sign ৳ (U+09F3)
+   to our 7 KB local variable WOFF2 so '১' never clips across weights 400-700,
+   while 100% of Bangla headings & body copy remain in official Hind Siliguri. */
+@font-face {
+  font-family: "BanglaDigits";
+  src: url("/fonts/bangla-digits.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+09E6-09EF, U+09F3;
+}
+
 :root {
   --banijjo-burgundy: #650039;
   --banijjo-coral: #ff6633;
@@ -23,10 +36,11 @@ html {
 body {
   background-color: #fbf6ec;
   color: #241c21;
+  font-family: "DM Sans", "BanglaDigits", "Hind Siliguri", system-ui, -apple-system, sans-serif;
   text-rendering: optimizeLegibility;
 }
 
-/* Hind Siliguri Bangla rhythm — tight hero display & comfortable reading */
+/* Hind Siliguri Bangla rhythm per Brand Identity Manual — tight hero display & comfortable reading */
 html[lang="bn"] h1 {
   letter-spacing: 0 !important;
   line-height: 1.18;

@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/live-store/page": "app/live-store/page.js",
+  "/services/page": "app/services/page.js",
+  "/live-store/[preset]/page": "app/live-store/[preset]/page.js"
+}

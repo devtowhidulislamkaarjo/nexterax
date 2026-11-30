@@ -4,8 +4,7 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 export const metadata: Metadata = {
-  title:
-    "ক্লায়েন্ট ফিডব্যাক ও প্রজেক্ট রিভিউ — NexteraX Digital | Banijjo Studio",
+  title: "ক্লায়েন্ট ফিডব্যাক ও রিভিউ — NexteraX Digital",
   description:
     "NexteraX Digital-এর সাথে আপনার ওয়েবসাইট, পোর্টফোলিও, ই-কমার্স স্টোরফ্রন্ট, সিআরএম বা ইআরপি প্রজেক্টের অভিজ্ঞতা শেয়ার করুন।",
   alternates: {

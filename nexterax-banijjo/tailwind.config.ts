@@ -47,6 +47,7 @@ const config: Config = {
       fontFamily: {
         sans: [
           "DM Sans",
+          "BanglaDigits",
           "Hind Siliguri",
           "system-ui",
           "-apple-system",
@@ -54,6 +55,7 @@ const config: Config = {
         ],
         display: [
           "DM Sans",
+          "BanglaDigits",
           "Hind Siliguri",
           "system-ui",
           "sans-serif",

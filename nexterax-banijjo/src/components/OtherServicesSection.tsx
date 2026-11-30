@@ -44,36 +44,47 @@ export function OtherServicesSection({ lang }: { lang: Lang }) {
         </ScrollReveal>
 
         <div className="divide-y divide-[#DAD1C7] border-b border-[#DAD1C7]">
-          {CUSTOM_ENGINEERING_SERVICES.map((service, idx) => (
-            <ScrollReveal
-              key={service.id}
-              variant="fade-up"
-              delay={idx * 40}
-            >
-              <Link
-                href={`/services#${service.id}`}
-                className="group py-5 sm:py-6 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 sm:gap-8 transition-colors hover:bg-[#FBF6EC]/50 px-2 -mx-2 rounded-[6px]"
+          {CUSTOM_ENGINEERING_SERVICES.map((service, idx) => {
+            const targetHref =
+              service.id === "internal-office-crm" || service.id === "erp-build"
+                ? "/services/crm-erp-software/"
+                : service.id === "personal-portfolio" ||
+                    service.id === "organizational-portfolio" ||
+                    service.id === "website-development"
+                  ? "/services/portfolio-website/"
+                  : `/services/#${service.id}`;
+
+            return (
+              <ScrollReveal
+                key={service.id}
+                variant="fade-up"
+                delay={idx * 40}
               >
-                <div className="flex items-baseline gap-4 sm:w-5/12 shrink-0">
-                  <span className="text-xs font-medium text-[#665C62] tabular-nums">
-                    {service.number}
+                <Link
+                  href={targetHref}
+                  className="group py-5 sm:py-6 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 sm:gap-8 transition-colors hover:bg-[#FBF6EC]/50 px-2 -mx-2 rounded-[6px]"
+                >
+                  <div className="flex items-baseline gap-4 sm:w-5/12 shrink-0">
+                    <span className="text-xs font-medium text-[#665C62] tabular-nums">
+                      {service.number}
+                    </span>
+                    <h3 className="text-base sm:text-lg font-semibold text-[#241C21] group-hover:text-[#650039] transition-colors">
+                      {service.title[lang]}
+                    </h3>
+                  </div>
+
+                  <p className="text-sm text-[#665C62] sm:flex-1 pl-7 sm:pl-0">
+                    {service.summary[lang]}
+                  </p>
+
+                  <span className="hidden sm:inline-flex items-center gap-1 text-xs font-medium text-[#665C62] group-hover:text-[#241C21] shrink-0 transition-colors">
+                    <span>{lang === "bn" ? "বিস্তারিত" : "Details"}</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" />
                   </span>
-                  <h3 className="text-base sm:text-lg font-semibold text-[#241C21] group-hover:text-[#650039] transition-colors">
-                    {service.title[lang]}
-                  </h3>
-                </div>
-
-                <p className="text-sm text-[#665C62] sm:flex-1 pl-7 sm:pl-0">
-                  {service.summary[lang]}
-                </p>
-
-                <span className="hidden sm:inline-flex items-center gap-1 text-xs font-medium text-[#665C62] group-hover:text-[#241C21] shrink-0 transition-colors">
-                  <span>{lang === "bn" ? "বিস্তারিত" : "Details"}</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </span>
-              </Link>
-            </ScrollReveal>
-          ))}
+                </Link>
+              </ScrollReveal>
+            );
+          })}
         </div>
       </div>
     </section>

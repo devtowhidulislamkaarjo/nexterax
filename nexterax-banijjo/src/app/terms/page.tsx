@@ -5,8 +5,7 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 export const metadata: Metadata = {
-  title:
-    "ব্যবহারের শর্তাবলী (Terms of Service) — Banijjo Studio | NexteraX Digital",
+  title: "ব্যবহারের শর্তাবলী (Terms) — Banijjo Studio",
   description:
     "Banijjo Studio ই-কমার্স প্ল্যাটফর্ম এবং NexteraX Digital-এর কাস্টম ওয়েবসাইট, CRM ও ERP ডেভেলপমেন্ট সেবার আইনগত শর্তাবলী।",
   alternates: {

@@ -27,7 +27,7 @@ export async function generateMetadata({
   const presetCode = resolvePresetCode(rawPreset);
   const store = LIVE_STORE_PRESETS[presetCode];
 
-  const title = `${store.storeName.bn} (${store.storeName.en}) — অনলাইন শপ`;
+  const title = `${store.storeName.bn} — ${store.storeName.en}`;
   const description = `${store.tagline.bn} — ${store.categories
     .map((c) => c.name.bn)
     .join(", ")} ক্যাটাগরিতে দ্রুত হোম ডেলিভারি ও ক্যাশ অন ডেলিভারি সুবিধা।`;

@@ -359,10 +359,58 @@ export default function CustomServicesPage() {
     },
   ];
 
+  const servicesHubSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://nexterax-digital.com/services/#webpage",
+        url: "https://nexterax-digital.com/services/",
+        name: "ওয়েবসাইট, পোর্টফোলিও, CRM ও ERP ডেভেলপমেন্ট সার্ভিস — NexteraX Digital",
+        datePublished: "2026-01-15T00:00:00+06:00",
+        dateModified: "2026-11-30T00:00:00+06:00",
+        isPartOf: { "@id": "https://nexterax-digital.com/#website" },
+      },
+      {
+        "@type": "Service",
+        "@id": "https://nexterax-digital.com/services/#engineering-services",
+        name: "Custom Website, Portfolio, CRM & ERP Software Development",
+        provider: { "@id": "https://nexterax-digital.com/#organization" },
+        areaServed: "BD",
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://nexterax-digital.com/services/#services-faq-schema",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "একটি ওয়েবসাইট বা সিআরএম তৈরি করতে কত দিন সময় লাগে?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "পার্সোনাল বা কর্পোরেট পোর্টফোলিও ওয়েবসাইট ৩–৮ কর্মদিবসে, কাস্টম ওয়েব প্ল্যাটফর্ম ও অফিস সিআরএম ১০–১৫ কর্মদিবসে এবং পূর্ণাঙ্গ ইআরপি সিস্টেম ৩–৬ সপ্তাহে ডেলিভারি দেওয়া হয়।",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "ডোমেইন, ডাটাবেজ ও সিস্টেমের মালিকানা কার নামে থাকবে?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "১০০% মালিকানা ক্লায়েন্টের নিজস্ব ডোমেইন ও পৃথক PostgreSQL ডাটাবেজে থাকে এবং প্রতি মাসে কোনো কমিশন বা পার-ইউজার ভাড়া দিতে হয় না।",
+            },
+          },
+        ],
+      },
+    ],
+  };
+
   return (
-    <div className="min-h-screen w-full max-w-full overflow-x-hidden flex flex-col bg-[#FBF6EC] text-[#241C21]">
+    <div className="min-h-screen w-full max-w-full overflow-x-hidden flex flex-col pt-[72px] bg-[#FBF6EC] text-[#241C21]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesHubSchema) }}
+      />
       {/* Branded Header with /services Active */}
-      <header className="sticky top-0 z-50 border-b border-[#DAD1C7] bg-white/95 backdrop-blur-md">
+      <header className="fixed top-0 inset-x-0 z-50 border-b border-[#DAD1C7] bg-white/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8 h-[72px]">
           <Link
             href="/"
@@ -1766,16 +1814,32 @@ export default function CustomServicesPage() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/#pricing" className="hover:text-[#650039]">
-                    {lang === "bn" ? "প্রাইসিং" : "Pricing"}
+                  <Link
+                    href="/ecommerce-website-price-bangladesh/"
+                    className="hover:text-[#650039]"
+                  >
+                    {lang === "bn" ? "ই-কমার্স খরচের গাইড" : "E-Commerce pricing"}
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="/services/"
-                    className="font-semibold text-[#650039]"
+                    href="/services/crm-erp-software/"
+                    className="hover:text-[#650039]"
                   >
-                    {lang === "bn" ? "কাস্টম সার্ভিস" : "Custom services"}
+                    {lang === "bn" ? "কাস্টম CRM ও ERP" : "Custom CRM & ERP"}
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/services/portfolio-website/"
+                    className="hover:text-[#650039]"
+                  >
+                    {lang === "bn" ? "পোর্টফোলিও ও কর্পোরেট ওয়েব" : "Portfolio & Corporate"}
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/about/" className="hover:text-[#650039]">
+                    {lang === "bn" ? "আমাদের সম্পর্কে" : "About NexteraX"}
                   </Link>
                 </li>
                 <li>
@@ -1794,7 +1858,7 @@ export default function CustomServicesPage() {
                 {LIVE_DEMO_LINKS.map((item) => (
                   <li key={item.code}>
                     <Link
-                      href={`/live-store/?preset=${item.code}`}
+                      href={`/live-store/${item.code}/`}
                       className="hover:text-[#650039]"
                     >
                       {lang === "bn" ? item.bn : item.en}
@@ -1827,15 +1891,19 @@ export default function CustomServicesPage() {
                 </a>
               </p>
               <p className="text-[#665C62]">
-                NexteraX Digital · Dhaka, Bangladesh
+                Engineered by{" "}
+                <Link href="/about/" className="hover:text-[#650039] underline decoration-[#DAD1C7] underline-offset-2">
+                  Towhidul Islam
+                </Link>{" "}
+                · NexteraX Digital · Dhaka
               </p>
             </div>
           </div>
 
           <div className="pt-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-[#665C62]">
             <span>
-              © {new Date().getFullYear()} Banijjo Studio — A NexteraX Digital
-              Product.
+              © 2026 Banijjo Studio — A NexteraX Digital Product · Updated{" "}
+              <time dateTime="2026-11-30">Nov 30, 2026</time>.
             </span>
 
             <nav

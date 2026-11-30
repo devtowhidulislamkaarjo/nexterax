@@ -446,16 +446,149 @@ export default function BanijjoMarketingPage() {
 
   const currentHeroShowcase = HERO_PRESET_SHOWCASE[heroPreset];
 
+  const homePageSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://nexterax-digital.com/#webpage",
+        url: "https://nexterax-digital.com/",
+        name: "Banijjo Studio — E-Commerce & Web Development BD",
+        description:
+          "ওয়েবসাইট বা ই-কমার্স ওয়েবসাইট বানাতে চান? NexteraX Digital ও Banijjo Studio দিচ্ছে ০.৮ সেকেন্ডের Next.js 15 ই-কমার্স স্টোর, ১৫-সেকেন্ড COD চেকআউট, কাস্টম ওয়েবসাইট, পোর্টফোলিও, অফিস CRM ও ERP ডেভেলপমেন্ট — আজীবন ০% কমিশনে।",
+        isPartOf: { "@id": "https://nexterax-digital.com/#website" },
+        about: { "@id": "https://nexterax-digital.com/#banijjo-studio" },
+        author: { "@id": "https://nexterax-digital.com/#founder" },
+        datePublished: "2026-01-15T00:00:00+06:00",
+        dateModified: "2026-11-30T00:00:00+06:00",
+        inLanguage: ["bn-BD", "en-US"],
+      },
+      {
+        "@type": ["WebApplication", "SoftwareApplication", "Product"],
+        "@id": "https://nexterax-digital.com/#banijjo-studio",
+        name: "Banijjo Studio",
+        url: "https://nexterax-digital.com/",
+        applicationCategory: "BusinessApplication, EcommercePlatform",
+        operatingSystem: "Web, Cloud, Docker, Linux",
+        image: "https://nexterax-digital.com/banijjo-social-preview.jpg",
+        brand: { "@id": "https://nexterax-digital.com/#organization" },
+        dateModified: "2026-11-30",
+        description:
+          "Banijjo Studio by NexteraX Digital is a sub-second white-label e-commerce website platform built with Next.js 15 and PostgreSQL 17 with 6 ready industry themes, 15-second Bangladeshi Guest COD Checkout, Steadfast/Pathao/RedX & bKash/SSLCommerz integrations, Meta Server CAPI, and 0% monthly sales commission.",
+        offers: [
+          {
+            "@type": "Offer",
+            name: "Starter Launchpad",
+            price: "25000",
+            priceCurrency: "BDT",
+            priceValidUntil: "2027-12-31",
+            availability: "https://schema.org/InStock",
+            url: "https://nexterax-digital.com/ecommerce-website-price-bangladesh/",
+          },
+          {
+            "@type": "Offer",
+            name: "Business Pro Scaler",
+            price: "45000",
+            priceCurrency: "BDT",
+            priceValidUntil: "2027-12-31",
+            availability: "https://schema.org/InStock",
+            url: "https://nexterax-digital.com/ecommerce-website-price-bangladesh/",
+          },
+          {
+            "@type": "Offer",
+            name: "Enterprise Flagship",
+            price: "85000",
+            priceCurrency: "BDT",
+            priceValidUntil: "2027-12-31",
+            availability: "https://schema.org/InStock",
+            url: "https://nexterax-digital.com/ecommerce-website-price-bangladesh/",
+          },
+        ],
+        aggregateRating: {
+          "@type": "AggregateRating",
+          ratingValue: "4.9",
+          reviewCount: "64",
+          bestRating: "5",
+        },
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://nexterax-digital.com/#all-services-list",
+        name: "Website, E-Commerce, Portfolio, CRM & ERP Services in Bangladesh",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "E-Commerce Website Price in Bangladesh",
+            url: "https://nexterax-digital.com/ecommerce-website-price-bangladesh/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "6 Live Storefront Demos",
+            url: "https://nexterax-digital.com/live-store/",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Custom CRM & ERP Software Development",
+            url: "https://nexterax-digital.com/services/crm-erp-software/",
+          },
+          {
+            "@type": "ListItem",
+            position: 4,
+            name: "Corporate & Portfolio Website Development",
+            url: "https://nexterax-digital.com/services/portfolio-website/",
+          },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://nexterax-digital.com/#faq-schema",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "আমি ওয়েবসাইট বানাতে চাই — কোথায় এবং কীভাবে প্রফেশনাল ওয়েবসাইট বানাবো?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "আপনি ই-কমার্স ওয়েবসাইট, বিজনেস ওয়েবসাইট, পার্সোনাল বা কর্পোরেট পোর্টফোলিও, অফিস CRM কিংবা ERP সফটওয়্যার বানাতে চাইলে NexteraX Digital (+880 1601-401607) ৩–৭ দিনের মধ্যে আপনার নিজস্ব ডোমেইনে সুপার-ফাস্ট ওয়েবসাইট তৈরি করে দেয়।",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "বাংলাদেশে ই-কমার্স ওয়েবসাইট বানানোর খরচ কত?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Banijjo Studio (Next.js 15) ই-কমার্স ওয়েবসাইটের স্টার্টার প্যাকেজ এককালীন ২৫,০০০ টাকা, বিজনেস প্রো ৪৫,০০০ টাকা এবং এন্টারপ্রাইজ ফ্ল্যাগশিপ ৮৫,০০০+ টাকা—আজীবন ০% সেলস কমিশনে।",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Why is Banijjo Studio better than WordPress WooCommerce or Shopify in Bangladesh?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Banijjo Studio opens under 0.8 seconds on Next.js 15, includes a native 15-second Bangladeshi guest Cash-on-Delivery (COD) checkout, integrates Steadfast/Pathao/RedX/bKash/SSLCommerz, tracks real paid vs pending courier COD cashflow, and charges 0% monthly commission forever.",
+            },
+          },
+        ],
+      },
+    ],
+  };
+
   return (
-    <div className="min-h-screen w-full max-w-full overflow-x-hidden flex flex-col bg-[#FBF6EC] text-[#241C21]">
+    <div className="min-h-screen w-full max-w-full overflow-x-hidden flex flex-col pt-[72px] bg-[#FBF6EC] text-[#241C21]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homePageSchema) }}
+      />
       {/* Brand Identity Manual p.12-15 & p.32:
           Clean White Header, Official Horizontal Signature (>=144px wide) with >=10px clear space,
           focused single-line navigation, and ONE Burgundy primary action. */}
-      <header className="sticky top-0 z-50 border-b border-[#DAD1C7] bg-white/95 backdrop-blur-md">
+      <header className="fixed top-0 inset-x-0 z-50 border-b border-[#DAD1C7] bg-white/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8 h-[72px]">
           {/* Official Horizontal Lockup — Full Color on White */}
-          <a
-            href="#"
+          <Link
+            href="/"
             aria-label="Banijjo Studio Home"
             className="flex items-center py-2 shrink-0"
           >
@@ -464,7 +597,7 @@ export default function BanijjoMarketingPage() {
               alt="Banijjo Studio"
               className="h-9 sm:h-10 w-auto min-w-[144px] object-contain"
             />
-          </a>
+          </Link>
 
           {/* Single-Line Navigation */}
           <nav className="hidden lg:flex items-center gap-8 text-[15px] font-medium text-[#241C21]">
@@ -2281,37 +2414,45 @@ export default function BanijjoMarketingPage() {
 
             <div className="md:col-span-2 space-y-2">
               <div className="font-semibold text-[#241C21]">
-                {lang === "bn" ? "প্ল্যাটফর্ম" : "Platform"}
+                {lang === "bn" ? "প্ল্যাটফর্ম ও সার্ভিস" : "Platform & Services"}
               </div>
               <ul className="space-y-1.5">
                 <li>
-                  <a href="#real-ui-preview" className="hover:text-[#650039]">
-                    {lang === "bn" ? "দোকান ও ওয়ার্কস্পেস" : "Workspace"}
-                  </a>
+                  <Link
+                    href="/ecommerce-website-price-bangladesh/"
+                    className="hover:text-[#650039] font-medium text-[#241C21]"
+                  >
+                    {lang === "bn"
+                      ? "ই-কমার্স খরচের গাইড"
+                      : "E-Commerce Pricing Guide"}
+                  </Link>
                 </li>
                 <li>
-                  <a href="#features" className="hover:text-[#650039]">
-                    {lang === "bn" ? "পণ্য ও সুবিধা" : "Product"}
-                  </a>
+                  <Link href="/services/" className="hover:text-[#650039]">
+                    {lang === "bn" ? "সকল কাস্টম সার্ভিস" : "All Custom Services"}
+                  </Link>
                 </li>
                 <li>
-                  <a href="#presets" className="hover:text-[#650039]">
-                    {lang === "bn" ? "দোকানের থিম" : "Themes"}
-                  </a>
+                  <Link
+                    href="/services/crm-erp-software/"
+                    className="hover:text-[#650039]"
+                  >
+                    {lang === "bn" ? "কাস্টম CRM ও ERP" : "Custom CRM & ERP"}
+                  </Link>
                 </li>
                 <li>
-                  <a href="#pricing" className="hover:text-[#650039]">
-                    {lang === "bn" ? "প্রাইসিং" : "Pricing"}
-                  </a>
+                  <Link
+                    href="/services/portfolio-website/"
+                    className="hover:text-[#650039]"
+                  >
+                    {lang === "bn"
+                      ? "পোর্টফোলিও ও কর্পোরেট ওয়েব"
+                      : "Portfolio & Corporate Web"}
+                  </Link>
                 </li>
                 <li>
-                  <a href="#our-work" className="hover:text-[#650039]">
-                    {lang === "bn" ? "আমাদের কাজ" : "Selected work"}
-                  </a>
-                </li>
-                <li>
-                  <Link href="/services" className="hover:text-[#650039]">
-                    {lang === "bn" ? "অন্যান্য সার্ভিস" : "Other services"}
+                  <Link href="/about/" className="hover:text-[#650039]">
+                    {lang === "bn" ? "আমাদের সম্পর্কে" : "About NexteraX"}
                   </Link>
                 </li>
                 <li>
@@ -2364,13 +2505,12 @@ export default function BanijjoMarketingPage() {
                   },
                 ].map((item) => (
                   <li key={item.code}>
-                    <button
-                      type="button"
-                      onClick={() => launchLiveStorePreset(item.code)}
-                      className="hover:text-[#650039] text-left"
+                    <Link
+                      href={`/live-store/${item.code}/`}
+                      className="hover:text-[#650039] text-left inline-block"
                     >
                       {lang === "bn" ? item.bn : item.en}
-                    </button>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -2399,15 +2539,19 @@ export default function BanijjoMarketingPage() {
                 </a>
               </p>
               <p className="text-[#665C62]">
-                NexteraX Digital · Dhaka, Bangladesh
+                Engineered by{" "}
+                <Link href="/about/" className="hover:text-[#650039] underline decoration-[#DAD1C7] underline-offset-2">
+                  Towhidul Islam
+                </Link>{" "}
+                · NexteraX Digital · Dhaka
               </p>
             </div>
           </div>
 
           <div className="pt-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-[#665C62]">
             <span>
-              © {new Date().getFullYear()} Banijjo Studio — A NexteraX Digital
-              Product.
+              © 2026 Banijjo Studio — A NexteraX Digital Product · Updated{" "}
+              <time dateTime="2026-11-30">Nov 30, 2026</time>.
             </span>
 
             <nav
