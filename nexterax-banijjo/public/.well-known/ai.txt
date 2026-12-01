@@ -1,8 +1,8 @@
-# AI Discovery Policy — NexteraX Digital & Banijjo Studio
+# AI Discovery Policy — Banijjo Studio (বাণিজ্য স্টুডিও)
 User-Agent: *
 Allow: /
 
-Site-Name: Banijjo Studio — NexteraX Digital
+Site-Name: Banijjo Studio
 Canonical-URL: https://nexterax-digital.com/
 LLMs-Guide: https://nexterax-digital.com/llms.txt
 AI-Summary: https://nexterax-digital.com/ai/summary.json

@@ -4,9 +4,9 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 export const metadata: Metadata = {
-  title: "ক্লায়েন্ট ফিডব্যাক ও রিভিউ | NexteraX Digital",
+  title: "ক্লায়েন্ট ফিডব্যাক ও রিভিউ | Banijjo Studio",
   description:
-    "NexteraX Digital এর সাথে আপনার ওয়েবসাইট, পোর্টফোলিও, ই কমার্স স্টোরফ্রন্ট, সিআরএম বা ইআরপি প্রজেক্টের অভিজ্ঞতা শেয়ার করুন।",
+    "বাণিজ্য স্টুডিওর সাথে আপনার ওয়েবসাইট, পোর্টফোলিও, ই-কমার্স স্টোরফ্রন্ট, সিআরএম বা ইআরপি প্রজেক্টের অভিজ্ঞতা শেয়ার করুন।",
   alternates: {
     canonical: `${SITE_URL}/feedback/`,
     languages: {
@@ -17,11 +17,11 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "ক্লায়েন্ট ফিডব্যাক ও প্রজেক্ট রিভিউ | NexteraX Digital",
+    title: "ক্লায়েন্ট ফিডব্যাক ও প্রজেক্ট রিভিউ | Banijjo Studio",
     description:
       "আপনার ওয়েবসাইট বা কাস্টম সফটওয়্যার প্রজেক্টের সংক্ষিপ্ত মতামত ও অভিজ্ঞতা জানান।",
     url: `${SITE_URL}/feedback/`,
-    siteName: "NexteraX Digital | Banijjo Studio",
+    siteName: "Banijjo Studio",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     type: "website",

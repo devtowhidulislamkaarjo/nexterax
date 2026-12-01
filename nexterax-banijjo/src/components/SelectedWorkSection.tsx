@@ -228,7 +228,7 @@ export function SelectedWorkSection({ lang }: { lang: Lang }) {
         >
           {filteredProjects.map((project, idx) => {
             const crmInquiryUrl = buildWhatsAppUrl(
-              `Hello NexteraX Digital, I saw the ${project.title.en} project in your portfolio and would like to build a similar system for my organization.`
+              `Hello Banijjo Studio, I saw the ${project.title.en} project in your portfolio and would like to build a similar system for my organization.`
             );
 
             return (
@@ -306,7 +306,7 @@ export function SelectedWorkSection({ lang }: { lang: Lang }) {
                         {project.categoryLabel[lang]}
                       </span>
                       <span className="text-xs text-[#665C62]">
-                        NexteraX Digital
+                        Banijjo Studio
                       </span>
                     </div>
 

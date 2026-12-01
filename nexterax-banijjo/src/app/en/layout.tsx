@@ -4,31 +4,22 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 const EN_DESC =
-  "Build a fast Next.js 15 e-commerce store or affordable website in Bangladesh with Banijjo Studio (বাণিজ্য) starting from BDT 15,000 to BDT 25,000.";
+  "Launch your own online store in Bangladesh with 15-second COD checkout, Steadfast/Pathao/bKash integration, and 0% sales commission at Banijjo Studio.";
 
 export const metadata: Metadata = {
-  title: "Banijjo Studio (বাণিজ্য) | E-Commerce & Low-Cost Web BD",
+  title: "Build an E-Commerce Website in BD | Banijjo (বাণিজ্য)",
   description: EN_DESC,
   keywords: [
     "Banijjo",
     "Banijjo Studio",
     "বাণিজ্য",
     "বাণিজ্য স্টুডিও",
-    "NexteraX Digital",
-    "ecommerce website price in bangladesh",
     "ready ecommerce website bangladesh",
-    "shopify alternative in bangladesh",
-    "f-commerce website builder bangladesh",
-    "low cost website bangladesh",
-    "affordable website development bangladesh",
+    "buy ecommerce website Bangladesh",
+    "website banate chai",
+    "ecommerce website banate chai",
     "website development company in Bangladesh",
     "best web development company Dhaka",
-    "buy ecommerce website Bangladesh",
-    "Next.js ecommerce website Bangladesh",
-    "portfolio website price in bangladesh",
-    "corporate website development Bangladesh",
-    "custom CRM software Bangladesh",
-    "ERP software company in Bangladesh",
   ],
   alternates: {
     canonical: `${SITE_URL}/en/`,
@@ -40,10 +31,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Banijjo Studio (বাণিজ্য) | E-Commerce & Low-Cost Web BD",
+    title: "Build an E-Commerce Website in BD | Banijjo (বাণিজ্য)",
     description: EN_DESC,
     url: `${SITE_URL}/en/`,
-    siteName: "Banijjo Studio | বাণিজ্য স্টুডিও",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",
@@ -54,13 +45,13 @@ export const metadata: Metadata = {
         type: "image/jpeg",
         width: 1200,
         height: 630,
-        alt: "Banijjo Studio (বাণিজ্য) by NexteraX Digital: Affordable E-Commerce & Custom Websites in Bangladesh",
+        alt: "Banijjo Studio (বাণিজ্য স্টুডিও): E-Commerce & Custom Websites in Bangladesh",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Banijjo Studio (বাণিজ্য) | E-Commerce & Low-Cost Web BD",
+    title: "Build an E-Commerce Website in BD | Banijjo (বাণিজ্য)",
     description: EN_DESC,
     images: ["/banijjo-social-preview.jpg"],
   },

@@ -7,53 +7,29 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 const PRIMARY_DESCRIPTION =
-  "বাণিজ্য স্টুডিও (Banijjo Studio) থেকে বাংলাদেশে সবচেয়ে কম খরচে দ্রুতগতির ই-কমার্স, বিজনেস ও পোর্টফোলিও ওয়েবসাইট বানান।";
+  "বাংলাদেশে এককালীন খরচে ও ০% কমিশনে নিজস্ব ই-কমার্স স্টোর, বিজনেস ও পোর্টফোলিও ওয়েবসাইট তৈরি করুন বাণিজ্য স্টুডিওতে।";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "বাণিজ্য স্টুডিও (Banijjo) | ই-কমার্স ও কম দামে ওয়েবসাইট",
+  title: "ই-কমার্স ওয়েবসাইট বানান বাংলাদেশে | বাণিজ্য (Banijjo)",
   description: PRIMARY_DESCRIPTION,
   keywords: [
-    "ওয়েবসাইট বানাতে চাই",
-    "ওয়েবসাইট তৈরি করতে চাই",
-    "ই-কমার্স ওয়েবসাইট বানাতে চাই",
-    "ই-কমার্স ওয়েবসাইট বানানোর খরচ কত",
-    "ওয়েবসাইট বানানোর খরচ কত",
-    "বাংলাদেশে সেরা ওয়েবসাইট ডেভেলপমেন্ট কোম্পানি",
-    "ecommerce website price in bangladesh",
-    "ready ecommerce website bangladesh",
-    "shopify alternative in bangladesh",
-    "f-commerce website builder bangladesh",
-    "website banate chai",
-    "ecommerce website banate chai",
-    "website toiri korte koto taka lage",
-    "website development company in Bangladesh",
-    "best web development company Dhaka",
-    "buy ecommerce website Bangladesh",
-    "Banijjo Studio",
-    "বাণিজ্য স্টুডিও",
-    "NexteraX Digital",
-    "Next.js ecommerce website Bangladesh",
-    "super shop website Bangladesh",
-    "IT gadget shop website Bangladesh",
-    "fashion boutique website Bangladesh",
-    "organic food ecommerce website Bangladesh",
-    "portfolio website price in bangladesh",
-    "corporate website development Bangladesh",
-    "custom CRM software Bangladesh",
-    "ERP software company in Bangladesh",
     "বাণিজ্য",
     "Banijjo",
+    "Banijjo Studio",
+    "বাণিজ্য স্টুডিও",
     "ই-কমার্স",
-    "ই কমার্স ওয়েবসাইট",
-    "ওয়েবসাইট বানাবো",
-    "কোথায় সবচেয়ে কম দামে ওয়েবসাইট বানানো যায়",
-    "কম দামে ওয়েবসাইট তৈরি বাংলাদেশ",
-    "low cost website bangladesh",
+    "ই-কমার্স ওয়েবসাইট বানাতে চাই",
+    "ওয়েবসাইট বানাতে চাই",
+    "ওয়েবসাইট তৈরি করতে চাই",
+    "ready ecommerce website bangladesh",
+    "buy ecommerce website Bangladesh",
+    "website development company in Bangladesh",
+    "best web development company Dhaka",
   ],
-  authors: [{ name: "Towhidul Islam | NexteraX Digital", url: `${SITE_URL}/about/` }],
-  creator: "NexteraX Digital",
-  publisher: "NexteraX Digital",
+  authors: [{ name: "Towhidul Islam | Banijjo Studio", url: `${SITE_URL}/about/` }],
+  creator: "Banijjo Studio",
+  publisher: "Banijjo Studio",
   category: "Web Development, E-Commerce Platform & Custom Software",
   icons: {
     icon: "/banijjo-favicon.png",
@@ -84,13 +60,13 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "বাণিজ্য স্টুডিও (Banijjo) | ই-কমার্স ও কম দামে ওয়েবসাইট",
+    title: "ই-কমার্স ওয়েবসাইট বানান বাংলাদেশে | বাণিজ্য (Banijjo)",
     description: PRIMARY_DESCRIPTION,
     type: "website",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     url: `${SITE_URL}/`,
-    siteName: "বাণিজ্য স্টুডিও | Banijjo Studio",
+    siteName: "Banijjo Studio",
     images: [
       {
         url: "/banijjo-social-preview.jpg",
@@ -98,13 +74,13 @@ export const metadata: Metadata = {
         type: "image/jpeg",
         width: 1200,
         height: 630,
-        alt: "বাণিজ্য স্টুডিও (Banijjo Studio): বাংলাদেশে ই-কমার্স ও কম দামে প্রফেশনাল ওয়েবসাইট তৈরি",
+        alt: "বাণিজ্য স্টুডিও (Banijjo Studio): বাংলাদেশে নিজস্ব ই-কমার্স ও প্রফেশনাল ওয়েবসাইট তৈরি",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "বাণিজ্য স্টুডিও (Banijjo) | ই-কমার্স ও কম দামে ওয়েবসাইট",
+    title: "ই-কমার্স ওয়েবসাইট বানান বাংলাদেশে | বাণিজ্য (Banijjo)",
     description: PRIMARY_DESCRIPTION,
     images: [
       {
@@ -129,15 +105,13 @@ const structuredData = {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       url: `${SITE_URL}/`,
-      name: "বাণিজ্য স্টুডিও (Banijjo Studio)",
+      name: "Banijjo Studio",
       alternateName: [
         "বাণিজ্য",
         "Banijjo",
         "বাণিজ্য স্টুডিও",
-        "Banijjo Studio",
         "Banijjo BD",
         "বাণিজ্য ই-কমার্স",
-        "NexteraX Digital",
       ],
       description: PRIMARY_DESCRIPTION,
       inLanguage: ["bn-BD", "en-US"],
@@ -150,23 +124,22 @@ const structuredData = {
     {
       "@type": "Brand",
       "@id": `${SITE_URL}/#brand`,
-      name: "বাণিজ্য",
-      alternateName: ["Banijjo", "বাণিজ্য স্টুডিও", "Banijjo Studio", "Banijjo E-Commerce"],
+      name: "Banijjo Studio",
+      alternateName: ["বাণিজ্য", "Banijjo", "বাণিজ্য স্টুডিও", "Banijjo E-Commerce"],
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/banijjo-logo-horizontal.png`,
       description:
-        "বাণিজ্য (Banijjo Studio) হলো NexteraX Digital নির্মিত বাংলাদেশের দ্রুতগতির ই-কমার্স ও সাশ্রয়ী ওয়েবসাইট তৈরির প্ল্যাটফর্ম।",
+        "বাণিজ্য স্টুডিও (Banijjo Studio) হলো বাংলাদেশের দ্রুতগতির ই-কমার্স ও সাশ্রয়ী ওয়েবসাইট তৈরির প্ল্যাটফর্ম।",
     },
     {
       "@type": ["ProfessionalService", "Organization"],
       "@id": `${SITE_URL}/#organization`,
-      name: "NexteraX Digital",
+      name: "Banijjo Studio",
       alternateName: [
         "বাণিজ্য",
         "Banijjo",
         "বাণিজ্য স্টুডিও",
-        "Banijjo Studio",
-        "Banijjo Studio by NexteraX Digital",
+        "Banijjo Studio Bangladesh",
       ],
       brand: { "@id": `${SITE_URL}/#brand` },
       description: PRIMARY_DESCRIPTION,
@@ -207,11 +180,10 @@ const structuredData = {
       knowsAbout: [
         "Website Development in Bangladesh",
         "E-Commerce Website Development",
-        "বাণিজ্য (Banijjo Studio)",
+        "বাণিজ্য স্টুডিও (Banijjo Studio)",
         "ই-কমার্স ওয়েবসাইট তৈরি (E-Commerce Website Development)",
         "কম দামে ভালো ওয়েবসাইট বানানো (Affordable Website Development in Bangladesh)",
         "ওয়েবসাইট বানাবো গাইড (How to Build a Website in Bangladesh)",
-        "Next.js 15 Web Applications",
         "Personal Portfolio Website Development",
         "Organizational & Corporate Website Development",
         "Custom Internal Office CRM Software",
@@ -261,7 +233,7 @@ export default function RootLayout({
         <link
           rel="alternate"
           type="application/rss+xml"
-          title="বাণিজ্য স্টুডিও (Banijjo Studio) by NexteraX Digital Updates & Guides"
+          title="বাণিজ্য স্টুডিও (Banijjo Studio) Updates & Guides"
           href="https://nexterax-digital.com/feed.xml"
         />
         <noscript>

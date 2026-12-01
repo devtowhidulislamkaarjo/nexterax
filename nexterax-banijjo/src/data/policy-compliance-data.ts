@@ -67,8 +67,8 @@ export const POLICY_DOCUMENTS: Record<PolicySlug, PolicyDocument> = {
       en: "Privacy Policy",
     },
     summary: {
-      bn: "NexteraX Digital ও Banijjo Studio কীভাবে আপনার তথ্য সংগ্রহ, ব্যবহার ও সুরক্ষিত রাখে এবং তৃতীয় পক্ষের কুকি ও বিজ্ঞাপন প্রযুক্তি কীভাবে কাজ করে তার স্বচ্ছ বিবরণ।",
-      en: "How NexteraX Digital and Banijjo Studio collect, use, and safeguard visitor and client information, including transparent disclosures for analytics and advertising cookies.",
+      bn: "বাণিজ্য স্টুডিও (Banijjo Studio) কীভাবে আপনার তথ্য সংগ্রহ, ব্যবহার ও সুরক্ষিত রাখে এবং তৃতীয় পক্ষের কুকি ও বিজ্ঞাপন প্রযুক্তি কীভাবে কাজ করে তার স্বচ্ছ বিবরণ।",
+      en: "How Banijjo Studio collect, use, and safeguard visitor and client information, including transparent disclosures for analytics and advertising cookies.",
     },
     effectiveDate: { bn: "১ নভেম্বর ২০২৬", en: "1 November 2026" },
     lastUpdated: { bn: "২৮ নভেম্বর ২০২৬", en: "28 November 2026" },
@@ -83,11 +83,11 @@ export const POLICY_DOCUMENTS: Record<PolicySlug, PolicyDocument> = {
         paragraphs: {
           bn: [
             "এই গোপনীয়তা নীতিমালা nexterax-digital.com ওয়েবসাইট, Banijjo Studio (বাণিজ্য স্টুডিও) প্ল্যাটফর্ম প্রিভিউ, লাইভ ডেমো স্টোরফ্রন্ট (/live-store/) এবং কাস্টম সফটওয়্যার সার্ভিস পেজের (/services/) সকল ভিজিটর ও ক্লায়েন্টের জন্য প্রযোজ্য।",
-            "এই ওয়েবসাইট ও সেবাগুলো পরিচালনাকারী প্রতিষ্ঠান হলো NexteraX Digital (ঢাকা, বাংলাদেশ)। যেকোনো তথ্য-সংক্রান্ত প্রশ্নের জন্য আমাদের সাথে info@nexterax-digital.com অথবা +880 1601-401607 নাম্বারে যোগাযোগ করা যাবে।",
+            "এই ওয়েবসাইট ও সেবাগুলো পরিচালনাকারী প্রতিষ্ঠান হলো Banijjo Studio (ঢাকা, বাংলাদেশ)। যেকোনো তথ্য-সংক্রান্ত প্রশ্নের জন্য আমাদের সাথে info@nexterax-digital.com অথবা +880 1601-401607 নাম্বারে যোগাযোগ করা যাবে।",
           ],
           en: [
             "This Privacy Policy applies to visitors and prospective or active clients interacting with nexterax-digital.com, the Banijjo Studio marketing experience, interactive demo storefronts (/live-store/), and custom engineering pages (/services/).",
-            "The data controller responsible for this website is NexteraX Digital, Dhaka, Bangladesh. You may contact our team regarding any privacy matter at info@nexterax-digital.com or +880 1601-401607.",
+            "The data controller responsible for this website is Banijjo Studio, Dhaka, Bangladesh. You may contact our team regarding any privacy matter at info@nexterax-digital.com or +880 1601-401607.",
           ],
         },
       },
@@ -177,7 +177,7 @@ export const POLICY_DOCUMENTS: Record<PolicySlug, PolicyDocument> = {
             "যখন কোনো মার্চেন্ট বা প্রতিষ্ঠান আমাদের মাধ্যমে Banijjo Studio স্টোর, কাস্টম ওয়েবসাইট, CRM বা ERP ডিপ্লয় করেন, তখন প্রতিটি ক্লায়েন্টের জন্য আলাদা ডোমেইন ও পৃথক PostgreSQL ডাটাবেজ ব্যবহৃত হয়। ক্লায়েন্টের কাস্টমার লিস্ট, অর্ডার ডাটা এবং পেমেন্ট গেটওয়ে কী (AES-256-GCM এনক্রিপ্টেড) সম্পূর্ণভাবে সংশ্লিষ্ট ক্লায়েন্টের মালিকানায় থাকে।",
           ],
           en: [
-            "When a business deploys a Banijjo Studio storefront, custom website, CRM, or ERP with NexteraX Digital, their production instance runs on an isolated PostgreSQL database under their own domain. Customer records, order ledgers, and encrypted gateway credentials belong strictly to that client.",
+            "When a business deploys a Banijjo Studio storefront, custom website, CRM, or ERP with Banijjo Studio, their production instance runs on an isolated PostgreSQL database under their own domain. Customer records, order ledgers, and encrypted gateway credentials belong strictly to that client.",
           ],
         },
       },
@@ -215,7 +215,7 @@ export const POLICY_DOCUMENTS: Record<PolicySlug, PolicyDocument> = {
       en: "Terms of Service",
     },
     summary: {
-      bn: "NexteraX Digital-এর ওয়েবসাইট ব্যবহার, Banijjo Studio প্ল্যাটফর্ম লাইসেন্স এবং কাস্টম সফটওয়্যার ডেভেলপমেন্ট সেবার আইনগত ও ব্যবসায়িক শর্তাবলী।",
+      bn: "Banijjo Studio-এর ওয়েবসাইট ব্যবহার, Banijjo Studio প্ল্যাটফর্ম লাইসেন্স এবং কাস্টম সফটওয়্যার ডেভেলপমেন্ট সেবার আইনগত ও ব্যবসায়িক শর্তাবলী।",
       en: "Clear commercial and legal terms governing use of nexterax-digital.com, Banijjo Studio deployments, and custom software engineering engagements.",
     },
     effectiveDate: { bn: "১ নভেম্বর ২০২৬", en: "1 November 2026" },
@@ -231,11 +231,11 @@ export const POLICY_DOCUMENTS: Record<PolicySlug, PolicyDocument> = {
         paragraphs: {
           bn: [
             "nexterax-digital.com ওয়েবসাইট ব্রাউজ করা, লাইভ ডেমো ব্যবহার করা অথবা আমাদের সাথে প্রজেক্ট চুক্তিতে আবদ্ধ হওয়ার মাধ্যমে আপনি এই শর্তাবলীতে সম্মতি প্রদান করছেন।",
-            "NexteraX Digital দুটি প্রধান ধারায় সেবা প্রদান করে: (ক) Banijjo Studio সিঙ্গেল-ব্র্যান্ড ই-কমার্স স্টোরফ্রন্ট ও অ্যাডমিন প্ল্যাটফর্ম সেটআপ, এবং (খ) কাস্টম ওয়েবসাইট, পোর্টফোলিও, ইন্টারনাল অফিস CRM ও ERP সফটওয়্যার ডেভেলপমেন্ট।",
+            "Banijjo Studio দুটি প্রধান ধারায় সেবা প্রদান করে: (ক) Banijjo Studio সিঙ্গেল-ব্র্যান্ড ই-কমার্স স্টোরফ্রন্ট ও অ্যাডমিন প্ল্যাটফর্ম সেটআপ, এবং (খ) কাস্টম ওয়েবসাইট, পোর্টফোলিও, ইন্টারনাল অফিস CRM ও ERP সফটওয়্যার ডেভেলপমেন্ট।",
           ],
           en: [
-            "By accessing nexterax-digital.com, testing our interactive demos, or commissioning a project with NexteraX Digital, you agree to these Terms of Service.",
-            "NexteraX Digital provides (a) single-brand white-label e-commerce deployments under the Banijjo Studio platform, and (b) bespoke website, portfolio, internal office CRM, and ERP software engineering.",
+            "By accessing nexterax-digital.com, testing our interactive demos, or commissioning a project with Banijjo Studio, you agree to these Terms of Service.",
+            "Banijjo Studio provides (a) single-brand white-label e-commerce deployments under the Banijjo Studio platform, and (b) bespoke website, portfolio, internal office CRM, and ERP software engineering.",
           ],
         },
       },
@@ -249,11 +249,11 @@ export const POLICY_DOCUMENTS: Record<PolicySlug, PolicyDocument> = {
         paragraphs: {
           bn: [
             "সম্পূর্ণ পেমেন্ট পরিশোধের পর ক্লায়েন্ট তার নিজস্ব ব্র্যান্ড ডোমেইন, লোগো, প্রোডাক্ট ক্যাটালগ, কাস্টমার ডাটাবেজ এবং অর্ডারের পূর্ণ মালিকানা সংরক্ষণ করেন। আমরা ক্লায়েন্টের বিক্রয়ের ওপর কোনো মাসিক কমিশন (০% কমিশন) দাবি করি না।",
-            "Banijjo Studio-এর কোর ইঞ্জিন আর্কিটেকচার NexteraX Digital-এর মেধাস্বত্ব হিসেবে সংরক্ষিত থাকে এবং ক্লায়েন্টকে তার নির্ধারিত ডোমেইনে আজীবন ব্যবহারের লাইসেন্স প্রদান করা হয়। কাস্টম চুক্তিভিত্তিক সফটওয়্যারের ক্ষেত্রে সোর্স কোড ও রিপোজিটরি হস্তান্তরের শর্ত প্রজেক্ট প্রপোজাল অনুযায়ী নির্ধারিত হয়।",
+            "Banijjo Studio-এর কোর ইঞ্জিন আর্কিটেকচার Banijjo Studio-এর মেধাস্বত্ব হিসেবে সংরক্ষিত থাকে এবং ক্লায়েন্টকে তার নির্ধারিত ডোমেইনে আজীবন ব্যবহারের লাইসেন্স প্রদান করা হয়। কাস্টম চুক্তিভিত্তিক সফটওয়্যারের ক্ষেত্রে সোর্স কোড ও রিপোজিটরি হস্তান্তরের শর্ত প্রজেক্ট প্রপোজাল অনুযায়ী নির্ধারিত হয়।",
           ],
           en: [
-            "Upon completion of agreed project payments, the client retains 100% ownership of their custom domain name, brand assets, product catalog, customer records, and financial order data, with 0% ongoing sales commission owed to NexteraX Digital.",
-            "Banijjo Studio's underlying platform engine remains intellectual property of NexteraX Digital licensed perpetually for the client's designated brand store, unless full source-code handover is explicitly included in the Enterprise or custom written agreement.",
+            "Upon completion of agreed project payments, the client retains 100% ownership of their custom domain name, brand assets, product catalog, customer records, and financial order data, with 0% ongoing sales commission owed to Banijjo Studio.",
+            "Banijjo Studio's underlying platform engine remains intellectual property of Banijjo Studio licensed perpetually for the client's designated brand store, unless full source-code handover is explicitly included in the Enterprise or custom written agreement.",
           ],
         },
       },
@@ -310,10 +310,10 @@ export const POLICY_DOCUMENTS: Record<PolicySlug, PolicyDocument> = {
         },
         paragraphs: {
           bn: [
-            "কোনো পরোক্ষ ব্যবসায়িক ক্ষতি, অ্যাড অ্যাকাউন্ট রেস্ট্রিকশন বা তৃতীয় পক্ষের হোস্টিং/কুরিয়ার বিভ্রাটের জন্য NexteraX Digital-এর সর্বোচ্চ দায়বদ্ধতা সংশ্লিষ্ট প্রজেক্টে ক্লায়েন্ট কর্তৃক পরিশোধিত ফি-এর মধ্যে সীমাবদ্ধ থাকবে। এই শর্তাবলী গণপ্রজাতন্ত্রী বাংলাদেশের প্রচলিত আইন অনুযায়ী পরিচালিত ও নিষ্পত্তি হবে।",
+            "কোনো পরোক্ষ ব্যবসায়িক ক্ষতি, অ্যাড অ্যাকাউন্ট রেস্ট্রিকশন বা তৃতীয় পক্ষের হোস্টিং/কুরিয়ার বিভ্রাটের জন্য Banijjo Studio-এর সর্বোচ্চ দায়বদ্ধতা সংশ্লিষ্ট প্রজেক্টে ক্লায়েন্ট কর্তৃক পরিশোধিত ফি-এর মধ্যে সীমাবদ্ধ থাকবে। এই শর্তাবলী গণপ্রজাতন্ত্রী বাংলাদেশের প্রচলিত আইন অনুযায়ী পরিচালিত ও নিষ্পত্তি হবে।",
           ],
           en: [
-            "To the maximum extent permitted by law, NexteraX Digital shall not be liable for indirect business losses, ad-account policy actions, or third-party courier/hosting outages, and aggregate liability shall not exceed the fees paid for the specific service at issue. These Terms are governed by the laws of Bangladesh.",
+            "To the maximum extent permitted by law, Banijjo Studio shall not be liable for indirect business losses, ad-account policy actions, or third-party courier/hosting outages, and aggregate liability shall not exceed the fees paid for the specific service at issue. These Terms are governed by the laws of Bangladesh.",
           ],
         },
       },
@@ -395,7 +395,7 @@ export const POLICY_DOCUMENTS: Record<PolicySlug, PolicyDocument> = {
           ],
           en: [
             "Pre-kickoff cancellation: Full 100% refund (less any payment gateway processing fee) if cancelled within 24 hours of payment before server provisioning or development work has commenced.",
-            "Non-delivery protection: If NexteraX Digital fails to deliver the core capabilities committed in your written scope within a reasonable cure period, you are entitled to a full or proportional refund.",
+            "Non-delivery protection: If Banijjo Studio fails to deliver the core capabilities committed in your written scope within a reasonable cure period, you are entitled to a full or proportional refund.",
             "Post-deployment finality: Once a live production instance, admin workspace, or custom codebase has been deployed to the client's domain and handed over, fees are non-refundable for change-of-mind, though full warranty support applies.",
           ],
         },

@@ -5,10 +5,10 @@ const SITE_URL =
 const PAGE_URL = `${SITE_URL}/about/`;
 const EN_PAGE_URL = `${SITE_URL}/en/about/`;
 const PAGE_DESC =
-  "Towhidul Islam প্রতিষ্ঠিত NexteraX Digital ও Banijjo Studio ঢাকায় বসে দ্রুতগতির ই কমার্স, কর্পোরেট ওয়েব, CRM ও ERP তৈরি করে।";
+  "Towhidul Islam প্রতিষ্ঠিত বাণিজ্য স্টুডিও (Banijjo Studio) ঢাকায় বসে দ্রুতগতির ই-কমার্স, কর্পোরেট ওয়েব, CRM ও ERP তৈরি করে।";
 
 export const metadata: Metadata = {
-  title: "আমাদের সম্পর্কে | NexteraX Digital ও Banijjo Studio",
+  title: "আমাদের সম্পর্কে | Banijjo Studio (বাণিজ্য স্টুডিও)",
   description: PAGE_DESC,
   alternates: {
     canonical: PAGE_URL,
@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "আমাদের সম্পর্কে | NexteraX Digital ও Banijjo Studio",
+    title: "আমাদের সম্পর্কে | Banijjo Studio (বাণিজ্য স্টুডিও)",
     description: PAGE_DESC,
     url: PAGE_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     type: "website",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
         type: "image/jpeg",
         width: 1200,
         height: 630,
-        alt: "About NexteraX Digital and Banijjo Studio in Dhaka, Bangladesh",
+        alt: "About Banijjo Studio in Dhaka, Bangladesh",
       },
     ],
   },
@@ -51,7 +51,7 @@ const aboutSchema = {
       "@type": "AboutPage",
       "@id": `${PAGE_URL}#aboutpage`,
       url: PAGE_URL,
-      name: "About NexteraX Digital & Banijjo Studio",
+      name: "About Banijjo Studio (বাণিজ্য স্টুডিও)",
       description: PAGE_DESC,
       inLanguage: "bn-BD",
       datePublished: "2026-01-15T00:00:00+06:00",

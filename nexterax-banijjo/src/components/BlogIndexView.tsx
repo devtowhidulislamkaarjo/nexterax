@@ -73,7 +73,7 @@ export function BlogIndexView({ initialLang = "bn" }: { initialLang?: Lang }) {
           <Link href={localizePath("/", lang)} className="flex items-center py-2 shrink-0">
             <img
               src="/banijjo-logo-horizontal.png"
-              alt="Banijjo Studio by NexteraX Digital"
+              alt="Banijjo Studio"
               className="h-9 sm:h-10 w-auto min-w-[144px] object-contain"
             />
           </Link>
@@ -149,8 +149,8 @@ export function BlogIndexView({ initialLang = "bn" }: { initialLang?: Lang }) {
 
             <p className="mt-4 text-base sm:text-lg text-[#665C62] leading-relaxed max-w-3xl">
               {lang === "bn"
-                ? "বাংলাদেশে অনলাইন স্টোর ও কাস্টম সফটওয়্যার বড় করার বাস্তবসম্মত গাইড এখানে পাবেন, যার মধ্যে ওয়েবসাইট বাজেট, সার্ভার সাইড ট্র্যাকিং, কুরিয়ার ক্যাশফ্লো এবং ফেক ক্যাশ অন ডেলিভারি অর্ডার নিয়ন্ত্রণের কৌশল বিস্তারিতভাবে আলোচনা করা হয়েছে।"
-                : "Read practical engineering playbooks written by the NexteraX Digital team in Dhaka to help Bangladeshi merchants plan website budgets, improve ad conversion tracking, automate courier dispatch, and reduce fake COD returns."}
+                ? "বাংলাদেশে অনলাইন স্টোর ও কাস্টম সফটওয়্যার বড় করার বাস্তবসম্মত গাইড এখানে পাবেন, যার মধ্যে ওয়েবসাইট ভেন্ডর যাচাই, সার্ভার সাইড ট্র্যাকিং, কুরিয়ার ক্যাশফ্লো এবং ফেক ক্যাশ অন ডেলিভারি অর্ডার নিয়ন্ত্রণের কৌশল বিস্তারিতভাবে আলোচনা করা হয়েছে।"
+                : "Read practical playbooks written by the Banijjo Studio team in Dhaka to help Bangladeshi merchants choose reliable websites, improve ad conversion tracking, automate courier dispatch, and reduce fake COD returns."}
             </p>
           </div>
         </section>

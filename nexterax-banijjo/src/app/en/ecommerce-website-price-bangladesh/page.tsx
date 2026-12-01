@@ -7,25 +7,19 @@ const SITE_URL =
 const BN_URL = `${SITE_URL}/ecommerce-website-price-bangladesh/`;
 const EN_URL = `${SITE_URL}/en/ecommerce-website-price-bangladesh/`;
 const EN_DESC =
-  "Compare affordable one-time e-commerce and business website prices in Bangladesh with Banijjo Studio (বাণিজ্য) from BDT 15,000 to BDT 25,000 and 0% commission.";
+  "See transparent one-time e-commerce website package prices in Bangladesh from BDT 25,000 with 0% commission, courier APIs, and 3-year cost comparison.";
 
 export const metadata: Metadata = {
-  title: "Affordable E-Commerce & Website Price BD | Banijjo",
+  title: "E-Commerce Website Price in Bangladesh | Banijjo Studio",
   description: EN_DESC,
   keywords: [
     "ecommerce website price in bangladesh",
-    "ready ecommerce website bangladesh",
     "online shop website banate koto khoroch",
     "shopify alternative in bangladesh",
     "f-commerce website builder bangladesh",
     "facebook page to website bangladesh",
     "ecommerce website with steadfast pathao courier",
-    "Next.js ecommerce website price bd",
-    "low cost website bangladesh",
-    "affordable website price in bangladesh",
-    "Banijjo",
     "Banijjo Studio pricing",
-    "বাণিজ্য",
   ],
   alternates: {
     canonical: EN_URL,
@@ -37,10 +31,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Affordable E-Commerce & Website Price BD | Banijjo",
+    title: "E-Commerce Website Price in Bangladesh | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
-    siteName: "Banijjo Studio | বাণিজ্য স্টুডিও",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",
@@ -49,13 +43,13 @@ export const metadata: Metadata = {
         url: "/banijjo-social-preview.jpg",
         width: 1200,
         height: 630,
-        alt: "Affordable E-Commerce & Website Price in Bangladesh by Banijjo Studio",
+        alt: "E-Commerce Website Price in Bangladesh by Banijjo Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Affordable E-Commerce & Website Price BD | Banijjo",
+    title: "E-Commerce Website Price in Bangladesh | Banijjo Studio",
     description: EN_DESC,
     images: ["/banijjo-social-preview.jpg"],
   },

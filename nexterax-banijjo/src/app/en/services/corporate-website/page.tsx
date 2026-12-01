@@ -10,7 +10,7 @@ const EN_DESC =
   "Launch fast bilingual corporate websites, company profile portals, and law or advisory web platforms in Bangladesh in 5 to 8 business days.";
 
 export const metadata: Metadata = {
-  title: "Corporate & Business Website Development | NexteraX",
+  title: "Corporate & Business Website Development | Banijjo Studio",
   description: EN_DESC,
   alternates: {
     canonical: EN_URL,
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Corporate & Business Website Development | NexteraX",
+    title: "Corporate & Business Website Development | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",
@@ -34,13 +34,13 @@ export const metadata: Metadata = {
         url: "/services-social-preview.jpg",
         width: 1200,
         height: 630,
-        alt: "Corporate and Business Website Development in Bangladesh by NexteraX Digital",
+        alt: "Corporate and Business Website Development in Bangladesh by Banijjo Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Corporate & Business Website Development | NexteraX",
+    title: "Corporate & Business Website Development | Banijjo Studio",
     description: EN_DESC,
     images: ["/services-social-preview.jpg"],
   },

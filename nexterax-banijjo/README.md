@@ -1,6 +1,6 @@
-# NexteraX Banijjo — Official Marketing & Sales Website
+# Banijjo Studio — Official Marketing & Sales Website
 
-This is the Next.js 15 (Frontend-Only + Static Export Ready) marketing and sales website for **Banijjo (বাণিজ্য)** — NexteraX Digital's White-Label Single-Seller E-Commerce Platform.
+This is the Next.js 15 (Frontend-Only + Static Export Ready) marketing and sales website for **Banijjo (বাণিজ্য)** — Banijjo Studio's White-Label Single-Seller E-Commerce Platform.
 
 ## Features Included
 - **Bilingual Support:** Instant toggle between **বাংলা** and **English**.

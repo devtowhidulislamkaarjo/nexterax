@@ -22,6 +22,7 @@ export const metadata: Metadata = {
     description:
       "nexterax-digital.com ওয়েবসাইটে ব্যবহৃত প্রয়োজনীয়, অ্যানালিটিক্স এবং Google AdSense বিজ্ঞাপন কুকিজ সম্পর্কে স্বচ্ছ তথ্য জানুন।",
     url: `${SITE_URL}/cookie-policy/`,
+    siteName: "Banijjo Studio",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     type: "website",

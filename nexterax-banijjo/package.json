@@ -2,7 +2,7 @@
   "name": "nexterax-banijjo",
   "version": "1.0.0",
   "private": true,
-  "description": "Official Marketing & Sales Website for Banijjo White-Label E-Commerce Platform by NexteraX Digital",
+  "description": "Official Marketing & Sales Website for Banijjo White-Label E-Commerce Platform by Banijjo Studio",
   "engines": {
     "node": ">=18.0.0"
   },

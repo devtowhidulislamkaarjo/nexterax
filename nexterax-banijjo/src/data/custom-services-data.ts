@@ -380,7 +380,7 @@ export const CUSTOM_ENGINEERING_SERVICES: CustomServiceItem[] = [
     },
     techStack: "Next.js 15 · Node.js 22 · ACID PostgreSQL 17 · Docker",
     imageUrl: "/images/services/enterprise-erp-suite.jpg",
-    windowLabel: "NexteraX Unified ERP | Inventory, Accounts & HR",
+    windowLabel: "Banijjo Unified ERP | Inventory, Accounts & HR",
   },
 ];
 
@@ -586,7 +586,7 @@ export const CLIENT_FEEDBACK_HEADER_IMAGE =
   "/images/feedback-header-banner.jpg";
 
 export function getServiceInquiryText(titleEn: string): string {
-  return `Hello NexteraX Digital, I would like to discuss a *${titleEn}* project and get a timeline & quotation.`;
+  return `Hello Banijjo Studio, I would like to discuss a *${titleEn}* project and get a timeline & quotation.`;
 }
 
 export type { Lang };

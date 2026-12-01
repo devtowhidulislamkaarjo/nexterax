@@ -7,10 +7,10 @@ const SITE_URL =
 const BN_URL = `${SITE_URL}/blog/`;
 const EN_URL = `${SITE_URL}/en/blog/`;
 const EN_DESC =
-  "Read practical engineering guides on Bangladesh e-commerce website costs, Next.js vs WordPress, Steadfast and Pathao APIs, and Meta Server CAPI.";
+  "Read practical guides on Bangladesh e-commerce operations, courier automation, bKash/SSLCommerz gateways, and Meta Server CAPI by Banijjo Studio.";
 
 export const metadata: Metadata = {
-  title: "E-Commerce & Web Engineering Blog | Banijjo Studio",
+  title: "E-Commerce & Website Guides Blog | Banijjo Studio",
   description: EN_DESC,
   alternates: {
     canonical: EN_URL,
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "E-Commerce & Web Engineering Blog | Banijjo Studio",
+    title: "E-Commerce & Website Guides Blog | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",
@@ -34,13 +34,13 @@ export const metadata: Metadata = {
         url: "/banijjo-social-preview.jpg",
         width: 1200,
         height: 630,
-        alt: "Banijjo Studio E-Commerce and Web Engineering Blog",
+        alt: "Banijjo Studio E-Commerce and Website Blog",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "E-Commerce & Web Engineering Blog | Banijjo Studio",
+    title: "E-Commerce & Website Guides Blog | Banijjo Studio",
     description: EN_DESC,
     images: ["/banijjo-social-preview.jpg"],
   },

@@ -80,9 +80,9 @@ const PERMISSION_OPTIONS: {
 }[] = [
   {
     value:
-      "Yes, you may publish my name, photo and feedback on the NexteraX Digital website",
-    bn: "হ্যাঁ, আমার নাম, ছবি ও মতামত NexteraX Digital ওয়েবসাইটে প্রকাশ করতে পারেন",
-    en: "Yes, publish my name, photo, and feedback on the NexteraX Digital website",
+      "Yes, you may publish my name, photo and feedback on the Banijjo Studio website",
+    bn: "হ্যাঁ, আমার নাম, ছবি ও মতামত Banijjo Studio ওয়েবসাইটে প্রকাশ করতে পারেন",
+    en: "Yes, publish my name, photo, and feedback on the Banijjo Studio website",
   },
   {
     value:
@@ -189,7 +189,7 @@ export function ClientFeedbackNativeForm({
   };
 
   const photoShareWhatsAppHref = buildWhatsAppUrl(
-    `Hello NexteraX Digital, I am ${fullName.trim() || "a client"} (${
+    `Hello Banijjo Studio, I am ${fullName.trim() || "a client"} (${
       roleAndCompany.trim() || "Project Review"
     }). I just submitted my feedback on your website and would like to share my portrait photo / company logo.`
   );

@@ -350,7 +350,7 @@ export function BlogPostView({
             <div className="mt-12 rounded-[14px] border border-[#DAD1C7] bg-[#FBF6EC] p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
               <img
                 src="/towhidul-islam-founder.png"
-                alt="Towhidul Islam, Founder and CEO of NexteraX Digital"
+                alt="Towhidul Islam, Founder and CEO of Banijjo Studio"
                 loading="lazy"
                 className="h-16 w-16 rounded-[10px] object-cover border border-[#DAD1C7] shrink-0"
               />
@@ -361,7 +361,7 @@ export function BlogPostView({
                     : "Written & Reviewed by Towhidul Islam"}
                 </div>
                 <div className="text-xs font-medium text-[#650039]">
-                  Founder &amp; CEO · NexteraX Digital &amp; Banijjo Studio (Dhaka, Bangladesh)
+                  Founder &amp; CEO · Banijjo Studio (Dhaka, Bangladesh)
                 </div>
                 <p className="text-xs text-[#665C62] leading-relaxed">
                   {lang === "bn"

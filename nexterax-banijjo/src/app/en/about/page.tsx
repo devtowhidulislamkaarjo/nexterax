@@ -7,10 +7,10 @@ const SITE_URL =
 const BN_URL = `${SITE_URL}/about/`;
 const EN_URL = `${SITE_URL}/en/about/`;
 const EN_DESC =
-  "Founded in Dhaka by Towhidul Islam, NexteraX Digital builds Banijjo Studio e-commerce storefronts, corporate portals, office CRMs, and ERP suites.";
+  "Founded in Dhaka by Towhidul Islam, Banijjo Studio builds fast e-commerce storefronts, corporate portals, private office CRMs, and ERP suites in Bangladesh.";
 
 export const metadata: Metadata = {
-  title: "About NexteraX Digital & Banijjo Studio | Dhaka, BD",
+  title: "About Banijjo Studio | Dhaka, Bangladesh",
   description: EN_DESC,
   alternates: {
     canonical: EN_URL,
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "About NexteraX Digital & Banijjo Studio | Dhaka, BD",
+    title: "About Banijjo Studio | Dhaka, Bangladesh",
     description: EN_DESC,
     url: EN_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",
@@ -34,13 +34,13 @@ export const metadata: Metadata = {
         url: "/banijjo-social-preview.jpg",
         width: 1200,
         height: 630,
-        alt: "About NexteraX Digital and Banijjo Studio in Dhaka, Bangladesh",
+        alt: "About Banijjo Studio in Dhaka, Bangladesh",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About NexteraX Digital & Banijjo Studio | Dhaka, BD",
+    title: "About Banijjo Studio | Dhaka, Bangladesh",
     description: EN_DESC,
     images: ["/banijjo-social-preview.jpg"],
   },
@@ -53,7 +53,7 @@ const enAboutSchema = {
       "@type": "AboutPage",
       "@id": `${EN_URL}#aboutpage`,
       url: EN_URL,
-      name: "About NexteraX Digital & Banijjo Studio",
+      name: "About Banijjo Studio",
       description: EN_DESC,
       inLanguage: "en",
       datePublished: "2026-01-15T00:00:00+06:00",

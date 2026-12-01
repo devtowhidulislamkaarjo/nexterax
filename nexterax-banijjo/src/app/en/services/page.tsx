@@ -7,10 +7,10 @@ const SITE_URL =
 const BN_URL = `${SITE_URL}/services/`;
 const EN_URL = `${SITE_URL}/en/services/`;
 const EN_DESC =
-  "Build fast Next.js 15 corporate websites, personal portfolios, private office CRMs, and modular ERP software in Bangladesh with NexteraX Digital.";
+  "Build fast corporate websites, personal portfolios, private office CRMs, and modular ERP software in Bangladesh with Banijjo Studio.";
 
 export const metadata: Metadata = {
-  title: "Custom Website, CRM & ERP Services BD | NexteraX",
+  title: "Custom Website, CRM & ERP Services BD | Banijjo Studio",
   description: EN_DESC,
   alternates: {
     canonical: EN_URL,
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Custom Website, CRM & ERP Services BD | NexteraX",
+    title: "Custom Website, CRM & ERP Services BD | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",
@@ -34,13 +34,13 @@ export const metadata: Metadata = {
         url: "/services-social-preview.jpg",
         width: 1200,
         height: 630,
-        alt: "Custom Website, Portfolio, CRM and ERP Software Engineering by NexteraX Digital",
+        alt: "Custom Website, Portfolio, CRM and ERP Software Engineering by Banijjo Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom Website, CRM & ERP Services BD | NexteraX",
+    title: "Custom Website, CRM & ERP Services BD | Banijjo Studio",
     description: EN_DESC,
     images: ["/services-social-preview.jpg"],
   },

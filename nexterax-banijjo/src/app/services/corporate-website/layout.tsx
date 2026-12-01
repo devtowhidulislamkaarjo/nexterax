@@ -8,19 +8,15 @@ const PAGE_DESC =
   "বাংলাদেশে দ্রুতগতির কর্পোরেট ও বিজনেস ওয়েবসাইট এবং দ্বিভাষিক ল ফার্ম পোর্টাল ৫ থেকে ৮ কর্মদিবসে তৈরি করুন।";
 
 export const metadata: Metadata = {
-  title: "কর্পোরেট ও বিজনেস ওয়েবসাইট ডেভেলপমেন্ট | NexteraX",
+  title: "কর্পোরেট ও বিজনেস ওয়েবসাইট ডেভেলপমেন্ট | Banijjo Studio",
   description: PAGE_DESC,
   keywords: [
     "কর্পোরেট ওয়েবসাইট ডেভেলপমেন্ট",
+    "corporate website development Bangladesh",
     "corporate website development company in dhaka",
     "business website design bangladesh",
     "law firm website design bangladesh",
-    "ওয়েবসাইট বানাতে চাই",
-    "ওয়েবসাইট বানাবো",
-    "কোথায় সবচেয়ে কম দামে ওয়েবসাইট বানানো যায়",
-    "বাণিজ্য স্টুডিও",
-    "Banijjo Studio",
-    "NexteraX Digital",
+    "Banijjo Studio corporate website",
   ],
   alternates: {
     canonical: PAGE_URL,
@@ -32,10 +28,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "কর্পোরেট ও বিজনেস ওয়েবসাইট ডেভেলপমেন্ট | NexteraX",
+    title: "কর্পোরেট ও বিজনেস ওয়েবসাইট ডেভেলপমেন্ট | Banijjo Studio",
     description: PAGE_DESC,
     url: PAGE_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     type: "website",
@@ -46,7 +42,7 @@ export const metadata: Metadata = {
         type: "image/jpeg",
         width: 1200,
         height: 630,
-        alt: "Corporate and Business Website Development in Bangladesh by NexteraX Digital",
+        alt: "Corporate and Business Website Development in Bangladesh by Banijjo Studio",
       },
     ],
   },

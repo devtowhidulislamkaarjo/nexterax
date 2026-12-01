@@ -24,7 +24,7 @@ export function ClientFeedbackView({ initialLang = "bn" }: { initialLang?: Lang 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const photoWhatsAppUrl = buildWhatsAppUrl(
-    "Hello NexteraX Digital, I just submitted my project feedback form and want to share my profile photo / logo for the website testimonial."
+    "Hello Banijjo Studio, I just submitted my project feedback form and want to share my profile photo / logo for the website testimonial."
   );
 
   return (
@@ -144,7 +144,7 @@ export function ClientFeedbackView({ initialLang = "bn" }: { initialLang?: Lang 
 
               <p className="text-sm sm:text-base text-[#665C62] leading-relaxed">
                 {lang === "bn"
-                  ? "NexteraX Digital এর সাথে আপনার ওয়েবসাইট, পোর্টফোলিও, ই কমার্স স্টোর, সিআরএম বা ইআরপি প্রজেক্টের কাজের অভিজ্ঞতা সংক্ষিপ্তভাবে নিচের ফর্মে লিখে জানান।"
+                  ? "বাণিজ্য স্টুডিওর সাথে আপনার ওয়েবসাইট, পোর্টফোলিও, ই কমার্স স্টোর, সিআরএম বা ইআরপি প্রজেক্টের কাজের অভিজ্ঞতা সংক্ষিপ্তভাবে নিচের ফর্মে লিখে জানান।"
                   : "Tell us briefly how your website, portfolio, storefront, CRM, or ERP project went. Filling out the form takes less than two minutes."}
               </p>
             </div>
@@ -182,7 +182,7 @@ export function ClientFeedbackView({ initialLang = "bn" }: { initialLang?: Lang 
             </div>
 
             <span className="text-[#665C62]">
-              NexteraX Digital · Banijjo Studio
+              Banijjo Studio
             </span>
           </div>
 

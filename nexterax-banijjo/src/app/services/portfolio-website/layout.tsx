@@ -8,20 +8,16 @@ const PAGE_DESC =
   "ডাক্তার, আইনজীবী, আর্কিটেক্ট ও ফাউন্ডারদের নিজস্ব নামে পার্সোনাল পোর্টফোলিও ওয়েবসাইট ৩ থেকে ৫ কর্মদিবসে তৈরি করুন।";
 
 export const metadata: Metadata = {
-  title: "পার্সোনাল পোর্টফোলিও ওয়েবসাইট ডেভেলপমেন্ট | NexteraX",
+  title: "পার্সোনাল পোর্টফোলিও ওয়েবসাইট তৈরি | Banijjo Studio",
   description: PAGE_DESC,
   keywords: [
     "portfolio website price in bangladesh",
     "পোর্টফোলিও ওয়েবসাইট তৈরি",
-    "কর্পোরেট ওয়েবসাইট ডেভেলপমেন্ট",
-    "corporate website development company in dhaka",
+    "portfolio website development Bangladesh",
     "personal portfolio website bangladesh",
-    "law firm website design bangladesh",
-    "business website design bangladesh",
     "digital business card portfolio website bd",
-    "NexteraX Digital portfolio website",
     "কম দামে পোর্টফোলিও ওয়েবসাইট বাংলাদেশ",
-    "ওয়েবসাইট বানাবো",
+    "Banijjo Studio portfolio website",
   ],
   alternates: {
     canonical: PAGE_URL,
@@ -33,10 +29,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "পার্সোনাল পোর্টফোলিও ওয়েবসাইট ডেভেলপমেন্ট | NexteraX",
+    title: "পার্সোনাল পোর্টফোলিও ওয়েবসাইট তৈরি | Banijjo Studio",
     description: PAGE_DESC,
     url: PAGE_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     type: "website",
@@ -47,13 +43,13 @@ export const metadata: Metadata = {
         type: "image/jpeg",
         width: 1200,
         height: 630,
-        alt: "Personal Portfolio Website Development in Bangladesh by NexteraX Digital",
+        alt: "Personal Portfolio Website Development in Bangladesh by Banijjo Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "পার্সোনাল পোর্টফোলিও ওয়েবসাইট ডেভেলপমেন্ট | NexteraX",
+    title: "পার্সোনাল পোর্টফোলিও ওয়েবসাইট তৈরি | Banijjo Studio",
     description: PAGE_DESC,
     images: ["/services-social-preview.jpg"],
   },

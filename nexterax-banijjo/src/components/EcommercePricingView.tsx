@@ -73,34 +73,34 @@ const TCO_COMPARISON_ROWS = [
       en: "Annual plugin renewals and fix bills",
     },
     fcommerceSaas: {
-      bn: "প্রতি মাসে ৳১,০০০ থেকে ৳৩,৫০০ ভাড়া",
-      en: "৳1,000 to ৳3,500 per month plus tier fees",
+      bn: "গড়ে ৳২,৫০০/মাস ভাড়া (প্ল্যান ভেদে ৳১,৫০০ থেকে ৳৩,৫০০)",
+      en: "৳2,500/mo avg rent (৳1,500 to ৳3,500/mo tiers)",
     },
     shopify: {
-      bn: "প্রতি মাসে ডলারে ভাড়া ও ২% গেটওয়ে চার্জ",
-      en: "$29 to $99 monthly plus paid COD apps",
+      bn: "$৩৯ প্ল্যান + $১৫ পেইড COD অ্যাপস ($৫৪/মাস)",
+      en: "$39 Basic + $15 paid COD/CAPI apps ($54/mo)",
     },
   },
   {
     criterion: {
-      bn: "৩ বছরের মোট আনুমানিক খরচ",
-      en: "Estimated 3 year total cost",
+      bn: "৩ বছরের মোট প্ল্যাটফর্ম সফটওয়্যার খরচ",
+      en: "3 year total platform software cost",
     },
     banijjo: {
-      bn: "সবচেয়ে সাশ্রয়ী, শুধু নিজস্ব ডোমেইন ও হোস্টিং রিনিউ",
-      en: "Lowest total cost, renew only your domain and server",
+      bn: "৳২৫,০০০ (স্টার্টার) বা ৳৪৫,০০০ (বিজনেস প্রো) এককালীন",
+      en: "৳25,000 (Starter) or ৳45,000 (Business Pro) one time",
     },
     wordpress: {
-      bn: "৳৭৫,০০০ থেকে ৳১,২০,০০০+ স্লো সাইট ও মেইনটেন্যান্সসহ",
-      en: "৳75,000 to ৳120,000+ including fixes and lost ad clicks",
+      bn: "প্রায় ৳৭৫,০০০+ (পেইড প্লাগইন ও বার্ষিক মেরামতসহ)",
+      en: "~৳75,000+ including paid plugins and fix bills",
     },
     fcommerceSaas: {
-      bn: "৳৫৫,০০০ থেকে ৳১,৩০,০০০+ ভাড়া বন্ধ করলে স্টোর বন্ধ",
-      en: "৳55,000 to ৳130,000+ and store stops if rent stops",
+      bn: "৳৯০,০০০ (৳২,৫০০ × ৩৬ মাস; ভাড়া বন্ধে স্টোর বন্ধ)",
+      en: "৳90,000 (৳2,500 × 36 mos; store stops if rent stops)",
     },
     shopify: {
-      bn: "৳১,৬০,০০০ থেকে ৳৩,৫০,০০০+ ডলার এনডোর্সমেন্টসহ",
-      en: "৳160,000 to ৳350,000+ in recurring USD charges",
+      bn: "৳২,৪৩,০০০ ($৫৪ × ৩৬ মাস × ৳১২৫ ডলার রেট)",
+      en: "৳2,43,000 ($54 × 36 mos @ ৳125/USD)",
     },
   },
   {
@@ -214,8 +214,8 @@ const PRICING_FAQS = [
       en: "I want to build a website. Where can I get the most affordable, dependable website in Bangladesh?",
     },
     a: {
-      bn: "আপনি যদি লুকানো মাসিক ভাড়া বা নষ্ট হওয়া পাইরেটেড থিম এড়িয়ে বাংলাদেশে সবচেয়ে কম খরচে একটি দীর্ঘস্থায়ী ওয়েবসাইট বানাতে চান, তবে বাণিজ্য স্টুডিও (Banijjo Studio) ও NexteraX Digital এককালীন খরচে শতভাগ নিজস্ব মালিকানাধীন ওয়েবসাইট তৈরি করে দেয়। পার্সোনাল পোর্টফোলিও ওয়েবসাইট শুরু হয় মাত্র ৳১৫,০০০ টাকা থেকে এবং নিজস্ব ডোমেইনে পূর্ণাঙ্গ ই-কমার্স বা কর্পোরেট ওয়েবসাইট শুরু হয় এককালীন ৳২৫,০০০ টাকা থেকে।",
-      en: "To get the lowest true cost in Bangladesh without recurring monthly SaaS rent or fragile pirated themes, Banijjo Studio and NexteraX Digital build fully owned Next.js 15 websites at one time rates: personal portfolio sites from ৳15,000, and complete e-commerce or corporate websites from ৳25,000 with 0% commission.",
+      bn: "আপনি যদি লুকানো মাসিক ভাড়া বা নষ্ট হওয়া পাইরেটেড থিম এড়িয়ে বাংলাদেশে সবচেয়ে কম খরচে একটি দীর্ঘস্থায়ী ওয়েবসাইট বানাতে চান, তবে বাণিজ্য স্টুডিও (Banijjo Studio) ও Banijjo Studio এককালীন খরচে শতভাগ নিজস্ব মালিকানাধীন ওয়েবসাইট তৈরি করে দেয়। পার্সোনাল পোর্টফোলিও ওয়েবসাইট শুরু হয় মাত্র ৳১৫,০০০ টাকা থেকে এবং নিজস্ব ডোমেইনে পূর্ণাঙ্গ ই-কমার্স বা কর্পোরেট ওয়েবসাইট শুরু হয় এককালীন ৳২৫,০০০ টাকা থেকে।",
+      en: "To get the lowest true cost in Bangladesh without recurring monthly SaaS rent or fragile pirated themes, Banijjo Studio build fully owned Next.js 15 websites at one time rates: personal portfolio sites from ৳15,000, and complete e-commerce or corporate websites from ৳25,000 with 0% commission.",
     },
   },
   {
@@ -344,20 +344,18 @@ export function EcommercePricingView({
 
             <h1 className="brand-display mt-3 text-3xl sm:text-4xl lg:text-[44px] font-semibold leading-[1.18] text-[#241C21]">
               {lang === "bn"
-                ? "বাংলাদেশে কম দামে ভালো ই-কমার্স ও বিজনেস ওয়েবসাইট বানানোর খরচ গাইড"
-                : "Affordable E-Commerce & Website Price in Bangladesh: Complete Budget Guide"}
+                ? "বাংলাদেশে ই-কমার্স ওয়েবসাইট বানানোর খরচ কত? প্যাকেজ ও ৩ বছরের বাজেট গাইড"
+                : "E-Commerce Website Price in Bangladesh: Packages & 3-Year Cost Guide"}
             </h1>
 
             <p className="mt-5 text-base sm:text-lg text-[#241C21]/90 leading-relaxed max-w-4xl bg-white border border-[#DAD1C7] rounded-[12px] p-5 sm:p-6">
               {lang === "bn" ? (
                 <>
-                  নতুন ওয়েবসাইট বানাবো ভাবছেন বা কোথায় সবচেয়ে কম দামে ভালো ওয়েবসাইট বানানো যায় খুঁজছেন?{" "}
-                  <strong>বাণিজ্য স্টুডিও (Banijjo Studio)</strong> এবং NexteraX Digital এ পার্সোনাল পোর্টফোলিও ওয়েবসাইট{" "}
-                  <strong className="text-[#650039] tabular-nums">৳১৫,০০০</strong> টাকা থেকে এবং নিজস্ব মালিকানাধীন দ্রুতগতির{" "}
-                  <strong>Next.js 15 ই-কমার্স ও কর্পোরেট ওয়েবসাইট</strong> এককালীন{" "}
-                  <strong className="text-[#650039] tabular-nums">৳২৫,০০০</strong> টাকা থেকে শুরু হয়। কুরিয়ার অটোমেশন, বিকাশ ও SSLCommerz পেমেন্ট গেটওয়ে, ভিজ্যুয়াল স্টোর বিল্ডার এবং ৩০টি প্রোডাক্ট আপলোডসহ বিজনেস প্রো প্যাকেজ{" "}
-                  <strong className="text-[#650039] tabular-nums">৳৪৫,০০০</strong> টাকা এবং এন্টারপ্রাইজ সলিউশন{" "}
-                  <strong className="text-[#650039] tabular-nums">৳৮৫,০০০+</strong> টাকা থেকে শুরু হয় আজীবন শূন্য কমিশনে।{" "}
+                  <strong>বাণিজ্য স্টুডিও (Banijjo Studio)</strong> তে নিজস্ব মালিকানাধীন প্রফেশনাল ই-কমার্স ওয়েবসাইটের এককালীন খরচ স্টার্টার লঞ্চপ্যাড{" "}
+                  <strong className="text-[#650039] tabular-nums">৳২৫,০০০</strong> টাকা, কুরিয়ার, বিকাশ, ভিজ্যুয়াল বিল্ডার ও ৩০টি পণ্য আপলোডসহ বিজনেস প্রো{" "}
+                  <strong className="text-[#650039] tabular-nums">৳৪৫,০০০</strong> টাকা এবং কাস্টম এন্টারপ্রাইজ সলিউশন{" "}
+                  <strong className="text-[#650039] tabular-nums">৳৮৫,০০০+</strong> টাকা থেকে শুরু হয়। প্রতিটি প্যাকেজেই আজীবন{" "}
+                  <strong>০% সেলস কমিশন</strong> ও ৩০ থেকে ৯০ দিনের ফ্রি টেকনিক্যাল ওয়ারেন্টি থাকে (বার্ষিক চলমান খরচ শুধুমাত্র আপনার নিজস্ব ডোমেইন আনুমানিক ৳১,৫০০ ও ক্লাউড হোস্টিং সার্ভার)।{" "}
                   <Link
                     href={localizePath(
                       "/blog/kothay-kom-dame-website-banano-jay-bangladesh/",
@@ -365,18 +363,16 @@ export function EcommercePricingView({
                     )}
                     className="font-semibold text-[#650039] underline underline-offset-4 hover:text-[#4D002B]"
                   >
-                    কম দামে ওয়েবসাইট বানানোর বিস্তারিত গাইড পড়ুন →
+                    সস্তা থিমের ফাঁদ এড়িয়ে কোথায় কম দামে ভালো ওয়েবসাইট বানাবেন পড়ুন →
                   </Link>
                 </>
               ) : (
                 <>
-                  Planning to build a website and wondering where to get the lowest real cost in Bangladesh? With{" "}
-                  <strong>Banijjo Studio (বাণিজ্য স্টুডিও)</strong> and NexteraX Digital, personal portfolio sites start at{" "}
-                  <strong className="text-[#650039] tabular-nums">৳15,000</strong> and fully owned{" "}
-                  <strong>Next.js 15 e-commerce or corporate websites</strong> start at a one time investment of{" "}
-                  <strong className="text-[#650039] tabular-nums">৳25,000</strong>. Our turnkey Business Pro package at{" "}
-                  <strong className="text-[#650039] tabular-nums">৳45,000</strong> includes the visual store builder, Steadfast and Pathao couriers, bKash and SSLCommerz payments, Meta Server CAPI, and 30 uploaded products, while Enterprise builds start at{" "}
-                  <strong className="text-[#650039] tabular-nums">৳85,000+</strong> with 0% commission forever.{" "}
+                  At <strong>Banijjo Studio (বাণিজ্য স্টুডিও)</strong>, a fully owned e-commerce website in Bangladesh starts at a one time cost of{" "}
+                  <strong className="text-[#650039] tabular-nums">৳25,000</strong> (Starter Launchpad),{" "}
+                  <strong className="text-[#650039] tabular-nums">৳45,000</strong> for turnkey Business Pro (visual builder, Steadfast and Pathao couriers, bKash and SSLCommerz, Meta Server CAPI, and 30 products uploaded), and{" "}
+                  <strong className="text-[#650039] tabular-nums">৳85,000+</strong> for custom Enterprise builds. Every tier includes{" "}
+                  <strong>0% monthly commission forever</strong> and 30 to 90 days of free warranty support (ongoing annual costs are only your own domain ~৳1,500/yr and cloud hosting).{" "}
                   <Link
                     href={localizePath(
                       "/blog/kothay-kom-dame-website-banano-jay-bangladesh/",
@@ -384,7 +380,7 @@ export function EcommercePricingView({
                     )}
                     className="font-semibold text-[#650039] underline underline-offset-4 hover:text-[#4D002B]"
                   >
-                    Read our affordable website guide →
+                    Read how to choose an affordable website vendor →
                   </Link>
                 </>
               )}

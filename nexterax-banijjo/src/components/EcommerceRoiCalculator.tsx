@@ -17,10 +17,10 @@ export function EcommerceRoiCalculator({ lang }: { lang: Lang }) {
     const deliveredRevenue = deliveredOrders * avgOrderValue;
     const returnLossBdt = returnedOrders * (courierFeeBdt + 35); // courier + packing
 
-    // 3-year platform software fees comparison (excluding standard server/domain)
-    const banijjo3Yr = 45000; // Business Pro one-time
-    const saas3Yr = 2500 * 36; // ~৳2,500/mo high-tier local SaaS
-    const shopify3Yr = Math.round(39 * 124 * 36 + deliveredRevenue * 36 * 0.015); // ~$39/mo + COD/tx app overhead
+    // 3-year platform software fees comparison (transparent 36-month math, excluding standard domain/hosting)
+    const banijjo3Yr = 45000; // Business Pro one-time (Starter is ৳25,000)
+    const saas3Yr = 2500 * 36; // ৳2,500/mo × 36 months = ৳90,000
+    const shopify3Yr = (39 + 15) * 125 * 36; // ($39 Basic + $15 COD/CAPI apps) × ৳125 × 36 mos = ৳2,43,000
 
     return {
       grossPlaced,
@@ -188,23 +188,37 @@ export function EcommerceRoiCalculator({ lang }: { lang: Lang }) {
               </div>
 
               <div className="flex items-center justify-between rounded-[8px] bg-[#F6EBF1] border border-[#650039]/30 px-3.5 py-2.5 font-semibold text-[#650039]">
-                <span>Banijjo Studio Business Pro (0% Commission)</span>
+                <span>
+                  {lang === "bn"
+                    ? "Banijjo Studio Business Pro (এককালীন, ০% কমিশন)"
+                    : "Banijjo Studio Business Pro (One-Time, 0% Fee)"}
+                </span>
                 <span>৳{stats.banijjo3Yr.toLocaleString("en-IN")}</span>
               </div>
 
               <div className="flex items-center justify-between rounded-[8px] bg-[#FBF6EC] px-3.5 py-2 text-[#665C62]">
                 <span>
                   {lang === "bn"
-                    ? "মাসিক লোকাল F-Commerce SaaS (৩ বছর)"
-                    : "Monthly Local SaaS Builder (3 yrs)"}
+                    ? "মাসিক লোকাল SaaS (৳২,৫০০ × ৩৬ মাস)"
+                    : "Monthly Local SaaS (৳2,500 × 36 mos)"}
                 </span>
-                <span>৳{stats.saas3Yr.toLocaleString("en-IN")}+</span>
+                <span>৳{stats.saas3Yr.toLocaleString("en-IN")}</span>
               </div>
 
               <div className="flex items-center justify-between rounded-[8px] bg-[#FBF6EC] px-3.5 py-2 text-[#665C62]">
-                <span>Shopify USD + Paid COD Apps (3 yrs est.)</span>
-                <span>৳{stats.shopify3Yr.toLocaleString("en-IN")}+</span>
+                <span>
+                  {lang === "bn"
+                    ? "Shopify Basic + COD অ্যাপস ($৫৪ × ৩৬ মাস)"
+                    : "Shopify Basic + COD Apps ($54 × 36 mos)"}
+                </span>
+                <span>৳{stats.shopify3Yr.toLocaleString("en-IN")}</span>
               </div>
+
+              <p className="text-[11px] text-[#665C62] leading-relaxed pt-1">
+                {lang === "bn"
+                  ? "হিসাব সূত্র: Banijjo Business Pro এককালীন ৳৪৫,০০০ (স্টার্টার ৳২৫,০০০); লোকাল SaaS ৳২,৫০০/মাস × ৩৬ মাস = ৳৯০,০০০; Shopify Basic $৩৯ + COD/CAPI অ্যাপ $১৫ = $৫৪/মাস × ৩৬ মাস × ৳১২৫ = ৳২,৪৩,০০০। (নিজস্ব ডোমেইন বছরে ~৳১,৫০০ ও ক্লাউড হোস্টিং আলাদা)।"
+                  : "Formula: Banijjo Business Pro ৳45,000 one-time (Starter ৳25,000); Local SaaS ৳2,500/mo × 36 mos = ৳90,000; Shopify Basic $39 + $15 COD/CAPI apps = $54/mo × 36 mos @ ৳125/USD = ৳2,43,000 (excluding standard annual domain ~৳1,500 & server renewal)."}
+              </p>
             </div>
 
             <a

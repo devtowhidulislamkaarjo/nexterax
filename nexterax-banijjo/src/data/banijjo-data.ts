@@ -839,12 +839,12 @@ export const COMPARISON_ROWS = [
 export const FAQ_ITEMS = [
   {
     q: {
-      en: "I want to build a website in Bangladesh. Where can I get the most affordable, high quality website or e-commerce store?",
+      en: "I want to build a website in Bangladesh. Where can I get an affordable, high quality website or e-commerce store?",
       bn: "আমি একটি ওয়েবসাইট বানাবো, বাংলাদেশে কোথায় সবচেয়ে কম দামে ভালো মানের ওয়েবসাইট ও ই-কমার্স সাইট বানানো যায়?",
     },
     a: {
-      en: "If you are looking for the lowest real cost to build a dependable website in Bangladesh without recurring monthly rent or slow pirated templates, NexteraX Digital and Banijjo Studio offer transparent one time packages. Personal and professional portfolio websites start from ৳15,000, corporate websites and full Next.js 15 e-commerce stores start from ৳25,000, and custom CRM or ERP systems are tailored to your business with 100% ownership.",
-      bn: "আপনি যদি বাংলাদেশে সবচেয়ে সাশ্রয়ী ও ন্যায্য খরচে একটি টেকসই ও দ্রুতগতির ওয়েবসাইট বানাতে চান, তবে বাণিজ্য স্টুডিও (Banijjo Studio) এবং NexteraX Digital এককালীন খরচে শতভাগ নিজস্ব মালিকানাধীন ওয়েবসাইট তৈরি করে দেয়। পার্সোনাল ও প্রফেশনাল পোর্টফোলিও ওয়েবসাইট শুরু হয় মাত্র ৳১৫,০০০ টাকা থেকে এবং নিজস্ব ডোমেইনে পূর্ণাঙ্গ Next.js 15 ই-কমার্স বা কর্পোরেট ওয়েবসাইট শুরু হয় এককালীন ৳২৫,০০০ টাকা থেকে, যেখানে কোনো মাসিক ভাড়া বা সেলস কমিশন নেই।",
+      en: "If you are looking for the lowest real cost to build a dependable website in Bangladesh without recurring monthly rent or slow pirated templates, Banijjo Studio offers transparent one time packages. Personal and professional portfolio websites start from ৳15,000, corporate websites and full e-commerce stores start from ৳25,000, and custom CRM or ERP systems are tailored to your business with 100% ownership.",
+      bn: "আপনি যদি বাংলাদেশে সবচেয়ে সাশ্রয়ী ও ন্যায্য খরচে একটি টেকসই ও দ্রুতগতির ওয়েবসাইট বানাতে চান, তবে বাণিজ্য স্টুডিও (Banijjo Studio) এককালীন খরচে শতভাগ নিজস্ব মালিকানাধীন ওয়েবসাইট তৈরি করে দেয়। পার্সোনাল ও প্রফেশনাল পোর্টফোলিও ওয়েবসাইট শুরু হয় মাত্র ৳১৫,০০০ টাকা থেকে এবং নিজস্ব ডোমেইনে পূর্ণাঙ্গ ই-কমার্স বা কর্পোরেট ওয়েবসাইট শুরু হয় এককালীন ৳২৫,০০০ টাকা থেকে, যেখানে কোনো মাসিক ভাড়া বা সেলস কমিশন নেই।",
     },
   },
   {
@@ -853,8 +853,8 @@ export const FAQ_ITEMS = [
       bn: "বাণিজ্য (Banijjo Studio) কী এবং কেন বাংলাদেশের ব্র্যান্ডগুলো ওয়ার্ডপ্রেস বা শপিফাই ছেড়ে বাণিজ্য স্টুডিও নিচ্ছেন?",
     },
     a: {
-      en: "Banijjo Studio (বাণিজ্য স্টুডিও) is Bangladesh's dedicated Next.js 15 and PostgreSQL 17 e-commerce platform built by NexteraX Digital. When you run Meta or TikTok ads, slow WordPress plugins lose mobile shoppers before products load, while Shopify charges recurring USD fees and lacks native Bangladeshi COD cashflow tracking. Banijjo Studio delivers instant mobile speed, a 15 second guest COD checkout, Steadfast, Pathao, and bKash integration, and 0% commission forever.",
-      bn: "বাণিজ্য বা Banijjo Studio হলো NexteraX Digital নির্মিত বাংলাদেশের নিজস্ব Next.js 15 ও PostgreSQL 17 ভিত্তিক ই-কমার্স প্ল্যাটফর্ম। ফেসবুক বা টিকটকে বিজ্ঞাপন চালানোর পর ক্রেতা যদি ধীরগতির ওয়ার্ডপ্রেস সাইটে আটকে যান, তবে আপনার বিজ্ঞাপন বাজেটের বড় অংশই নষ্ট হয়। আবার Shopify চালাতে প্রতি মাসে ডলারে ভাড়া ও পেইড অ্যাপের খরচ গুনতে হয়। বাণিজ্য স্টুডিও আপনাকে দিচ্ছে দ্রুতগতির মোবাইল পারফরম্যান্স, ১৫ সেকেন্ডে ক্যাশ অন ডেলিভারি চেকআউট, কুরিয়ার ও বিকাশ প্রস্তুত ড্যাশবোর্ড এবং আজীবন ০% কমিশন।",
+      en: "Banijjo Studio (বাণিজ্য স্টুডিও) is Bangladesh's dedicated high speed e-commerce platform. When you run Meta or TikTok ads, slow WordPress plugins lose mobile shoppers before products load, while Shopify charges recurring USD fees and lacks native Bangladeshi COD cashflow tracking. Banijjo Studio delivers instant mobile speed, a 15 second guest COD checkout, Steadfast, Pathao, and bKash integration, and 0% commission forever.",
+      bn: "বাণিজ্য বা Banijjo Studio হলো বাংলাদেশের নিজস্ব দ্রুতগতির ই-কমার্স ও ওয়েবসাইট প্ল্যাটফর্ম। ফেসবুক বা টিকটকে বিজ্ঞাপন চালানোর পর ক্রেতা যদি ধীরগতির ওয়ার্ডপ্রেস সাইটে আটকে যান, তবে আপনার বিজ্ঞাপন বাজেটের বড় অংশই নষ্ট হয়। আবার Shopify চালাতে প্রতি মাসে ডলারে ভাড়া ও পেইড অ্যাপের খরচ গুনতে হয়। বাণিজ্য স্টুডিও আপনাকে দিচ্ছে দ্রুতগতির মোবাইল পারফরম্যান্স, ১৫ সেকেন্ডে ক্যাশ অন ডেলিভারি চেকআউট, কুরিয়ার ও বিকাশ প্রস্তুত ড্যাশবোর্ড এবং আজীবন ০% কমিশন।",
     },
   },
   {
@@ -863,8 +863,8 @@ export const FAQ_ITEMS = [
       bn: "ই-কমার্স ছাড়াও কি আপনারা কর্পোরেট ওয়েবসাইট, পার্সোনাল পোর্টফোলিও, অফিস CRM বা ERP সফটওয়্যার তৈরি করেন?",
     },
     a: {
-      en: "Yes. NexteraX Digital builds both ready to launch Next.js 15 E-Commerce stores through Banijjo Studio across Food, Fashion, Beauty, IT, Super Shop, and Home Appliances, as well as custom business websites, personal and corporate portfolios, internal office CRMs, and modular ERP software tailored to your workflow.",
-      bn: "হ্যাঁ, অবশ্যই। আপনি অনলাইন শপের জন্য ই-কমার্স ওয়েবসাইট বানাতে চান কিংবা আপনার কোম্পানি, এজেন্সি বা ব্যক্তিগত ব্র্যান্ডের জন্য কর্পোরেট ওয়েবসাইট, পোর্টফোলিও ওয়েবসাইট, ইন্টারনাল অফিস CRM অথবা মডিউলার ERP সফটওয়্যার তৈরি করতে চান, NexteraX Digital এবং বাণিজ্য স্টুডিও একই জায়গা থেকে দ্রুতগতির ও এসইও বান্ধব সমাধান তৈরি করে দেয়।",
+      en: "Yes. Banijjo Studio builds both ready to launch E-Commerce stores across Food, Fashion, Beauty, IT, Super Shop, and Home Appliances, as well as custom business websites, personal and corporate portfolios, internal office CRMs, and modular ERP software tailored to your workflow.",
+      bn: "হ্যাঁ, অবশ্যই। আপনি অনলাইন শপের জন্য ই-কমার্স ওয়েবসাইট বানাতে চান কিংবা আপনার কোম্পানি, এজেন্সি বা ব্যক্তিগত ব্র্যান্ডের জন্য কর্পোরেট ওয়েবসাইট, পোর্টফোলিও ওয়েবসাইট, ইন্টারনাল অফিস CRM অথবা মডিউলার ERP সফটওয়্যার তৈরি করতে চান, বাণিজ্য স্টুডিও একই জায়গা থেকে দ্রুতগতির ও এসইও বান্ধব সমাধান তৈরি করে দেয়।",
     },
   },
   {

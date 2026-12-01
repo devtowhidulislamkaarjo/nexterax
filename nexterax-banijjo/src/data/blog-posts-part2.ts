@@ -472,10 +472,10 @@ export const BLOG_ARTICLES_PART2: BlogArticle[] = [
   },
   {
     slug: "corporate-portfolio-website-development-cost-bangladesh",
-    metaTitle: "কর্পোরেট ও পোর্টফোলিও ওয়েবসাইট খরচ BD | NexteraX",
+    metaTitle: "কর্পোরেট ও পোর্টফোলিও ওয়েবসাইট খরচ BD | Banijjo Studio",
     metaDescription:
       "বাংলাদেশে কর্পোরেট কোম্পানি প্রোফাইল, বিজনেস ওয়েবসাইট ও পার্সোনাল পোর্টফোলিও সাইট বানানোর খরচ ও ফিচার গাইড জানুন।",
-    enMetaTitle: "Corporate & Portfolio Website Cost in BD | NexteraX",
+    enMetaTitle: "Corporate & Portfolio Website Cost in BD | Banijjo Studio",
     enMetaDescription:
       "2026 guide to corporate, company profile, and personal portfolio website development costs, timelines, and essential features in Bangladesh.",
     publishedDate: "2026-12-01",
@@ -597,7 +597,7 @@ export const BLOG_ARTICLES_PART2: BlogArticle[] = [
       {
         q: {
           bn: "ওয়েবসাইটের লেখা বা কপিরাইটিং সাজাতে কি আপনারা সাহায্য করেন?",
-          en: "Does NexteraX Digital help structure our company copywriting and pages?",
+          en: "Does Banijjo Studio help structure our company copywriting and pages?",
         },
         a: {
           bn: "হ্যাঁ। আপনার ব্রোশিওর, সিভি বা প্রতিষ্ঠানের সংক্ষিপ্ত তথ্য দিলেই আমাদের টিম গুগল এসইও এবং কর্পোরেট মান বজায় রেখে বাংলা ও ইংরেজি কনটেন্ট কাঠামো গুছিয়ে দেয়।",
@@ -633,10 +633,10 @@ export const BLOG_ARTICLES_PART2: BlogArticle[] = [
   },
   {
     slug: "custom-crm-erp-software-company-bangladesh",
-    metaTitle: "কাস্টম অফিস CRM ও ERP সফটওয়্যার খরচ BD | NexteraX",
+    metaTitle: "কাস্টম অফিস CRM ও ERP সফটওয়্যার খরচ BD | Banijjo Studio",
     metaDescription:
       "বাংলাদেশে কাস্টম অফিস ও সেলস CRM এবং মডিউলার ERP সফটওয়্যার বানানোর খরচ ও বিদেশি SaaS এর সাথে তুলনা জানুন।",
-    enMetaTitle: "Custom CRM & ERP Software Cost in BD | NexteraX",
+    enMetaTitle: "Custom CRM & ERP Software Cost in BD | Banijjo Studio",
     enMetaDescription:
       "Compare custom internal Office CRM and modular PostgreSQL 17 ERP development costs in Bangladesh against recurring per-seat SaaS subscriptions.",
     publishedDate: "2026-12-01",
@@ -686,12 +686,12 @@ export const BLOG_ARTICLES_PART2: BlogArticle[] = [
         },
         table: {
           caption: {
-            bn: "মাসিক SaaS সাবস্ক্রিপশন বনাম NexteraX কাস্টম CRM/ERP তুলনা",
-            en: "Comparison: Recurring Foreign SaaS vs. Custom NexteraX CRM / ERP",
+            bn: "মাসিক SaaS সাবস্ক্রিপশন বনাম Banijjo কাস্টম CRM/ERP তুলনা",
+            en: "Comparison: Recurring Foreign SaaS vs. Custom Banijjo CRM / ERP",
           },
           headers: {
-            bn: ["তুলনার বিষয়", "Excel / ম্যানুয়াল খাতা", "বিদেশি SaaS (Per-User)", "কাস্টম CRM / ERP (NexteraX)"],
-            en: ["Criteria", "Spreadsheets", "Foreign Per-Seat SaaS", "Custom NexteraX CRM / ERP"],
+            bn: ["তুলনার বিষয়", "Excel / ম্যানুয়াল খাতা", "বিদেশি SaaS (Per-User)", "কাস্টম CRM / ERP (Banijjo)"],
+            en: ["Criteria", "Spreadsheets", "Foreign Per-Seat SaaS", "Custom Banijjo CRM / ERP"],
           },
           rows: {
             bn: [
@@ -786,26 +786,26 @@ export const BLOG_ARTICLES_PART2: BlogArticle[] = [
   },
   {
     slug: "kothay-kom-dame-website-banano-jay-bangladesh",
-    metaTitle: "কোথায় কম দামে ভালো ওয়েবসাইট বানানো যায়? | বাণিজ্য",
+    metaTitle: "কোথায় কম দামে ভালো ওয়েবসাইট বানানো যায়? | Banijjo",
     metaDescription:
-      "ওয়েবসাইট বানাবো ভাবছেন? বাংলাদেশে কোথায় সবচেয়ে কম দামে দ্রুতগতির ও নির্ভরযোগ্য ই-কমার্স ও বিজনেস ওয়েবসাইট বানানো যায় জানুন।",
+      "ওয়েবসাইট বানাবো ভাবছেন? সস্তা পাইরেটেড থিমের ফাঁদ এড়িয়ে বাংলাদেশে কোথায় কম দামে নির্ভরযোগ্য ওয়েবসাইট বানানো যায় জানুন।",
     enMetaTitle: "Where to Build a Low-Cost Website in BD | Banijjo",
     enMetaDescription:
-      "Planning to build a website in Bangladesh? Compare real prices, avoid cheap pirated theme traps, and launch an affordable Next.js 15 site from BDT 15k.",
+      "Planning to build a website in Bangladesh? Learn how to avoid cheap pirated theme traps and choose a dependable, affordable web partner.",
     publishedDate: "2026-12-01",
     readTime: { bn: "৯ মিনিট পড়া", en: "9 min read" },
-    category: { bn: "ওয়েবসাইট বাজেট গাইড", en: "Affordable Web Guide" },
+    category: { bn: "ভেন্ডর যাচাই গাইড", en: "Buyer Checklist" },
     title: {
-      bn: "ওয়েবসাইট বানাবো: বাংলাদেশে কোথায় সবচেয়ে কম দামে ভালো মানের ওয়েবসাইট ও ই-কমার্স সাইট বানানো যায়?",
-      en: "Where to Build the Most Affordable, High-Quality Website or E-Commerce Store in Bangladesh (2026 Guide)",
+      bn: "ওয়েবসাইট বানাবো: বাংলাদেশে কোথায় সবচেয়ে কম দামে ভালো ওয়েবসাইট বানানো যায় ও সস্তা থিমের ফাঁদ চেনার গাইড",
+      en: "Where to Build an Affordable, Dependable Website in Bangladesh Without Falling for Cheap Theme Traps",
     },
     excerpt: {
-      bn: "অনেকেই গুগলে সার্চ করেন আমি একটি ওয়েবসাইট বানাবো কিংবা কোথায় সবচেয়ে কম দামে ওয়েবসাইট বানানো যায়। সস্তা পাইরেটেড থিম বা মাসিক ভাড়ার ফাঁদে না পড়ে কীভাবে সবচেয়ে কম প্রকৃত খরচে দ্রুতগতির নিজস্ব ওয়েবসাইট বানাবেন তার পূর্ণাঙ্গ গাইড।",
-      en: "Searching where to build a low-cost website in Bangladesh without getting trapped by broken pirated themes or endless monthly SaaS rent? Here is the complete 2026 buyer's breakdown.",
+      bn: "অনেকেই গুগলে সার্চ করেন আমি একটি ওয়েবসাইট বানাবো কিংবা কোথায় সবচেয়ে কম দামে ওয়েবসাইট বানানো যায়। সস্তা পাইরেটেড থিম বা মাসিক ভাড়ার ফাঁদে না পড়ে কীভাবে সঠিক ভেন্ডর বেছে নেবেন তার পূর্ণাঙ্গ গাইড।",
+      en: "Searching where to build a low-cost website in Bangladesh without getting trapped by broken pirated themes or endless monthly SaaS rent? Here is the complete buyer checklist.",
     },
     directAnswer: {
-      bn: "বাংলাদেশে লুকানো মাসিক ভাড়া বা নষ্ট হওয়া পাইরেটেড থিম এড়িয়ে সবচেয়ে কম প্রকৃত খরচে ভালো মানের ওয়েবসাইট বানাতে চাইলে বাণিজ্য স্টুডিও (Banijjo Studio) এবং NexteraX Digital এককালীন খরচে শতভাগ নিজস্ব মালিকানাধীন Next.js 15 ওয়েবসাইট তৈরি করে দেয়। পার্সোনাল ও প্রফেশনাল পোর্টফোলিও ওয়েবসাইট শুরু হয় মাত্র ৳১৫,০০০ টাকা থেকে এবং নিজস্ব ডোমেইনে পূর্ণাঙ্গ ই-কমার্স বা কর্পোরেট ওয়েবসাইট শুরু হয় এককালীন ৳২৫,০০০ টাকা থেকে, যেখানে আজীবন শূন্য সেলস কমিশন এবং আলাদা ডাটাবেজ মালিকানা নিশ্চিত থাকে।",
-      en: "If you want the lowest real total cost to build a fast, dependable website in Bangladesh without recurring monthly SaaS rent or slow pirated WordPress themes, Banijjo Studio and NexteraX Digital deliver fully owned Next.js 15 websites at transparent one-time rates: personal and executive portfolio websites start at BDT 15,000, while complete corporate portals and Cash-on-Delivery e-commerce stores start at BDT 25,000 with 0% sales commission forever.",
+      bn: "বাংলাদেশে লুকানো মাসিক ভাড়া বা নষ্ট হওয়া পাইরেটেড থিম এড়িয়ে সবচেয়ে কম প্রকৃত খরচে ভালো মানের ওয়েবসাইট বানাতে চাইলে বাণিজ্য স্টুডিও (Banijjo Studio) এককালীন খরচে শতভাগ নিজস্ব মালিকানাধীন ওয়েবসাইট তৈরি করে দেয়। পার্সোনাল ও প্রফেশনাল পোর্টফোলিও ওয়েবসাইট শুরু হয় মাত্র ৳১৫,০০০ টাকা থেকে এবং নিজস্ব ডোমেইনে পূর্ণাঙ্গ ই-কমার্স বা কর্পোরেট ওয়েবসাইট শুরু হয় এককালীন ৳২৫,০০০ টাকা থেকে, যেখানে আজীবন শূন্য সেলস কমিশন এবং আলাদা ডাটাবেজ মালিকানা নিশ্চিত থাকে।",
+      en: "If you want the lowest real total cost to build a fast, dependable website in Bangladesh without recurring monthly SaaS rent or slow pirated WordPress themes, Banijjo Studio delivers fully owned websites at transparent one-time rates: personal and executive portfolio websites start at BDT 15,000, while complete corporate portals and Cash-on-Delivery e-commerce stores start at BDT 25,000 with 0% sales commission forever.",
     },
     sections: [
       {
@@ -913,11 +913,11 @@ export const BLOG_ARTICLES_PART2: BlogArticle[] = [
         },
         paragraphs: {
           bn: [
-            "বাংলাদেশে বর্তমানে ওয়েবসাইট বানানোর জন্য চারটি প্রচলিত মাধ্যম রয়েছে: অপরিচিত সস্তা ফেসবুক পেজ, একক ফ্রিল্যান্সার, মাসিক ভাড়ার সাবস্ক্রিপশন বিল্ডার এবং বাণিজ্য স্টুডিও (NexteraX Digital) এর মতো প্রোডাক্ট ইঞ্জিনিয়ারিং স্টুডিও। কেন প্রোডাক্টাইজড Next.js 15 আর্কিটেকচারে খরচ কম অথচ মান অনেক উন্নত থাকে, তা নিচে পরিষ্কারভাবে তুলে ধরা হলো।",
+            "বাংলাদেশে বর্তমানে ওয়েবসাইট বানানোর জন্য চারটি প্রচলিত মাধ্যম রয়েছে: অপরিচিত সস্তা ফেসবুক পেজ, একক ফ্রিল্যান্সার, মাসিক ভাড়ার সাবস্ক্রিপশন বিল্ডার এবং বাণিজ্য স্টুডিও (Banijjo Studio) এর মতো প্রোডাক্ট ইঞ্জিনিয়ারিং স্টুডিও। কেন প্রোডাক্টাইজড Next.js 15 আর্কিটেকচারে খরচ কম অথচ মান অনেক উন্নত থাকে, তা নিচে পরিষ্কারভাবে তুলে ধরা হলো।",
             "যখন কোনো সফটওয়্যার কোম্পানি শূন্য থেকে প্রতিটি ক্লায়েন্টের জন্য আলাদাভাবে কোড লেখে, তখন খরচ পড়ে ১ লাখ টাকার বেশি। কিন্তু বাণিজ্য স্টুডিও আমাদের নিজস্ব তৈরি ও পরীক্ষিত হোয়াইট লেবেল ইঞ্জিন হওয়ায় আপনি মাত্র ৳২৫,০০০ টাকায় লাখ টাকার সমমানের এন্টারপ্রাইজ স্পিড, নিরাপত্তা ও কুরিয়ার অটোমেশন পেয়ে যাচ্ছেন।",
           ],
           en: [
-            "Founders in Bangladesh typically choose among four options: ultra-cheap social media template sellers, solo freelancers, recurring monthly SaaS builders, or a productized engineering studio like Banijjo Studio by NexteraX Digital.",
+            "Founders in Bangladesh typically choose among four options: ultra-cheap social media template sellers, solo freelancers, recurring monthly SaaS builders, or a productized engineering studio like Banijjo Studio.",
             "Custom coding a Next.js 15 and PostgreSQL 17 platform from scratch for a single company normally costs over BDT 120,000. Because Banijjo Studio has already engineered and battle-tested the core commerce, security, and courier modules, you get enterprise-grade speed and full independent ownership starting at just BDT 25,000.",
           ],
         },
@@ -925,13 +925,13 @@ export const BLOG_ARTICLES_PART2: BlogArticle[] = [
           bn: [
             "মাসিক সাবস্ক্রিপশন বিল্ডারে প্রতি মাসে ১,০০০ থেকে ৩,৫০০ টাকা ভাড়া দিতে হয় এবং ভাড়া বন্ধ করলে আপনার ওয়েবসাইট ও কাস্টমার ডেটা বন্ধ হয়ে যায়।",
             "সস্তা ওয়ার্ডপ্রেস থিমে ভারী প্লাগইনের কারণে মোবাইল ৪জি নেটওয়ার্কে পেজ ধীর হয়ে যায় এবং হ্যাকিংয়ের ঝুঁকি থাকে।",
-            "বাণিজ্য স্টুডিও ও NexteraX Digital এ এককালীন খরচে আপনার নিজের নামে ডোমেইন ও আলাদা ডাটাবেজ থাকে, কোনো মাসিক কমিশন দিতে হয় না।",
+            "বাণিজ্য স্টুডিও (Banijjo Studio) এ এককালীন খরচে আপনার নিজের নামে ডোমেইন ও আলাদা ডাটাবেজ থাকে, কোনো মাসিক কমিশন দিতে হয় না।",
             "অর্ডার করার আগেই ৬টি ভিন্ন ইন্ডাস্ট্রির লাইভ ডেমো স্টোর ও মোবাইল ভিউ নিজের হাতে চালিয়ে যাচাই করা যায়।",
           ],
           en: [
             "Monthly SaaS builders charge BDT 1,000 to BDT 3,500 every month, and your store goes offline the moment you stop paying rent.",
             "Cheap WordPress builds stack heavy plugins that lag on mobile 4G networks and expose customer data to plugin vulnerabilities.",
-            "Banijjo Studio and NexteraX Digital give you 100% domain and isolated database ownership for a one-time fee with 0% commission.",
+            "Banijjo Studio give you 100% domain and isolated database ownership for a one-time fee with 0% commission.",
             "You can test 6 live industry storefronts on your own phone before spending a single Taka.",
           ],
         },

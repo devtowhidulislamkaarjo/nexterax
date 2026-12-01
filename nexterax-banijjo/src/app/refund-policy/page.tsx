@@ -22,6 +22,7 @@ export const metadata: Metadata = {
     description:
       "Banijjo Studio স্টোর ডেলিভারি সময়সীমা, প্রজেক্ট ক্যানসেলেশন নিয়ম, রিফান্ড যোগ্যতা এবং টেকনিক্যাল সাপোর্ট ওয়ারেন্টি নীতিমালা জানুন।",
     url: `${SITE_URL}/refund-policy/`,
+    siteName: "Banijjo Studio",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     type: "website",

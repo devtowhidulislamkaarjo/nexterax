@@ -10,7 +10,7 @@ const EN_DESC =
   "Build a private internal office and sales CRM software in Bangladesh with lead pipelines, executive call KPIs, due ledgers, and zero monthly seat fees.";
 
 export const metadata: Metadata = {
-  title: "Custom Office & Sales CRM Software BD | NexteraX",
+  title: "Custom Office & Sales CRM Software BD | Banijjo Studio",
   description: EN_DESC,
   alternates: {
     canonical: EN_URL,
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Custom Office & Sales CRM Software BD | NexteraX",
+    title: "Custom Office & Sales CRM Software BD | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom Office & Sales CRM Software BD | NexteraX",
+    title: "Custom Office & Sales CRM Software BD | Banijjo Studio",
     description: EN_DESC,
     images: ["/services-social-preview.jpg"],
   },

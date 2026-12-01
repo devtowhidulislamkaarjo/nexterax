@@ -7,10 +7,10 @@ const SITE_URL =
 const BN_URL = `${SITE_URL}/terms/`;
 const EN_URL = `${SITE_URL}/en/terms/`;
 const EN_DESC =
-  "Review the commercial and legal terms governing Banijjo Studio e-commerce storefronts and custom software engineering by NexteraX Digital.";
+  "Review the commercial and legal terms governing Banijjo Studio e-commerce storefronts and custom software engineering services.";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | Banijjo Studio & NexteraX Digital",
+  title: "Terms of Service | Banijjo Studio",
   description: EN_DESC,
   alternates: {
     canonical: EN_URL,
@@ -22,9 +22,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Terms of Service | Banijjo Studio & NexteraX Digital",
+    title: "Terms of Service | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",

@@ -7,7 +7,7 @@ const SITE_URL =
 const BN_URL = `${SITE_URL}/live-store/`;
 const EN_URL = `${SITE_URL}/en/live-store/`;
 const EN_DESC =
-  "Test six live Next.js 15 e-commerce storefront templates and fast Cash-on-Delivery checkout flows across Food, Fashion, Beauty, Tech, and Grocery.";
+  "Test six live e-commerce storefront templates and fast Cash-on-Delivery checkout flows across Food, Fashion, Beauty, Tech, and Grocery.";
 
 export const metadata: Metadata = {
   title: "6 Live E-Commerce Demo Storefronts | Banijjo Studio",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     title: "6 Live E-Commerce Demo Storefronts | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",

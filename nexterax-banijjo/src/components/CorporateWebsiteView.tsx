@@ -130,7 +130,7 @@ export function CorporateWebsiteView({
 
             <a
               href={buildWhatsAppUrl(
-                "Hello NexteraX Digital, we want to build a Corporate / Business website and would like scope & pricing details."
+                "Hello Banijjo Studio, we want to build a Corporate / Business website and would like scope & pricing details."
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -227,7 +227,7 @@ export function CorporateWebsiteView({
                     <div className="pt-3 flex flex-wrap items-center gap-3">
                       <a
                         href={buildWhatsAppUrl(
-                          `Hello NexteraX Digital, we want to build: *${item.titleEn}*. Please share scope and pricing.`
+                          `Hello Banijjo Studio, we want to build: *${item.titleEn}*. Please share scope and pricing.`
                         )}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -317,7 +317,7 @@ export function CorporateWebsiteView({
               <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto shrink-0 tabular-nums">
                 <a
                   href={buildWhatsAppUrl(
-                    "Hello NexteraX Digital, please share a quote for our Corporate / Business website."
+                    "Hello Banijjo Studio, please share a quote for our Corporate / Business website."
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

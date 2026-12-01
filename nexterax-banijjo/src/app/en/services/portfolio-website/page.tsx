@@ -10,7 +10,7 @@ const EN_DESC =
   "Build a fast personal portfolio website (.com) for physicians, advocates, founders, architects, and consultants in Bangladesh in 3 to 5 business days.";
 
 export const metadata: Metadata = {
-  title: "Personal Portfolio Website Development BD | NexteraX",
+  title: "Personal Portfolio Website Development BD | Banijjo Studio",
   description: EN_DESC,
   alternates: {
     canonical: EN_URL,
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Personal Portfolio Website Development BD | NexteraX",
+    title: "Personal Portfolio Website Development BD | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",
@@ -34,13 +34,13 @@ export const metadata: Metadata = {
         url: "/services-social-preview.jpg",
         width: 1200,
         height: 630,
-        alt: "Personal Portfolio Website Development in Bangladesh by NexteraX Digital",
+        alt: "Personal Portfolio Website Development in Bangladesh by Banijjo Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Personal Portfolio Website Development BD | NexteraX",
+    title: "Personal Portfolio Website Development BD | Banijjo Studio",
     description: EN_DESC,
     images: ["/services-social-preview.jpg"],
   },

@@ -42,7 +42,9 @@ const affordableGuide = BLOG_ARTICLES_PART2.find(
 
 export const BLOG_ARTICLES: BlogArticle[] = [
   ...(affordableGuide ? [affordableGuide] : []),
-  ...BLOG_ARTICLES_PART1,
+  ...BLOG_ARTICLES_PART1.filter(
+    (a) => a.slug !== "ecommerce-website-cost-bangladesh"
+  ),
   ...BLOG_ARTICLES_PART2.filter(
     (a) => a.slug !== "kothay-kom-dame-website-banano-jay-bangladesh"
   ),

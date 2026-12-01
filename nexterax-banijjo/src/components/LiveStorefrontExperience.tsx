@@ -4600,7 +4600,7 @@ export function LiveStorefrontExperience({
                 href="/live-store/"
                 className="text-slate-400 hover:text-white transition-colors"
               >
-                Powered by Banijjo Studio · NexteraX Digital
+                Powered by Banijjo Studio
               </Link>
             </div>
           </div>

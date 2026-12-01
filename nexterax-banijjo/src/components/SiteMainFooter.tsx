@@ -51,8 +51,8 @@ export function SiteMainFooter({
               </Link>
               <p className="text-xs text-[#665C62] leading-relaxed max-w-sm">
                 {lang === "bn"
-                  ? "বাংলাদেশের উদ্যোক্তা ও ব্র্যান্ডগুলোর জন্য আধুনিক প্রযুক্তিতে তৈরি দ্রুতগতির ই কমার্স প্ল্যাটফর্ম এবং কাস্টম সফটওয়্যার সলিউশন। শুধু ফেসবুক পেজে সীমাবদ্ধ না থেকে নিজের নামে স্থায়ী ব্র্যান্ড গড়ে তুলুন।"
-                  : "Fast Next.js 15 commerce storefronts and custom business software engineered in Dhaka by NexteraX Digital so you can scale a brand you truly own."}
+                  ? "বাংলাদেশের উদ্যোক্তা ও ব্র্যান্ডগুলোর জন্য আধুনিক প্রযুক্তিতে তৈরি দ্রুতগতির ই-কমার্স প্ল্যাটফর্ম এবং কাস্টম সফটওয়্যার সলিউশন। শুধু ফেসবুক পেজে সীমাবদ্ধ না থেকে নিজের নামে স্থায়ী ব্র্যান্ড গড়ে তুলুন।"
+                  : "Fast commerce storefronts and custom business software engineered in Dhaka by Banijjo Studio so you can scale a brand you truly own."}
               </p>
               <BrandThreeDots size={6} color="#FF6633" />
             </div>
@@ -129,7 +129,7 @@ export function SiteMainFooter({
                     href={localizePath("/about/", lang)}
                     className="hover:text-[#650039]"
                   >
-                    {lang === "bn" ? "আমাদের সম্পর্কে" : "About NexteraX"}
+                    {lang === "bn" ? "আমাদের সম্পর্কে" : "About Banijjo Studio"}
                   </Link>
                 </li>
                 <li>
@@ -224,15 +224,15 @@ export function SiteMainFooter({
                   Towhidul Islam
                 </Link>
                 {lang === "bn"
-                  ? ", NexteraX Digital, ঢাকা"
-                  : ", NexteraX Digital, Dhaka"}
+                  ? ", Banijjo Studio, ঢাকা"
+                  : ", Banijjo Studio, Dhaka"}
               </p>
             </div>
           </div>
 
           <div className="pt-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-[#665C62]">
             <span>
-              © 2026 Banijjo Studio by NexteraX Digital.{" "}
+              © 2026 Banijjo Studio.{" "}
               {lang === "bn" ? "সর্বশেষ হালনাগাদ " : "Last updated "}
               <time dateTime="2026-12-01">December 1, 2026</time>.
             </span>

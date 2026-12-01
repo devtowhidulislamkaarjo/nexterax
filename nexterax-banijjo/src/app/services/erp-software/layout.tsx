@@ -8,18 +8,18 @@ const PAGE_DESC =
   "বাংলাদেশে মাল্টি ওয়্যারহাউজ ইনভেন্টরি, একাউন্টস ও HR Payroll সহ কাস্টম ERP সফটওয়্যার তৈরি করুন কোনো মাসিক ফি ছাড়াই।";
 
 export const metadata: Metadata = {
-  title: "কাস্টম ERP সফটওয়্যার কোম্পানি ইন বাংলাদেশ | NexteraX",
+  title: "কাস্টম ERP সফটওয়্যার কোম্পানি ইন বাংলাদেশ | Banijjo Studio",
   description: PAGE_DESC,
   keywords: [
     "erp software company in bangladesh",
+    "ERP software company in Bangladesh",
     "custom erp software development dhaka",
     "ইআরপি সফটওয়্যার ডেভেলপমেন্ট বাংলাদেশ",
+    "ERP সফটওয়্যার ডেভেলপমেন্ট বাংলাদেশ",
     "inventory billing erp software bd",
     "multi warehouse erp bangladesh",
     "hr payroll accounting erp bd",
-    "NexteraX Digital ERP",
-    "Banijjo Studio",
-    "বাণিজ্য স্টুডিও",
+    "Banijjo Studio ERP",
   ],
   alternates: {
     canonical: PAGE_URL,
@@ -31,10 +31,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "কাস্টম ERP সফটওয়্যার কোম্পানি ইন বাংলাদেশ | NexteraX",
+    title: "কাস্টম ERP সফটওয়্যার কোম্পানি ইন বাংলাদেশ | Banijjo Studio",
     description: PAGE_DESC,
     url: PAGE_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     type: "website",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
         type: "image/jpeg",
         width: 1200,
         height: 630,
-        alt: "Custom ERP Software Company in Bangladesh by NexteraX Digital",
+        alt: "Custom ERP Software Company in Bangladesh by Banijjo Studio",
       },
     ],
   },

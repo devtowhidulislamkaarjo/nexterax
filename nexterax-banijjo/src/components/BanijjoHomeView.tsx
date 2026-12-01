@@ -469,12 +469,12 @@ export function BanijjoHomeView({
         url: pageCanonical,
         name:
           initialLang === "en"
-            ? "Banijjo Studio (বাণিজ্য) | E-Commerce & Low-Cost Web BD"
-            : "বাণিজ্য স্টুডিও (Banijjo) | ই-কমার্স ও কম দামে ওয়েবসাইট",
+            ? "Build an E-Commerce Website in BD | Banijjo (বাণিজ্য)"
+            : "ই-কমার্স ওয়েবসাইট বানান বাংলাদেশে | বাণিজ্য (Banijjo)",
         description:
           initialLang === "en"
-            ? "Build a fast Next.js 15 e-commerce store or affordable website in Bangladesh with Banijjo Studio (বাণিজ্য) starting from BDT 15,000 to BDT 25,000."
-            : "বাণিজ্য স্টুডিও (Banijjo Studio) থেকে বাংলাদেশে সবচেয়ে কম খরচে দ্রুতগতির ই-কমার্স, বিজনেস ও পোর্টফোলিও ওয়েবসাইট বানান।",
+            ? "Launch your own online store in Bangladesh with 15-second COD checkout, Steadfast/Pathao/bKash integration, and 0% sales commission at Banijjo Studio."
+            : "বাংলাদেশে এককালীন খরচে ও ০% কমিশনে নিজস্ব ই-কমার্স স্টোর, বিজনেস ও পোর্টফোলিও ওয়েবসাইট তৈরি করুন বাণিজ্য স্টুডিওতে।",
         isPartOf: { "@id": "https://nexterax-digital.com/#website" },
         about: { "@id": "https://nexterax-digital.com/#banijjo-studio" },
         author: { "@id": "https://nexterax-digital.com/#founder" },
@@ -485,16 +485,16 @@ export function BanijjoHomeView({
       {
         "@type": "Service",
         "@id": "https://nexterax-digital.com/#ecommerce-engineering-service",
-        name: "বাণিজ্য (Banijjo) ই-কমার্স, কর্পোরেট ওয়েবসাইট ও কম দামে ওয়েবসাইট ডেভেলপমেন্ট বাংলাদেশ",
-        serviceType: "E-Commerce & Affordable Custom Web Engineering",
+        name: "বাণিজ্য স্টুডিও (Banijjo Studio) ই-কমার্স, কর্পোরেট ওয়েবসাইট ও কাস্টম সফটওয়্যার ডেভেলপমেন্ট বাংলাদেশ",
+        serviceType: "E-Commerce & Custom Web Engineering",
         provider: { "@id": "https://nexterax-digital.com/#organization" },
         areaServed: "BD",
       },
       {
         "@type": ["WebApplication", "SoftwareApplication", "Product"],
         "@id": "https://nexterax-digital.com/#banijjo-studio",
-        name: "বাণিজ্য স্টুডিও (Banijjo Studio)",
-        alternateName: ["বাণিজ্য", "Banijjo", "Banijjo Studio", "বাণিজ্য ই-কমার্স"],
+        name: "Banijjo Studio",
+        alternateName: ["বাণিজ্য", "Banijjo", "বাণিজ্য স্টুডিও", "বাণিজ্য ই-কমার্স"],
         url: "https://nexterax-digital.com/",
         applicationCategory: "BusinessApplication, EcommercePlatform",
         operatingSystem: "Web, Cloud, Docker, Linux",
@@ -502,36 +502,73 @@ export function BanijjoHomeView({
         brand: { "@id": "https://nexterax-digital.com/#brand" },
         dateModified: "2026-12-01",
         description:
-          "Banijjo Studio (বাণিজ্য স্টুডিও) by NexteraX Digital is a fast white-label e-commerce website platform built with Next.js 15 and PostgreSQL 17 featuring 6 ready industry themes, 15-second Bangladeshi Guest COD Checkout, Steadfast, Pathao, RedX, bKash, and SSLCommerz integrations, Meta Server CAPI, and 0% monthly sales commission.",
+          "Banijjo Studio (বাণিজ্য স্টুডিও) is a fast white-label e-commerce website platform featuring 6 ready industry themes, 15-second Bangladeshi Guest COD Checkout, Steadfast, Pathao, RedX, bKash, and SSLCommerz integrations, Meta Server CAPI, and 0% monthly sales commission.",
         offers: [
           {
-            "@type": "Offer",
-            name: "Starter Launchpad",
+            name: "Starter Launchpad (স্টার্টার লঞ্চপ্যাড)",
             price: "25000",
-            priceCurrency: "BDT",
-            priceValidUntil: "2027-12-31",
-            availability: "https://schema.org/InStock",
-            url: "https://nexterax-digital.com/ecommerce-website-price-bangladesh/",
+            minDays: 3,
+            maxDays: 5,
           },
           {
-            "@type": "Offer",
-            name: "Business Pro Scaler",
+            name: "Business Pro Scaler (বিজনেস প্রো স্কেলার)",
             price: "45000",
-            priceCurrency: "BDT",
-            priceValidUntil: "2027-12-31",
-            availability: "https://schema.org/InStock",
-            url: "https://nexterax-digital.com/ecommerce-website-price-bangladesh/",
+            minDays: 4,
+            maxDays: 5,
           },
           {
-            "@type": "Offer",
-            name: "Enterprise Flagship",
+            name: "Enterprise Flagship (এন্টারপ্রাইজ ফ্ল্যাগশিপ)",
             price: "85000",
-            priceCurrency: "BDT",
-            priceValidUntil: "2027-12-31",
-            availability: "https://schema.org/InStock",
-            url: "https://nexterax-digital.com/ecommerce-website-price-bangladesh/",
+            minDays: 7,
+            maxDays: 10,
           },
-        ],
+        ].map((tier) => ({
+          "@type": "Offer",
+          name: tier.name,
+          price: tier.price,
+          priceCurrency: "BDT",
+          validFrom: "2026-01-15",
+          priceValidUntil: "2027-12-31",
+          availability: "https://schema.org/InStock",
+          url: "https://nexterax-digital.com/ecommerce-website-price-bangladesh/",
+          hasMerchantReturnPolicy: {
+            "@type": "MerchantReturnPolicy",
+            applicableCountry: "BD",
+            returnPolicyCategory:
+              "https://schema.org/MerchantReturnFiniteReturnWindow",
+            merchantReturnDays: 1,
+            returnMethod: "https://schema.org/ReturnByMail",
+            returnFees: "https://schema.org/FreeReturn",
+            merchantReturnLink: "https://nexterax-digital.com/refund-policy/",
+          },
+          shippingDetails: {
+            "@type": "OfferShippingDetails",
+            shippingRate: {
+              "@type": "MonetaryAmount",
+              value: "0",
+              currency: "BDT",
+            },
+            shippingDestination: {
+              "@type": "DefinedRegion",
+              addressCountry: "BD",
+            },
+            deliveryTime: {
+              "@type": "ShippingDeliveryTime",
+              handlingTime: {
+                "@type": "QuantitativeValue",
+                minValue: 0,
+                maxValue: 1,
+                unitCode: "DAY",
+              },
+              transitTime: {
+                "@type": "QuantitativeValue",
+                minValue: tier.minDays,
+                maxValue: tier.maxDays,
+                unitCode: "DAY",
+              },
+            },
+          },
+        })),
         aggregateRating: {
           "@type": "AggregateRating",
           ratingValue: "4.9",
@@ -927,8 +964,8 @@ export function BanijjoHomeView({
               <ScrollReveal variant="fade-up" className="lg:col-span-7 space-y-5 sm:space-y-6">
                 <p className="text-xs font-medium text-[#650039]">
                   {lang === "bn"
-                    ? "বাণিজ্য স্টুডিও (Banijjo Studio) · NexteraX Digital এর ই-কমার্স ও ওয়েব প্ল্যাটফর্ম"
-                    : "Banijjo Studio (বাণিজ্য স্টুডিও) · Engineered in Bangladesh by NexteraX Digital"}
+                    ? "বাণিজ্য স্টুডিও (Banijjo Studio) · বাংলাদেশের নিজস্ব ই-কমার্স ও ওয়েব প্ল্যাটফর্ম"
+                    : "Banijjo Studio (বাণিজ্য স্টুডিও) · Engineered in Dhaka, Bangladesh"}
                 </p>
 
                 <h1 className="brand-display text-[26px] sm:text-[34px] lg:text-[38px] font-semibold leading-[1.18] text-[#650039]">
@@ -2311,8 +2348,8 @@ export function BanijjoHomeView({
                 </h3>
                 <p>
                   {lang === "bn"
-                    ? "বাণিজ্য বা Banijjo Studio হলো NexteraX Digital নির্মিত দ্রুতগতির Next.js 15 ই-কমার্স ও ওয়েব প্ল্যাটফর্ম। ফুড, ফ্যাশন, বিউটি, আইটি, সুপার শপ ও অ্যাপ্লায়েন্স ব্র্যান্ডের জন্য এখানে রয়েছে রেডি স্টোরফ্রন্ট ও কাস্টম সফটওয়্যার।"
-                    : "Banijjo Studio (বাণিজ্য) by NexteraX Digital builds fast Next.js 15 online stores across food, fashion, beauty, IT, super shops, and appliances, alongside custom CRMs and ERPs in Bangladesh."}
+                    ? "বাণিজ্য বা Banijjo Studio হলো বাংলাদেশের দ্রুতগতির ই-কমার্স ও ওয়েব প্ল্যাটফর্ম। ফুড, ফ্যাশন, বিউটি, আইটি, সুপার শপ ও অ্যাপ্লায়েন্স ব্র্যান্ডের জন্য এখানে রয়েছে রেডি স্টোরফ্রন্ট ও কাস্টম সফটওয়্যার।"
+                    : "Banijjo Studio (বাণিজ্য) builds fast online stores across food, fashion, beauty, IT, super shops, and appliances, alongside custom CRMs and ERPs in Bangladesh."}
                 </p>
                 <div className="mt-2 flex flex-wrap gap-3 font-medium text-[#650039]">
                   <Link href={localizePath("/live-store/", lang)} className="hover:underline">
@@ -2400,7 +2437,7 @@ export function BanijjoHomeView({
                 <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
                   <img
                     src="/towhidul-islam-founder.png"
-                    alt="Towhidul Islam — Founder & CEO, NexteraX Digital"
+                    alt="Towhidul Islam — Founder & CEO, Banijjo Studio"
                     loading="lazy"
                     decoding="async"
                     className="h-20 w-20 rounded-[10px] object-cover border border-white/30 shrink-0"

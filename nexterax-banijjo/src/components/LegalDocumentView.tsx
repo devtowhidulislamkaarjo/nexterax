@@ -132,7 +132,7 @@ export function LegalDocumentView({
   }, []);
 
   const generalInquiryUrl = buildWhatsAppUrl(
-    "Hello NexteraX Digital, I have a question regarding your platform terms and policy compliance."
+    "Hello Banijjo Studio, I have a question regarding your platform terms and policy compliance."
   );
 
   return (
@@ -444,7 +444,7 @@ export function LegalDocumentView({
                         : "Official Legal & Privacy Contact"}
                     </div>
                     <p className="text-[#665C62] leading-relaxed">
-                      NexteraX Digital · Banijjo Studio · Dhaka, Bangladesh
+                      Banijjo Studio · Dhaka, Bangladesh
                     </p>
                     <div className="flex flex-wrap gap-x-6 gap-y-2 pt-1 tabular-nums font-medium">
                       <a

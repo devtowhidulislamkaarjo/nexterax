@@ -7,10 +7,10 @@ const SITE_URL =
 const BN_URL = `${SITE_URL}/feedback/`;
 const EN_URL = `${SITE_URL}/en/feedback/`;
 const EN_DESC =
-  "Share your project review and experience working with NexteraX Digital on your website, portfolio, e-commerce store, CRM, or ERP system.";
+  "Share your project review and experience working with Banijjo Studio on your website, portfolio, e-commerce store, CRM, or ERP system.";
 
 export const metadata: Metadata = {
-  title: "Client Feedback & Project Review | NexteraX Digital",
+  title: "Client Feedback & Project Review | Banijjo Studio",
   description: EN_DESC,
   alternates: {
     canonical: EN_URL,
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Client Feedback & Project Review | NexteraX Digital",
+    title: "Client Feedback & Project Review | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
-    siteName: "NexteraX Digital | Banijjo Studio",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",

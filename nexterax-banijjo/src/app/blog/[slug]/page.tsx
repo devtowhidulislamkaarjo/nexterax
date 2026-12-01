@@ -38,7 +38,7 @@ export async function generateMetadata({
       title: post.metaTitle,
       description: post.metaDescription,
       url,
-      siteName: "Banijjo Studio | NexteraX Digital",
+      siteName: "Banijjo Studio",
       locale: "bn_BD",
       alternateLocale: ["en_US"],
       type: "article",

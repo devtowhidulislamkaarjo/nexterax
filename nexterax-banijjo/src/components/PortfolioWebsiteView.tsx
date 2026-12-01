@@ -113,7 +113,7 @@ export function PortfolioWebsiteView({ initialLang = "bn" }: { initialLang?: Lan
           <Link href={localizePath("/", lang)} className="flex items-center py-2 shrink-0">
             <img
               src="/banijjo-logo-horizontal.png"
-              alt="Banijjo Studio by NexteraX Digital"
+              alt="Banijjo Studio"
               className="h-9 sm:h-10 w-auto min-w-[144px] object-contain"
             />
           </Link>
@@ -156,7 +156,7 @@ export function PortfolioWebsiteView({ initialLang = "bn" }: { initialLang?: Lan
 
             <a
               href={buildWhatsAppUrl(
-                "Hello NexteraX Digital, I want to build a Corporate / Personal Portfolio website and would like pricing & timeline details."
+                "Hello Banijjo Studio, I want to build a Corporate / Personal Portfolio website and would like pricing & timeline details."
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -263,7 +263,7 @@ export function PortfolioWebsiteView({ initialLang = "bn" }: { initialLang?: Lan
                     <div className="pt-3 flex flex-wrap items-center gap-3">
                       <a
                         href={buildWhatsAppUrl(
-                          `Hello NexteraX Digital, I am interested in building: *${cat.titleEn}*. Please share scope and pricing.`
+                          `Hello Banijjo Studio, I am interested in building: *${cat.titleEn}*. Please share scope and pricing.`
                         )}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -338,7 +338,7 @@ export function PortfolioWebsiteView({ initialLang = "bn" }: { initialLang?: Lan
               <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto shrink-0 tabular-nums">
                 <a
                   href={buildWhatsAppUrl(
-                    "Hello NexteraX Digital, please share pricing & timeline for a Portfolio / Corporate website."
+                    "Hello Banijjo Studio, please share pricing & timeline for a Portfolio / Corporate website."
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

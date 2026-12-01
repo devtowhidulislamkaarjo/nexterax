@@ -7,10 +7,10 @@ const SITE_URL =
 const BN_URL = `${SITE_URL}/services/erp-software/`;
 const EN_URL = `${SITE_URL}/en/services/erp-software/`;
 const EN_DESC =
-  "Unify multi-warehouse inventory, procurement, double-entry accounting, and HR payroll inside a custom PostgreSQL 17 ERP in Bangladesh with 0% seat rent.";
+  "Unify multi-warehouse inventory, procurement, double-entry accounting, and HR payroll inside a custom ERP in Bangladesh with 0% monthly seat rent.";
 
 export const metadata: Metadata = {
-  title: "Custom ERP Software Company in Bangladesh | NexteraX",
+  title: "Custom ERP Software Company in Bangladesh | Banijjo Studio",
   description: EN_DESC,
   alternates: {
     canonical: EN_URL,
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Custom ERP Software Company in Bangladesh | NexteraX",
+    title: "Custom ERP Software Company in Bangladesh | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
-    siteName: "Banijjo Studio | NexteraX Digital",
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",
@@ -34,13 +34,13 @@ export const metadata: Metadata = {
         url: "/services-social-preview.jpg",
         width: 1200,
         height: 630,
-        alt: "Custom ERP Software Development Company in Bangladesh by NexteraX Digital",
+        alt: "Custom ERP Software Development Company in Bangladesh by Banijjo Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom ERP Software Company in Bangladesh | NexteraX",
+    title: "Custom ERP Software Company in Bangladesh | Banijjo Studio",
     description: EN_DESC,
     images: ["/services-social-preview.jpg"],
   },

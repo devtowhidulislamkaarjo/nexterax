@@ -129,7 +129,7 @@ export function CrmSoftwareView({ initialLang = "bn" }: { initialLang?: Lang }) 
           <Link href={localizePath("/", lang)} className="flex items-center py-2 shrink-0">
             <img
               src="/banijjo-logo-horizontal.png"
-              alt="Banijjo Studio by NexteraX Digital"
+              alt="Banijjo Studio"
               className="h-9 sm:h-10 w-auto min-w-[144px] object-contain"
             />
           </Link>
@@ -172,7 +172,7 @@ export function CrmSoftwareView({ initialLang = "bn" }: { initialLang?: Lang }) 
 
             <a
               href={buildWhatsAppUrl(
-                "Hello NexteraX Digital, we want to discuss building a custom Office CRM / ERP system for our organization."
+                "Hello Banijjo Studio, we want to discuss building a custom Office CRM / ERP system for our organization."
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -264,7 +264,7 @@ export function CrmSoftwareView({ initialLang = "bn" }: { initialLang?: Lang }) 
                 <div className="flex flex-wrap gap-3 pt-2">
                   <a
                     href={buildWhatsAppUrl(
-                      "Hello NexteraX Digital, please share a live walkthrough of your Custom Sales CRM / ERP architecture."
+                      "Hello Banijjo Studio, please share a live walkthrough of your Custom Sales CRM / ERP architecture."
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -307,7 +307,7 @@ export function CrmSoftwareView({ initialLang = "bn" }: { initialLang?: Lang }) 
                   </div>
                   <img
                     src="/portfolio/fluentlearner-crm-v2.jpg"
-                    alt="FluentLearner Custom Internal Sales and Admission CRM Dashboard engineered by NexteraX Digital"
+                    alt="FluentLearner Custom Internal Sales and Admission CRM Dashboard engineered by Banijjo Studio"
                     className="w-full h-auto object-cover"
                   />
                 </div>
@@ -436,13 +436,13 @@ export function CrmSoftwareView({ initialLang = "bn" }: { initialLang?: Lang }) 
                     <div className="flex items-center gap-2">
                       <BrandThreeDots size={6} color="#FF6633" />
                       <span className="font-medium truncate">
-                        NexteraX Unified ERP | Multi Warehouse, Accounts &amp; HR Suite
+                        Banijjo Unified ERP | Multi Warehouse, Accounts &amp; HR Suite
                       </span>
                     </div>
                   </div>
                   <img
                     src="/images/services/enterprise-erp-suite.jpg"
-                    alt="NexteraX Unified ERP Software for Inventory, Accounts and HR Payroll in Bangladesh"
+                    alt="Banijjo Unified ERP Software for Inventory, Accounts and HR Payroll in Bangladesh"
                     className="w-full h-auto object-cover"
                   />
                 </div>
@@ -537,7 +537,7 @@ export function CrmSoftwareView({ initialLang = "bn" }: { initialLang?: Lang }) 
               <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto shrink-0 tabular-nums">
                 <a
                   href={buildWhatsAppUrl(
-                    "Hello NexteraX Digital, we want a written proposal and timeline for a Custom CRM / ERP build."
+                    "Hello Banijjo Studio, we want a written proposal and timeline for a Custom CRM / ERP build."
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

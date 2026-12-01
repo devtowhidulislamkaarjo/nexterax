@@ -165,7 +165,7 @@ const HERO_SHOWCASE_SLIDES: HeroShowcaseSlide[] = [
     id: "enterprise-erp",
     tabBn: "ইআরপি সফটওয়্যার",
     tabEn: "Unified ERP",
-    windowTitle: "NexteraX Unified ERP | Inventory, Accounts & HR",
+    windowTitle: "Banijjo Unified ERP | Inventory, Accounts & HR",
     imageUrl: "/images/services/enterprise-erp-suite.jpg",
     captionBn:
       "মাল্টি ওয়্যারহাউজ স্টক, পারচেজ, ডাবল এন্ট্রি একাউন্টস এবং HR পেরোল এক কেন্দ্রীয় সিস্টেমে।",
@@ -298,7 +298,7 @@ export function CustomServicesView({ initialLang = "bn" }: { initialLang?: Lang 
             .join(", ")
         : "Standard core modules";
     const lines = [
-      `Hello NexteraX Digital, I visited your /services page and want to discuss a project:`,
+      `Hello Banijjo Studio, I visited your /services page and want to discuss a project:`,
       `• Service: ${selectedServiceObj.titleEn}`,
       `• Key Modules: ${featureStr}`,
     ];
@@ -315,7 +315,7 @@ export function CustomServicesView({ initialLang = "bn" }: { initialLang?: Lang 
   const briefWhatsAppUrl = buildWhatsAppUrl(briefWhatsAppMessage);
 
   const generalInquiryUrl = buildWhatsAppUrl(
-    "Hello NexteraX Digital, I visited your Services page and would like a free consultation regarding a website, CRM, or custom software project."
+    "Hello Banijjo Studio, I visited your Services page and would like a free consultation regarding a website, CRM, or custom software project."
   );
 
   const handleSelectServiceForBrief = (serviceId: string) => {
@@ -373,8 +373,8 @@ export function CustomServicesView({ initialLang = "bn" }: { initialLang?: Lang 
         url: canonicalServicesUrl,
         name:
           lang === "en"
-            ? "Custom Website, Portfolio, CRM & ERP Software Development | NexteraX Digital"
-            : "ওয়েবসাইট, পোর্টফোলিও, CRM ও ERP ডেভেলপমেন্ট সার্ভিস | NexteraX Digital",
+            ? "Custom Website, Portfolio, CRM & ERP Software Development | Banijjo Studio"
+            : "ওয়েবসাইট, পোর্টফোলিও, CRM ও ERP ডেভেলপমেন্ট সার্ভিস | Banijjo Studio",
         inLanguage: lang === "en" ? "en" : "bn-BD",
         datePublished: "2026-01-15T00:00:00+06:00",
         dateModified: "2026-12-01T00:00:00+06:00",
@@ -623,8 +623,8 @@ export function CustomServicesView({ initialLang = "bn" }: { initialLang?: Lang 
               >
                 <p className="text-xs font-medium text-[#650039]">
                   {lang === "bn"
-                    ? "NexteraX Digital · কাস্টম ওয়েবসাইট ও সফটওয়্যার ইঞ্জিনিয়ারিং"
-                    : "NexteraX Digital · Custom Web & Software Engineering"}
+                    ? "Banijjo Studio · কাস্টম ওয়েবসাইট ও সফটওয়্যার ইঞ্জিনিয়ারিং"
+                    : "Banijjo Studio · Custom Web & Software Engineering"}
                 </p>
 
                 <h1 className="brand-display text-[28px] sm:text-[36px] lg:text-[40px] font-semibold leading-[1.2] text-[#241C21]">
@@ -1671,7 +1671,7 @@ export function CustomServicesView({ initialLang = "bn" }: { initialLang?: Lang 
               <div className="flex items-center justify-between border-b border-white/20 pb-6 mb-8">
                 <img
                   src="/banijjo-logo-horizontal-white.png"
-                  alt="Banijjo Studio • NexteraX Digital"
+                  alt="Banijjo Studio"
                   className="h-8 sm:h-9 w-auto object-contain"
                 />
                 <BrandThreeDots size={8} color="#FF6633" />
@@ -1681,7 +1681,7 @@ export function CustomServicesView({ initialLang = "bn" }: { initialLang?: Lang 
                 <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
                   <img
                     src="/towhidul-islam-founder.png"
-                    alt="Towhidul Islam, Founder and CEO of NexteraX Digital"
+                    alt="Towhidul Islam, Founder and CEO of Banijjo Studio"
                     loading="lazy"
                     decoding="async"
                     className="h-20 w-20 rounded-[8px] object-cover border border-white/30 shrink-0"
@@ -1699,8 +1699,8 @@ export function CustomServicesView({ initialLang = "bn" }: { initialLang?: Lang 
                     </h3>
                     <p className="text-xs sm:text-sm text-white/85 leading-relaxed max-w-xl">
                       {lang === "bn"
-                        ? "আমি Towhidul Islam (Founder & CEO, NexteraX Digital) এবং আমাদের ইঞ্জিনিয়ারিং টিম আপনার প্রয়োজন শুনে সবচেয়ে কার্যকর টেকনিক্যাল সমাধান ও স্পষ্ট বাজেট পরিকল্পনা জানিয়ে দেব।"
-                        : "Speak directly with Towhidul Islam (Founder & CEO, NexteraX Digital) and our core engineers to map out a practical architecture, timeline, and budget."}
+                        ? "আমি Towhidul Islam (Founder & CEO, Banijjo Studio) এবং আমাদের ইঞ্জিনিয়ারিং টিম আপনার প্রয়োজন শুনে সবচেয়ে কার্যকর টেকনিক্যাল সমাধান ও স্পষ্ট বাজেট পরিকল্পনা জানিয়ে দেব।"
+                        : "Speak directly with Towhidul Islam (Founder & CEO, Banijjo Studio) and our core engineers to map out a practical architecture, timeline, and budget."}
                     </p>
                   </div>
                 </div>

@@ -5,9 +5,9 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 export const metadata: Metadata = {
-  title: "গোপনীয়তা নীতিমালা | Banijjo Studio ও NexteraX",
+  title: "গোপনীয়তা নীতিমালা | Banijjo Studio",
   description:
-    "NexteraX Digital ও Banijjo Studio প্ল্যাটফর্মের গোপনীয়তা নীতিমালা, ডাটা সুরক্ষা এবং বিজ্ঞাপন কুকিজ সংক্রান্ত বিস্তারিত তথ্য জানুন।",
+    "বাণিজ্য স্টুডিও (Banijjo Studio) প্ল্যাটফর্মের গোপনীয়তা নীতিমালা, ডাটা সুরক্ষা এবং বিজ্ঞাপন কুকিজ সংক্রান্ত বিস্তারিত তথ্য জানুন।",
   alternates: {
     canonical: `${SITE_URL}/privacy/`,
     languages: {
@@ -18,10 +18,11 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "গোপনীয়তা নীতিমালা | Banijjo Studio ও NexteraX",
+    title: "গোপনীয়তা নীতিমালা | Banijjo Studio",
     description:
-      "NexteraX Digital ও Banijjo Studio প্ল্যাটফর্মের গোপনীয়তা নীতিমালা, ডাটা সুরক্ষা এবং বিজ্ঞাপন কুকিজ সংক্রান্ত বিস্তারিত তথ্য জানুন।",
+      "বাণিজ্য স্টুডিও (Banijjo Studio) প্ল্যাটফর্মের গোপনীয়তা নীতিমালা, ডাটা সুরক্ষা এবং বিজ্ঞাপন কুকিজ সংক্রান্ত বিস্তারিত তথ্য জানুন।",
     url: `${SITE_URL}/privacy/`,
+    siteName: "Banijjo Studio",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     type: "website",

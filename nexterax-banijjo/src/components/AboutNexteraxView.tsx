@@ -37,7 +37,7 @@ export function AboutNexteraxView({ initialLang = "bn" }: { initialLang?: Lang }
           <Link href={localizePath("/", lang)} className="flex items-center py-2 shrink-0">
             <img
               src="/banijjo-logo-horizontal.png"
-              alt="Banijjo Studio by NexteraX Digital"
+              alt="Banijjo Studio"
               className="h-9 sm:h-10 w-auto min-w-[144px] object-contain"
             />
           </Link>
@@ -53,7 +53,7 @@ export function AboutNexteraxView({ initialLang = "bn" }: { initialLang?: Lang }
               href={localizePath("/ecommerce-website-price-bangladesh/", lang)}
               className="hover:text-[#650039] transition-colors"
             >
-              {lang === "bn" ? "ই কমার্স খরচ" : "E-Commerce Pricing"}
+              {lang === "bn" ? "ই-কমার্স খরচ" : "E-Commerce Pricing"}
             </Link>
             <Link
               href={localizePath("/live-store/", lang)}
@@ -68,10 +68,10 @@ export function AboutNexteraxView({ initialLang = "bn" }: { initialLang?: Lang }
               {lang === "bn" ? "সার্ভিসসমূহ" : "Services"}
             </Link>
             <Link
-              href={localizePath("/services/crm-erp-software/", lang)}
+              href={localizePath("/blog/", lang)}
               className="hover:text-[#650039] transition-colors"
             >
-              {lang === "bn" ? "CRM ও ERP" : "CRM & ERP"}
+              {lang === "bn" ? "ব্লগ" : "Blog"}
             </Link>
           </nav>
 
@@ -80,7 +80,7 @@ export function AboutNexteraxView({ initialLang = "bn" }: { initialLang?: Lang }
 
             <a
               href={buildWhatsAppUrl(
-                "Hello Towhidul & NexteraX Digital team, I visited your About page and would like to discuss a project."
+                "Hello Banijjo Studio team, I visited your About page and would like to discuss a project."
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -103,13 +103,13 @@ export function AboutNexteraxView({ initialLang = "bn" }: { initialLang?: Lang }
             </p>
             <h1 className="brand-display mt-3 text-3xl sm:text-4xl lg:text-[44px] font-semibold leading-[1.18] text-[#241C21]">
               {lang === "bn"
-                ? "NexteraX Digital ও Banijjo Studio: বাংলাদেশের ব্র্যান্ড ও প্রতিষ্ঠানের নিজস্ব প্রযুক্তি পার্টনার"
-                : "NexteraX Digital and Banijjo Studio: Custom Software You Own Outright"}
+                ? "বাণিজ্য স্টুডিও (Banijjo Studio): বাংলাদেশের ব্র্যান্ড ও প্রতিষ্ঠানের নিজস্ব প্রযুক্তি পার্টনার"
+                : "Banijjo Studio: High-Speed E-Commerce & Custom Software You Own Outright"}
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#665C62] leading-relaxed max-w-3xl">
               {lang === "bn"
-                ? "আমরা বিশ্বাস করি কোনো উচ্চাকাঙ্ক্ষী ব্র্যান্ড বা প্রতিষ্ঠানের ভবিষ্যৎ ধীরগতির প্লাগইন কিংবা চিরস্থায়ী মাসিক ভাড়ার সফটওয়্যারের হাতে বন্দি থাকা উচিত নয়। ঢাকায় বসে আমরা তৈরি করি দ্রুতগতির Next.js 15 ই কমার্স স্টোর Banijjo Studio, কর্পোরেট পোর্টাল, ইন্টারনাল অফিস CRM এবং মডিউলার ERP সফটওয়্যার, যা শতভাগ ক্লায়েন্টের নিজস্ব ডোমেইন ও ডাটাবেজে পরিচালিত হয়।"
-                : "Founded in Dhaka by Towhidul Islam, NexteraX Digital builds fast Next.js 15 commerce storefronts through Banijjo Studio alongside corporate portals, private office CRMs, and modular ERP suites deployed on your own domain and isolated PostgreSQL 17 database with zero monthly sales commission."}
+                ? "আমরা বিশ্বাস করি কোনো উচ্চাকাঙ্ক্ষী ব্র্যান্ড বা প্রতিষ্ঠানের ভবিষ্যৎ ধীরগতির প্লাগইন কিংবা চিরস্থায়ী মাসিক ভাড়ার সফটওয়্যারের হাতে বন্দি থাকা উচিত নয়। ঢাকায় বসে বাণিজ্য স্টুডিও তৈরি করে দ্রুতগতির ই-কমার্স স্টোরফ্রন্ট, কর্পোরেট পোর্টাল, ইন্টারনাল অফিস CRM এবং মডিউলার ERP সফটওয়্যার, যা শতভাগ ক্লায়েন্টের নিজস্ব ডোমেইন ও ডাটাবেজে পরিচালিত হয়।"
+                : "Founded in Dhaka by Towhidul Islam, Banijjo Studio builds fast e-commerce storefronts alongside corporate portals, private office CRMs, and modular ERP suites deployed on your own domain and isolated database with zero monthly sales commission."}
             </p>
           </div>
         </section>
@@ -167,7 +167,7 @@ export function AboutNexteraxView({ initialLang = "bn" }: { initialLang?: Lang }
             <div className="lg:col-span-7 rounded-[14px] border border-[#DAD1C7] bg-white p-6 sm:p-8 flex flex-col sm:flex-row items-start gap-6">
               <img
                 src="/towhidul-islam-founder.png"
-                alt="Towhidul Islam, Founder and CEO of NexteraX Digital"
+                alt="Towhidul Islam, Founder and CEO of Banijjo Studio"
                 className="h-24 w-24 rounded-[12px] object-cover border border-[#DAD1C7] shrink-0"
               />
               <div className="space-y-2.5">
@@ -176,7 +176,7 @@ export function AboutNexteraxView({ initialLang = "bn" }: { initialLang?: Lang }
                   Towhidul Islam
                 </h2>
                 <p className="text-xs font-semibold text-[#650039]">
-                  Founder &amp; CEO · NexteraX Digital &amp; Banijjo Studio
+                  Founder &amp; CEO · Banijjo Studio
                 </p>
                 <p className="text-xs sm:text-sm text-[#665C62] leading-relaxed">
                   {lang === "bn"

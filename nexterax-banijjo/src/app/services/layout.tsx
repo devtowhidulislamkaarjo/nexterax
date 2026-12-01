@@ -4,27 +4,18 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 const SERVICES_DESC =
-  "ওয়েবসাইট বানাবো ভাবছেন? বাণিজ্য স্টুডিও ও NexteraX Digital থেকে সাশ্রয়ী খরচে কর্পোরেট ওয়েবসাইট, পোর্টফোলিও, CRM ও ERP তৈরি করুন।";
+  "আপনার প্রতিষ্ঠানের জন্য কর্পোরেট ওয়েবসাইট, পোর্টফোলিও, অফিস CRM ও মডিউলার ERP সফটওয়্যার তৈরি করুন বাণিজ্য স্টুডিওতে।";
 
 export const metadata: Metadata = {
-  title: "ওয়েবসাইট বানাবো? কর্পোরেট, পোর্টফোলিও ও CRM | বাণিজ্য",
+  title: "কাস্টম ওয়েবসাইট ও সফটওয়্যার সার্ভিস | Banijjo Studio",
   description: SERVICES_DESC,
   keywords: [
     "ওয়েবসাইট ডেভেলপমেন্ট বাংলাদেশ",
-    "ওয়েবসাইট বানাতে চাই",
-    "পোর্টফোলিও ওয়েবসাইট তৈরি",
-    "কর্পোরেট ওয়েবসাইট ডেভেলপমেন্ট",
     "কাস্টম ওয়েবসাইট ডেভেলপমেন্ট ঢাকা",
-    "CRM সফটওয়্যার বাংলাদেশ",
-    "ERP সফটওয়্যার ডেভেলপমেন্ট বাংলাদেশ",
+    "বাংলাদেশে সেরা ওয়েবসাইট ডেভেলপমেন্ট কোম্পানি",
     "custom software company Bangladesh",
-    "portfolio website development Bangladesh",
-    "office CRM software Dhaka",
-    "NexteraX Digital services",
-    "বাণিজ্য",
-    "Banijjo",
-    "ওয়েবসাইট বানাবো",
-    "কোথায় সবচেয়ে কম দামে ওয়েবসাইট বানানো যায়",
+    "Banijjo Studio services",
+    "বাণিজ্য স্টুডিও সার্ভিস",
   ],
   alternates: {
     canonical: `${SITE_URL}/services/`,
@@ -36,10 +27,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "ওয়েবসাইট বানাবো? কর্পোরেট, পোর্টফোলিও ও CRM | বাণিজ্য",
+    title: "কাস্টম ওয়েবসাইট ও সফটওয়্যার সার্ভিস | Banijjo Studio",
     description: SERVICES_DESC,
     url: `${SITE_URL}/services/`,
-    siteName: "বাণিজ্য স্টুডিও | Banijjo Studio",
+    siteName: "Banijjo Studio",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     type: "website",
@@ -50,13 +41,13 @@ export const metadata: Metadata = {
         type: "image/jpeg",
         width: 1200,
         height: 630,
-        alt: "NexteraX Digital & Banijjo Studio Custom Websites, Portfolios, Office CRM and ERP Software Engineering",
+        alt: "Banijjo Studio Custom Websites, Portfolios, Office CRM and ERP Software Engineering",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "ওয়েবসাইট বানাবো? কর্পোরেট, পোর্টফোলিও ও CRM | বাণিজ্য",
+    title: "কাস্টম ওয়েবসাইট ও সফটওয়্যার সার্ভিস | Banijjo Studio",
     description: SERVICES_DESC,
     images: ["/services-social-preview.jpg"],
   },

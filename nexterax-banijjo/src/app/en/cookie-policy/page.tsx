@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     title: "Cookie & Advertising Policy | Banijjo Studio BD",
     description: EN_DESC,
     url: EN_URL,
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",

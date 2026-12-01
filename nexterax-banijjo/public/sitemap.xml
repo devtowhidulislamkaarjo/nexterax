@@ -84,15 +84,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://nexterax-digital.com/blog/ecommerce-website-cost-bangladesh/</loc>
-    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://nexterax-digital.com/blog/ecommerce-website-cost-bangladesh/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nexterax-digital.com/en/blog/ecommerce-website-cost-bangladesh/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexterax-digital.com/blog/ecommerce-website-cost-bangladesh/" />
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.88</priority>
-  </url>
-  <url>
     <loc>https://nexterax-digital.com/blog/wordpress-woocommerce-vs-nextjs-bangladesh/</loc>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://nexterax-digital.com/blog/wordpress-woocommerce-vs-nextjs-bangladesh/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://nexterax-digital.com/en/blog/wordpress-woocommerce-vs-nextjs-bangladesh/" />
@@ -237,7 +228,7 @@
     <priority>0.5</priority>
   </url>
 
-  <!-- ================= ENGLISH PAGES (/en/* — 25 URLs) ================= -->
+  <!-- ================= ENGLISH PAGES (/en/* - 25 URLs) ================= -->
   <url>
     <loc>https://nexterax-digital.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="bn-BD" href="https://nexterax-digital.com/" />
@@ -318,15 +309,6 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
-  </url>
-  <url>
-    <loc>https://nexterax-digital.com/en/blog/ecommerce-website-cost-bangladesh/</loc>
-    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://nexterax-digital.com/blog/ecommerce-website-cost-bangladesh/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nexterax-digital.com/en/blog/ecommerce-website-cost-bangladesh/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexterax-digital.com/blog/ecommerce-website-cost-bangladesh/" />
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nexterax-digital.com/en/blog/wordpress-woocommerce-vs-nextjs-bangladesh/</loc>

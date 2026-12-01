@@ -7,10 +7,10 @@ const SITE_URL =
 const BN_URL = `${SITE_URL}/privacy/`;
 const EN_URL = `${SITE_URL}/en/privacy/`;
 const EN_DESC =
-  "Read how NexteraX Digital and Banijjo Studio handle visitor data, isolated client databases, analytics, and Google AdSense advertising cookies.";
+  "Read how Banijjo Studio handles visitor data, isolated client databases, analytics, and Google AdSense advertising cookies.";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Banijjo Studio & NexteraX Digital",
+  title: "Privacy Policy | Banijjo Studio",
   description: EN_DESC,
   alternates: {
     canonical: EN_URL,
@@ -22,9 +22,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Privacy Policy | Banijjo Studio & NexteraX Digital",
+    title: "Privacy Policy | Banijjo Studio",
     description: EN_DESC,
     url: EN_URL,
+    siteName: "Banijjo Studio",
     locale: "en_US",
     alternateLocale: ["bn_BD"],
     type: "website",
