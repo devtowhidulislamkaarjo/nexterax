@@ -3,11 +3,12 @@ import type { Metadata } from "next";
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 const PAGE_URL = `${SITE_URL}/services/crm-erp-software/`;
+const EN_PAGE_URL = `${SITE_URL}/en/services/crm-erp-software/`;
 const PAGE_DESC =
-  "বাংলাদেশে কাস্টম অফিস ও সেলস CRM এবং মডিউলার ERP সফটওয়্যার তৈরি করুন NexteraX Digital-এর সাথে। লিড পাইপলাইন, এক্সিকিউটিভ কল KPI, বকেয়া হিসাব (FluentLearner CRM), মাল্টি-ওয়্যারহাউজ ইনভেন্টরি, একাউন্টস ও HR Payroll — ০% মাসিক পার-ইউজার ভাড়ায়।";
+  "বাংলাদেশে লিড পাইপলাইন, কল লগ ও বকেয়া হিসাবসহ কাস্টম অফিস ও সেলস CRM সফটওয়্যার তৈরি করুন কোনো মাসিক ইউজার ভাড়া ছাড়াই।";
 
 export const metadata: Metadata = {
-  title: "NexteraX Digital — Custom CRM & ERP Software BD",
+  title: "কাস্টম অফিস ও সেলস CRM সফটওয়্যার BD | NexteraX",
   description: PAGE_DESC,
   keywords: [
     "custom crm software bangladesh",
@@ -20,21 +21,23 @@ export const metadata: Metadata = {
     "ইআরপি সফটওয়্যার ডেভেলপমেন্ট বাংলাদেশ",
     "inventory billing erp software bd",
     "NexteraX Digital CRM ERP",
+    "বাণিজ্য স্টুডিও",
+    "Banijjo Studio",
   ],
   alternates: {
     canonical: PAGE_URL,
     languages: {
       "bn-BD": PAGE_URL,
-      "en-US": PAGE_URL,
+      en: EN_PAGE_URL,
+      "en-US": EN_PAGE_URL,
       "x-default": PAGE_URL,
     },
   },
   openGraph: {
-    title:
-      "Banijjo Studio — কাস্টম অফিস CRM ও মডিউলার ERP সফটওয়্যার বাংলাদেশ | NexteraX Digital",
+    title: "কাস্টম অফিস ও সেলস CRM সফটওয়্যার BD | NexteraX",
     description: PAGE_DESC,
     url: PAGE_URL,
-    siteName: "Banijjo Studio",
+    siteName: "Banijjo Studio | NexteraX Digital",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     type: "website",
@@ -45,15 +48,14 @@ export const metadata: Metadata = {
         type: "image/jpeg",
         width: 1200,
         height: 630,
-        alt: "Custom Internal Office CRM & Enterprise ERP Software in Bangladesh — NexteraX Digital",
+        alt: "Custom Internal Office CRM Software in Bangladesh by NexteraX Digital",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom CRM & ERP Software in Bangladesh — NexteraX Digital",
-    description:
-      "Private sales/admission lead CRMs, executive KPI boards, due ledgers, and unified inventory/accounts/HR ERP systems owned outright with zero per-seat monthly rent.",
+    title: "কাস্টম অফিস ও সেলস CRM সফটওয়্যার BD | NexteraX",
+    description: PAGE_DESC,
     images: ["/services-social-preview.jpg"],
   },
   other: {

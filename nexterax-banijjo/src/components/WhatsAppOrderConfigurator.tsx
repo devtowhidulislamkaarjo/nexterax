@@ -5,12 +5,14 @@ import {
   Check,
   CheckCircle2,
   Clock,
+  Mail,
   MessageCircle,
   Send,
   ShieldCheck,
 } from "lucide-react";
 import {
   buildWhatsAppUrl,
+  EMAIL_ADDRESS,
   INDUSTRY_PRESETS,
   PHONE_DISPLAY,
   PRICING_TIERS,
@@ -63,7 +65,22 @@ export function WhatsAppOrderConfigurator({
   ]);
   const [businessName, setBusinessName] = useState<string>("");
   const [customerName, setCustomerName] = useState<string>("");
+  const [contactPhoneOrEmail, setContactPhoneOrEmail] = useState<string>("");
   const [notes, setNotes] = useState<string>("");
+
+  const trackConfigLead = (method: "whatsapp" | "email") => {
+    if (typeof window !== "undefined") {
+      const w = window as unknown as { dataLayer?: Record<string, unknown>[] };
+      w.dataLayer = w.dataLayer || [];
+      w.dataLayer.push({
+        event: "generate_lead",
+        lead_source: "home_launch_configurator",
+        lead_method: method,
+        package_id: selectedPlanId,
+        industry_preset: selectedIndustry,
+      });
+    }
+  };
 
   const toggleAddon = (id: string) => {
     setSelectedAddons((prev) =>
@@ -92,6 +109,9 @@ export function WhatsAppOrderConfigurator({
       : `• Integrations: Standard package features`,
     businessName.trim() ? `• Shop Name: ${businessName.trim()}` : null,
     customerName.trim() ? `• My Name: ${customerName.trim()}` : null,
+    contactPhoneOrEmail.trim()
+      ? `• Phone / Email: ${contactPhoneOrEmail.trim()}`
+      : null,
     notes.trim() ? `• Notes: ${notes.trim()}` : null,
     ``,
     `Please share the next steps to bring my shop online.`,
@@ -100,6 +120,12 @@ export function WhatsAppOrderConfigurator({
     .join("\n");
 
   const whatsappHref = buildWhatsAppUrl(composedMessage);
+  const emailSubject = encodeURIComponent(
+    `Banijjo Studio Inquiry — ${activePlan.name.en} (${activePreset.name.en})`
+  );
+  const emailHref = `mailto:${EMAIL_ADDRESS}?subject=${emailSubject}&body=${encodeURIComponent(
+    composedMessage
+  )}`;
 
   return (
     <section
@@ -346,6 +372,28 @@ export function WhatsAppOrderConfigurator({
                 </div>
                 <div className="sm:col-span-2">
                   <label
+                    htmlFor="cfg-contact-info"
+                    className="block text-xs font-semibold text-[#241C21] mb-1.5"
+                  >
+                    {lang === "bn"
+                      ? "আপনার মোবাইল নম্বর অথবা ইমেইল"
+                      : "Your mobile number or email"}
+                  </label>
+                  <input
+                    id="cfg-contact-info"
+                    type="text"
+                    value={contactPhoneOrEmail}
+                    onChange={(e) => setContactPhoneOrEmail(e.target.value)}
+                    placeholder={
+                      lang === "bn"
+                        ? "যেমন: 017XXXXXXXX অথবা you@company.com"
+                        : "e.g., +880 17XX-XXXXXX or you@company.com"
+                    }
+                    className="w-full rounded-[6px] border border-[#DAD1C7] bg-[#FBF6EC] px-3.5 py-2.5 text-sm text-[#241C21] placeholder-[#665C62] focus:border-[#650039] focus:bg-white transition-colors"
+                  />
+                </div>
+                <div className="sm:col-span-2">
+                  <label
                     htmlFor="cfg-shop-notes"
                     className="block text-xs font-semibold text-[#241C21] mb-1.5"
                   >
@@ -468,19 +516,35 @@ export function WhatsAppOrderConfigurator({
               </p>
             </div>
 
-            <a
-              href={whatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full inline-flex items-center justify-center gap-2 rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-6 py-3.5 text-sm sm:text-base font-medium text-white transition-colors duration-150"
-            >
-              <Send className="h-4 w-4" strokeWidth={1.5} />
-              <span>
-                {lang === "bn"
-                  ? "লাইভ ডেমো ও লঞ্চ স্লট বুক করুন"
-                  : "Request launch walkthrough"}
-              </span>
-            </a>
+            <div className="space-y-2.5">
+              <a
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackConfigLead("whatsapp")}
+                className="w-full inline-flex items-center justify-center gap-2 rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-6 py-3.5 text-sm sm:text-base font-medium text-white transition-colors duration-150"
+              >
+                <Send className="h-4 w-4" strokeWidth={1.5} />
+                <span>
+                  {lang === "bn"
+                    ? "WhatsApp-এ লঞ্চ স্লট বুক করুন"
+                    : "Request walkthrough on WhatsApp"}
+                </span>
+              </a>
+
+              <a
+                href={emailHref}
+                onClick={() => trackConfigLead("email")}
+                className="w-full inline-flex items-center justify-center gap-2 rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] hover:border-[#650039] px-5 py-3 text-xs sm:text-sm font-semibold text-[#241C21] transition-colors duration-150"
+              >
+                <Mail className="h-4 w-4 text-[#650039]" strokeWidth={1.75} />
+                <span>
+                  {lang === "bn"
+                    ? "ইমেইলে লিখিত প্রপোজাল নিন"
+                    : "Send inquiry via Email"}
+                </span>
+              </a>
+            </div>
 
             <div className="mt-4 flex items-center justify-center gap-1.5 text-center text-xs text-[#665C62] tabular-nums">
               <ShieldCheck className="h-4 w-4 text-[#146649] shrink-0" />

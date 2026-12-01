@@ -32,7 +32,11 @@ export async function generateMetadata({
 
   return {
     title: `সব পণ্য — ${store.storeName.bn} | Banijjo`,
-    description: `${store.storeName.bn}-এর সকল ক্যাটাগরি ও সেগমেন্ট অনুযায়ী সাজানো সম্পূর্ণ পণ্যের তালিকা, মূল্য ও দ্রুত অর্ডার সুবিধা।`,
+    description: `${store.storeName.bn}-এর সকল ক্যাটাগরি ও পণ্যের তালিকা, মূল্য ও দ্রুত অর্ডার ডেমো।`,
+    robots: {
+      index: false,
+      follow: true,
+    },
     alternates: {
       canonical: canonicalUrl,
     },

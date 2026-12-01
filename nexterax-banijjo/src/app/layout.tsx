@@ -7,11 +7,11 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 const PRIMARY_DESCRIPTION =
-  "ওয়েবসাইট বা ই-কমার্স ওয়েবসাইট বানাতে চান? NexteraX Digital ও Banijjo Studio দিচ্ছে ০.৮ সেকেন্ডের Next.js 15 ই-কমার্স স্টোর (ফুড, ফ্যাশন, বিউটি, আইটি, সুপার শপ ও হোম থিম), ১৫-সেকেন্ড COD চেকআউট, কাস্টম ওয়েবসাইট, পোর্টফোলিও, অফিস CRM ও ERP ডেভেলপমেন্ট — আজীবন ০% কমিশনে।";
+  "বাণিজ্য স্টুডিও (Banijjo Studio) থেকে বাংলাদেশে সবচেয়ে কম খরচে দ্রুতগতির ই-কমার্স, বিজনেস ও পোর্টফোলিও ওয়েবসাইট বানান।";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Banijjo Studio — E-Commerce & Web Development BD",
+  title: "বাণিজ্য স্টুডিও (Banijjo) | ই-কমার্স ও কম দামে ওয়েবসাইট",
   description: PRIMARY_DESCRIPTION,
   keywords: [
     "ওয়েবসাইট বানাতে চাই",
@@ -42,8 +42,16 @@ export const metadata: Metadata = {
     "corporate website development Bangladesh",
     "custom CRM software Bangladesh",
     "ERP software company in Bangladesh",
+    "বাণিজ্য",
+    "Banijjo",
+    "ই-কমার্স",
+    "ই কমার্স ওয়েবসাইট",
+    "ওয়েবসাইট বানাবো",
+    "কোথায় সবচেয়ে কম দামে ওয়েবসাইট বানানো যায়",
+    "কম দামে ওয়েবসাইট তৈরি বাংলাদেশ",
+    "low cost website bangladesh",
   ],
-  authors: [{ name: "Towhidul Islam — NexteraX Digital", url: `${SITE_URL}/about/` }],
+  authors: [{ name: "Towhidul Islam | NexteraX Digital", url: `${SITE_URL}/about/` }],
   creator: "NexteraX Digital",
   publisher: "NexteraX Digital",
   category: "Web Development, E-Commerce Platform & Custom Software",
@@ -67,7 +75,8 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/`,
     languages: {
       "bn-BD": `${SITE_URL}/`,
-      "en-US": `${SITE_URL}/`,
+      en: `${SITE_URL}/en/`,
+      "en-US": `${SITE_URL}/en/`,
       "x-default": `${SITE_URL}/`,
     },
     types: {
@@ -75,13 +84,13 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Banijjo Studio — E-Commerce & Web Development BD",
+    title: "বাণিজ্য স্টুডিও (Banijjo) | ই-কমার্স ও কম দামে ওয়েবসাইট",
     description: PRIMARY_DESCRIPTION,
     type: "website",
     locale: "bn_BD",
     alternateLocale: ["en_US"],
     url: `${SITE_URL}/`,
-    siteName: "Banijjo Studio",
+    siteName: "বাণিজ্য স্টুডিও | Banijjo Studio",
     images: [
       {
         url: "/banijjo-social-preview.jpg",
@@ -89,28 +98,27 @@ export const metadata: Metadata = {
         type: "image/jpeg",
         width: 1200,
         height: 630,
-        alt: "Banijjo Studio by NexteraX Digital — E-Commerce, Custom Website, Portfolio & CRM Development in Bangladesh",
+        alt: "বাণিজ্য স্টুডিও (Banijjo Studio): বাংলাদেশে ই-কমার্স ও কম দামে প্রফেশনাল ওয়েবসাইট তৈরি",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Banijjo Studio — E-Commerce & Web Development BD",
-    description:
-      "Launch a 0.8s Next.js 15 online store (Food, Fashion, Beauty, IT, Super Shop & Home) or build custom websites, portfolios, CRMs & ERPs with NexteraX Digital.",
+    title: "বাণিজ্য স্টুডিও (Banijjo) | ই-কমার্স ও কম দামে ওয়েবসাইট",
+    description: PRIMARY_DESCRIPTION,
     images: [
       {
         url: "/banijjo-social-preview.jpg",
         width: 1200,
         height: 630,
-        alt: "Banijjo Studio Homepage Preview",
+        alt: "Banijjo Studio (বাণিজ্য স্টুডিও) Homepage Preview",
       },
     ],
   },
   other: {
     "google-adsense-account": "ca-pub-4428299010888936",
     "article:published_time": "2026-01-15T00:00:00+06:00",
-    "article:modified_time": "2026-11-30T00:00:00+06:00",
+    "article:modified_time": "2026-12-01T00:00:00+06:00",
   },
 };
 
@@ -121,32 +129,53 @@ const structuredData = {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       url: `${SITE_URL}/`,
-      name: "Banijjo Studio",
+      name: "বাণিজ্য স্টুডিও (Banijjo Studio)",
       alternateName: [
+        "বাণিজ্য",
+        "Banijjo",
         "বাণিজ্য স্টুডিও",
-        "Banijjo Studio — NexteraX Digital",
+        "Banijjo Studio",
+        "Banijjo BD",
+        "বাণিজ্য ই-কমার্স",
         "NexteraX Digital",
       ],
       description: PRIMARY_DESCRIPTION,
       inLanguage: ["bn-BD", "en-US"],
       datePublished: "2026-01-15",
-      dateModified: "2026-11-30",
+      dateModified: "2026-12-01",
       publisher: {
         "@id": `${SITE_URL}/#organization`,
       },
     },
     {
+      "@type": "Brand",
+      "@id": `${SITE_URL}/#brand`,
+      name: "বাণিজ্য",
+      alternateName: ["Banijjo", "বাণিজ্য স্টুডিও", "Banijjo Studio", "Banijjo E-Commerce"],
+      url: `${SITE_URL}/`,
+      logo: `${SITE_URL}/banijjo-logo-horizontal.png`,
+      description:
+        "বাণিজ্য (Banijjo Studio) হলো NexteraX Digital নির্মিত বাংলাদেশের দ্রুতগতির ই-কমার্স ও সাশ্রয়ী ওয়েবসাইট তৈরির প্ল্যাটফর্ম।",
+    },
+    {
       "@type": ["ProfessionalService", "Organization"],
       "@id": `${SITE_URL}/#organization`,
       name: "NexteraX Digital",
-      alternateName: ["Banijjo Studio", "বাণিজ্য স্টুডিও", "Banijjo Studio by NexteraX Digital"],
+      alternateName: [
+        "বাণিজ্য",
+        "Banijjo",
+        "বাণিজ্য স্টুডিও",
+        "Banijjo Studio",
+        "Banijjo Studio by NexteraX Digital",
+      ],
+      brand: { "@id": `${SITE_URL}/#brand` },
       description: PRIMARY_DESCRIPTION,
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/banijjo-logo-horizontal.png`,
       image: `${SITE_URL}/banijjo-social-preview.jpg`,
       telephone: "+8801601401607",
       email: "info@nexterax-digital.com",
-      priceRange: "৳25,000 - ৳85,000+",
+      priceRange: "৳15,000 to ৳85,000+",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Dhaka",
@@ -178,6 +207,10 @@ const structuredData = {
       knowsAbout: [
         "Website Development in Bangladesh",
         "E-Commerce Website Development",
+        "বাণিজ্য (Banijjo Studio)",
+        "ই-কমার্স ওয়েবসাইট তৈরি (E-Commerce Website Development)",
+        "কম দামে ভালো ওয়েবসাইট বানানো (Affordable Website Development in Bangladesh)",
+        "ওয়েবসাইট বানাবো গাইড (How to Build a Website in Bangladesh)",
         "Next.js 15 Web Applications",
         "Personal Portfolio Website Development",
         "Organizational & Corporate Website Development",
@@ -228,7 +261,7 @@ export default function RootLayout({
         <link
           rel="alternate"
           type="application/rss+xml"
-          title="Banijjo Studio — NexteraX Digital Updates & Guides"
+          title="বাণিজ্য স্টুডিও (Banijjo Studio) by NexteraX Digital Updates & Guides"
           href="https://nexterax-digital.com/feed.xml"
         />
         <noscript>

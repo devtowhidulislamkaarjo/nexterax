@@ -42,7 +42,7 @@ const REAL_SEED_PRODUCTS = [
   {
     name: "সুন্দরবনের খাঁটি খলিশা ফুলের মধু",
     enName: "Sundarban Khalisha Honey",
-    unit: "500g / 1kg Jar",
+    unit: "500g Glass Jar",
     price: "৳৫৯০",
     oldPrice: "৳৬৫০",
     badge: "খলিশা মৌসুম",
@@ -51,7 +51,7 @@ const REAL_SEED_PRODUCTS = [
   {
     name: "মদিনার প্রিমিয়াম আজওয়া খেজুর",
     enName: "Madinah Premium Ajwa Dates",
-    unit: "500g / 1kg Box",
+    unit: "500g Gift Box",
     price: "৳৮৮০",
     oldPrice: "৳৯৫০",
     badge: "Grade A",
@@ -187,9 +187,9 @@ export function BanijjoRealUiShowcase({
       labelEn: "Flagship Storefront",
       url: "yourbrand.com",
       captionBn:
-        "০.৮ সেকেন্ডে ওপেন হওয়া প্রিমিয়াম স্টোরফ্রন্ট—যা প্রথম ভিজিটেই ক্রেতার মনে বড় ব্র্যান্ডের বিশ্বাস তৈরি করে।",
+        "দ্রুতগতির প্রিমিয়াম স্টোরফ্রন্ট, যা প্রথম ভিজিটেই ক্রেতার মনে বড় ব্র্যান্ডের বিশ্বাস তৈরি করে।",
       captionEn:
-        "Sub-second storefront experience designed to turn first-time ad clicks into loyal buyers.",
+        "Fast mobile storefront experience designed to turn first time ad clicks into repeat buyers.",
     },
     {
       id: "admin" as const,
@@ -198,31 +198,31 @@ export function BanijjoRealUiShowcase({
       labelEn: "COD Command Center",
       url: "yourbrand.com/admin/orders",
       captionBn:
-        "প্লেসড অর্ডার, হাতে পাওয়া Paid ক্যাশ এবং কুরিয়ারে বকেয়া COD—প্রতিটি টাকার ক্রিস্টাল-ক্লিয়ার লাইভ হিসাব।",
+        "প্লেসড অর্ডার, হাতে পাওয়া Paid ক্যাশ এবং কুরিয়ারে বকেয়া COD সহ প্রতিটি টাকার স্বচ্ছ লাইভ হিসাব।",
       captionEn:
-        "Track Placed Value, Paid Cash, and Pending Courier COD separately with zero guesswork.",
+        "Track Placed Value, Paid Cash, and Pending Courier COD separately with complete clarity.",
     },
     {
       id: "builder" as const,
       icon: Paintbrush,
-      labelBn: "নো-কোড ব্র্যান্ড স্টুডিও",
-      labelEn: "No-Code Studio",
+      labelBn: "ভিজ্যুয়াল ব্র্যান্ড স্টুডিও",
+      labelEn: "Visual Brand Studio",
       url: "yourbrand.com/admin/builder",
       captionBn:
-        "ডেভেলপার ছাড়াই মাত্র ৫ মিনিটে নতুন কালেকশন বা ফ্ল্যাশ-সেল ক্যাম্পেইন সাজিয়ে লাইভ করুন।",
+        "ডেভেলপার ছাড়াই মাত্র ৫ মিনিটে নতুন কালেকশন বা ফ্ল্যাশ সেল ক্যাম্পেইন সাজিয়ে লাইভ করুন।",
       captionEn:
-        "Launch new drops, rearrange 12+ blocks, and preview across mobile & desktop in minutes.",
+        "Launch new drops, rearrange 12+ blocks, and preview across mobile and desktop in minutes.",
     },
     {
       id: "checkout" as const,
       icon: ShoppingBag,
-      labelBn: "১৫-সেকেন্ড COD চেকআউট",
-      labelEn: "15-Sec COD Flow",
+      labelBn: "১৫ সেকেন্ডে COD চেকআউট",
+      labelEn: "15 Sec COD Flow",
       url: "yourbrand.com/checkout",
       captionBn:
         "পাসওয়ার্ড বা সাইনআপের ঝামেলা ছাড়াই নাম, মোবাইল ও ঠিকানা দিয়ে ১৫ সেকেন্ডে অর্ডার কনফার্মেশন।",
       captionEn:
-        "Zero forced signups — verified BD mobile numbers, smart delivery zones, and instant confirmation.",
+        "Zero forced signups with verified Bangladeshi mobile numbers, smart delivery zones, and instant confirmation.",
     },
   ];
 
@@ -240,16 +240,16 @@ export function BanijjoRealUiShowcase({
           className="max-w-3xl mx-auto text-center mb-10 sm:mb-12"
         >
           <p className="text-xs font-medium text-[#650039]">
-            {lang === "bn" ? "দোকান ও কমান্ড সেন্টার" : "Inside the workspace"}
+            {lang === "bn" ? "দোকান ও কমান্ড সেন্টার" : "Inside the Workspace"}
           </p>
           <h2 className="brand-title mt-2 text-2xl sm:text-4xl font-semibold text-[#241C21]">
             {lang === "bn"
               ? "সামনে দ্রুতগতির শপিং অভিজ্ঞতা, পেছনে গোছানো বিজনেস কন্ট্রোল"
-              : "Fast storefront for buyers, clear ledger for your team"}
+              : "Fast Storefront for Buyers, Clear Ledger for Your Team"}
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#665C62] leading-relaxed">
             {lang === "bn"
-              ? "ক্রেতা কীভাবে আপনার ব্র্যান্ডে শপিং করবেন এবং আপনি কীভাবে প্রতিদিনের অর্ডার এক স্ক্রিন থেকে পরিচালনা করবেন—নিচের ৪টি স্ক্রিনে দেখুন।"
+              ? "ক্রেতা কীভাবে আপনার ব্র্যান্ডে শপিং করবেন এবং আপনি কীভাবে প্রতিদিনের অর্ডার এক স্ক্রিন থেকে পরিচালনা করবেন তা নিচের ৪টি স্ক্রিনে দেখুন।"
               : "Switch between the 4 core interfaces that run your storefront, orders, visual builder, and COD checkout."}
           </p>
         </ScrollReveal>

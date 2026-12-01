@@ -5,21 +5,29 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 export const metadata: Metadata = {
-  title: "গোপনীয়তা নীতিমালা (Privacy) — Banijjo Studio",
+  title: "গোপনীয়তা নীতিমালা | Banijjo Studio ও NexteraX",
   description:
-    "NexteraX Digital ও Banijjo Studio-এর গোপনীয়তা নীতিমালা, ডাটা সুরক্ষা, Google AdSense বিজ্ঞাপন কুকিজ এবং ব্যবহারকারীর অধিকার সংক্রান্ত বিস্তারিত তথ্য।",
+    "NexteraX Digital ও Banijjo Studio প্ল্যাটফর্মের গোপনীয়তা নীতিমালা, ডাটা সুরক্ষা এবং বিজ্ঞাপন কুকিজ সংক্রান্ত বিস্তারিত তথ্য জানুন।",
   alternates: {
     canonical: `${SITE_URL}/privacy/`,
+    languages: {
+      "bn-BD": `${SITE_URL}/privacy/`,
+      en: `${SITE_URL}/en/privacy/`,
+      "en-US": `${SITE_URL}/en/privacy/`,
+      "x-default": `${SITE_URL}/privacy/`,
+    },
   },
   openGraph: {
-    title: "Privacy Policy — Banijjo Studio | NexteraX Digital",
+    title: "গোপনীয়তা নীতিমালা | Banijjo Studio ও NexteraX",
     description:
-      "How NexteraX Digital and Banijjo Studio handle visitor data, client database isolation, analytics, and Google AdSense advertising cookies.",
+      "NexteraX Digital ও Banijjo Studio প্ল্যাটফর্মের গোপনীয়তা নীতিমালা, ডাটা সুরক্ষা এবং বিজ্ঞাপন কুকিজ সংক্রান্ত বিস্তারিত তথ্য জানুন।",
     url: `${SITE_URL}/privacy/`,
+    locale: "bn_BD",
+    alternateLocale: ["en_US"],
     type: "website",
   },
 };
 
 export default function PrivacyPolicyPage() {
-  return <LegalDocumentView slug="privacy" />;
+  return <LegalDocumentView slug="privacy" initialLang="bn" />;
 }

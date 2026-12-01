@@ -1,45 +1,41 @@
-# Banijjo Studio & NexteraX Digital — E-Commerce, Custom Website, CRM & ERP Engineering in Bangladesh
+# বাণিজ্য স্টুডিও (Banijjo Studio) by NexteraX Digital | E-Commerce & Affordable Website Development in Bangladesh
 
-> **NexteraX Digital** ([Homepage](https://nexterax-digital.com/)) is a web engineering and white-label commerce company in Dhaka, Bangladesh founded by Towhidul Islam. Its flagship product, **Banijjo Studio (বাণিজ্য স্টুডিও)**, delivers sub-second Next.js 15 D2C online stores with 15-second Cash-on-Delivery (COD) checkout, Steadfast/Pathao/RedX courier APIs, bKash/Nagad/SSLCommerz payments, Meta Server CAPI, and **0% monthly sales commission forever**. NexteraX Digital also engineers bespoke corporate websites, executive/legal portfolios, internal office CRMs, and modular ERP systems.
+> **NexteraX Digital** ([Bangla Homepage](https://nexterax-digital.com/) · [English Homepage](https://nexterax-digital.com/en/)) is a web engineering and white-label commerce studio in Dhaka, Bangladesh founded by Towhidul Islam. Its flagship platform, **বাণিজ্য স্টুডিও (Banijjo Studio)**, builds affordable, high-speed Next.js 15 D2C e-commerce websites (from BDT 25,000 one-time with **0% monthly sales commission forever**), personal & executive portfolio websites (from BDT 15,000), corporate portals, and custom CRM/ERP systems.
 
-## Core Pages & Pricing Guides
+## Sitemap (Unified Bilingual XML Sitemap)
 
-- [Banijjo Studio Homepage — Ready Next.js 15 E-Commerce Platform](https://nexterax-digital.com/): Overview of the 0.8s single-brand commerce engine, 12+ block No-Code Visual Studio, atomic PostgreSQL 17 inventory lock, and COD cashflow ledger.
-- [E-Commerce Website Price in Bangladesh (ই-কমার্স ওয়েবসাইট বানানোর খরচ ও তুলনা)](https://nexterax-digital.com/ecommerce-website-price-bangladesh/): Transparent one-time BDT packages (`৳25,000` Starter, `৳45,000` Business Pro, `৳85,000+` Enterprise) and 3-year TCO comparison against WordPress/WooCommerce, Shopify, and monthly F-commerce SaaS builders.
-- [Custom Engineering Services Hub (`/services/`)](https://nexterax-digital.com/services/): Full catalog of custom web applications, corporate portals, internal CRMs, and ERP software built in Dhaka.
-- [Custom Office CRM & Modular ERP Software in Bangladesh](https://nexterax-digital.com/services/crm-erp-software/): Private sales/admission lead pipelines, executive call KPI boards, installment due ledgers (FluentLearner CRM architecture), multi-warehouse stock, double-entry accounts, and HR payroll with zero per-seat SaaS rent.
-- [Corporate, Legal & Personal Portfolio Website Development](https://nexterax-digital.com/services/portfolio-website/): Sub-second bilingual company profiles, chamber/advisory portals with interactive calculators, and NFC/QR executive portfolios.
-- [About NexteraX Digital & Founder Towhidul Islam](https://nexterax-digital.com/about/): Engineering philosophy, Next.js 15 + PostgreSQL 17 architecture standards, verified Dhaka contact details, and ownership guarantees.
-- [All 6 Live Storefront Demos Directory](https://nexterax-digital.com/live-store/): Interactive showcase with desktop and mobile viewport simulation for all 6 Bangladeshi D2C industry templates.
+- Primary Sitemap (52 Bangla & English URLs with `hreflang`): `https://nexterax-digital.com/sitemap.xml`
 
-## 6 Live Industry E-Commerce Storefront Demos
+## Core Pages, Pricing & Calculators
 
-- [Organic Food & Agro Store Demo (`food`)](https://nexterax-digital.com/live-store/food/): Built for Sundarban honey, Madinah dates, pure ghee, and lab-tested organic groceries with weight variants and combo packs.
-- [Fashion, Panjabi & Boutique Store Demo (`fashion`)](https://nexterax-digital.com/live-store/fashion/): Tailored for Bangladeshi clothing labels, Jamdani sarees, and festive drops with live S–XXL size stock locking.
-- [Skincare, Cosmetics & Beauty Studio Demo (`cosmetics`)](https://nexterax-digital.com/live-store/cosmetics/): Designed for authentic Korean skincare, serums, shade selectors, and promo coupon campaigns.
-- [IT, Tech & Smart Gadgets Store Demo (`tech`)](https://nexterax-digital.com/live-store/tech/): Configured for earbuds, smartwatches, mechanical keyboards, serial warranty tracking, and spec tables.
-- [Super Shop & 60-Minute Daily Mart Demo (`supershop`)](https://nexterax-digital.com/live-store/supershop/): High-SKU grocery cart with express delivery zones, family bundle pricing, and fast category filtering.
-- [Home & Kitchen Appliances Store Demo (`electronics`)](https://nexterax-digital.com/live-store/electronics/): Built for espresso machines, blenders, smart home gear, and multi-year warranty documentation.
+- [বাণিজ্য স্টুডিও Homepage (বাংলা)](https://nexterax-digital.com/) · [English (`/en/`)](https://nexterax-digital.com/en/)
+- [কম দামে ই-কমার্স ও ওয়েবসাইট বানানোর খরচ + ROI Calculator (বাংলা)](https://nexterax-digital.com/ecommerce-website-price-bangladesh/) · [English](https://nexterax-digital.com/en/ecommerce-website-price-bangladesh/)
+- [All 6 Live Storefront Demos Showcase (বাংলা)](https://nexterax-digital.com/live-store/) · [English](https://nexterax-digital.com/en/live-store/)
+- [About NexteraX Digital & Founder Towhidul Islam (বাংলা)](https://nexterax-digital.com/about/) · [English](https://nexterax-digital.com/en/about/)
 
-## Selected Live Client Deployments
+## Dedicated Custom Engineering Service Pages
 
-- [Nexa Mart BD — Live Multi-Category E-Commerce Storefront](https://nexaamartbd.com/): Production D2C storefront running nationwide Cash-on-Delivery and multi-category catalog search.
-- [LegalMax BD — Bilingual Corporate Legal & Tax Advisory Portal](https://thelegalmax.com/): Institutional portfolio featuring a structured service directory and interactive Bangladesh income tax calculator.
-- [Folio BD — Smart NFC Business Card & Digital Portfolio Platform](https://foliobd.com/): Personal branding and instant QR/NFC profile platform for executives and professionals.
+- [Custom Engineering Services Hub](https://nexterax-digital.com/services/) · [English](https://nexterax-digital.com/en/services/)
+- [Corporate & Business Website Development](https://nexterax-digital.com/services/corporate-website/) · [English](https://nexterax-digital.com/en/services/corporate-website/)
+- [Personal & Executive Portfolio Websites](https://nexterax-digital.com/services/portfolio-website/) · [English](https://nexterax-digital.com/en/services/portfolio-website/)
+- [Custom Internal Office & Sales CRM](https://nexterax-digital.com/services/crm-erp-software/) · [English](https://nexterax-digital.com/en/services/crm-erp-software/)
+- [Custom Modular ERP Software](https://nexterax-digital.com/services/erp-software/) · [English](https://nexterax-digital.com/en/services/erp-software/)
 
-## Machine-Readable AI & Feed Endpoints
+## 11 Comprehensive Bilingual Guides (`/blog/` & `/en/blog/`)
 
-- [AI Site Summary JSON](https://nexterax-digital.com/ai/summary.json): Structured summary of NexteraX Digital & Banijjo Studio products, pricing, and tech stack.
-- [AI Structured FAQ JSON](https://nexterax-digital.com/ai/faq.json): Bilingual Q&A covering Bangladeshi e-commerce pricing, Shopify/WooCommerce comparisons, couriers, and CRM/ERP timelines.
-- [AI Service Capabilities JSON](https://nexterax-digital.com/ai/service.json): Machine-readable list of engineering deliverables, integrations, and SLAs.
-- [RSS 2.0 Updates & Guides Feed](https://nexterax-digital.com/feed.xml): Latest platform capabilities, pricing guides, and engineering updates.
-- [XML Sitemap](https://nexterax-digital.com/sitemap.xml): Complete index of canonical static routes.
+1. [ওয়েবসাইট বানাবো: কোথায় সবচেয়ে কম দামে ভালো ওয়েবসাইট বানানো যায়? (Where to Build a Low-Cost Website in BD)](https://nexterax-digital.com/blog/kothay-kom-dame-website-banano-jay-bangladesh/) · [English](https://nexterax-digital.com/en/blog/kothay-kom-dame-website-banano-jay-bangladesh/)
+2. [Real Cost of Building an E-Commerce Website in Bangladesh (2026)](https://nexterax-digital.com/blog/ecommerce-website-cost-bangladesh/) · [English](https://nexterax-digital.com/en/blog/ecommerce-website-cost-bangladesh/)
+3. [WordPress WooCommerce vs. Shopify vs. Next.js 15 in Bangladesh](https://nexterax-digital.com/blog/wordpress-woocommerce-vs-nextjs-bangladesh/) · [English](https://nexterax-digital.com/en/blog/wordpress-woocommerce-vs-nextjs-bangladesh/)
+4. [Steadfast, Pathao & RedX Courier Rates, API & COD Cashflow Guide](https://nexterax-digital.com/blog/steadfast-pathao-courier-api-integration/) · [English](https://nexterax-digital.com/en/blog/steadfast-pathao-courier-api-integration/)
+5. [Meta Pixel + Server CAPI Guide to Boost Event Match Quality & ROAS](https://nexterax-digital.com/blog/facebook-pixel-server-capi-roas-bangladesh/) · [English](https://nexterax-digital.com/en/blog/facebook-pixel-server-capi-roas-bangladesh/)
+6. [7 Proven Ways to Stop Fake COD Orders & Courier Return Losses](https://nexterax-digital.com/blog/prevent-fake-cod-orders-bangladesh/) · [English](https://nexterax-digital.com/en/blog/prevent-fake-cod-orders-bangladesh/)
+7. [7-Day Roadmap: Scaling From a Facebook Page to Your Own Website](https://nexterax-digital.com/blog/fcommerce-facebook-page-to-website-guide/) · [English](https://nexterax-digital.com/en/blog/fcommerce-facebook-page-to-website-guide/)
+8. [How to Integrate bKash, Nagad & SSLCommerz Payment Gateways in BD](https://nexterax-digital.com/blog/bkash-nagad-sslcommerz-payment-gateway-bangladesh/) · [English](https://nexterax-digital.com/en/blog/bkash-nagad-sslcommerz-payment-gateway-bangladesh/)
+9. [Step-by-Step Guide to Trade License & Free DBID Registration in BD](https://nexterax-digital.com/blog/dbid-registration-trade-license-ecommerce-bangladesh/) · [English](https://nexterax-digital.com/en/blog/dbid-registration-trade-license-ecommerce-bangladesh/)
+10. [Corporate, Business & Personal Portfolio Website Cost in Bangladesh](https://nexterax-digital.com/blog/corporate-portfolio-website-development-cost-bangladesh/) · [English](https://nexterax-digital.com/en/blog/corporate-portfolio-website-development-cost-bangladesh/)
+11. [Custom Office CRM & Modular ERP Software Cost in BD vs. Monthly SaaS](https://nexterax-digital.com/blog/custom-crm-erp-software-company-bangladesh/) · [English](https://nexterax-digital.com/en/blog/custom-crm-erp-software-company-bangladesh/)
 
-## Client Trust, Legal Policies & Direct Contact
+## Selected Live Client Deployments & Contact
 
-- [Client Feedback & Project Reviews](https://nexterax-digital.com/feedback/): Direct review submission and client satisfaction portal.
-- [Privacy Policy](https://nexterax-digital.com/privacy/): Data protection, isolated database ownership, and merchant privacy commitments.
-- [Terms of Service](https://nexterax-digital.com/terms/): Software licensing, milestone delivery, and full source/domain ownership terms.
-- [Refund & Delivery Policy](https://nexterax-digital.com/refund-policy/): Clear 3–7 day store launch timelines and milestone SLA terms.
-- [Cookie Policy](https://nexterax-digital.com/cookie-policy/): Transparent analytics and consent controls.
-- [Direct WhatsApp Walkthrough (+880 1601-401607)](https://wa.me/8801601401607): Speak directly with Founder Towhidul Islam and the Dhaka engineering team (`info@nexterax-digital.com`).
+- [Nexa Mart BD](https://nexaamartbd.com/) · [LegalMax BD](https://thelegalmax.com/) · [Folio BD](https://foliobd.com/)
+- [Direct WhatsApp (+880 1601-401607)](https://wa.me/8801601401607) · `info@nexterax-digital.com` · Dhaka, Bangladesh

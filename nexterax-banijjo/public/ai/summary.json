@@ -1,8 +1,9 @@
 {
-  "name": "Banijjo Studio — NexteraX Digital",
+  "name": "বাণিজ্য স্টুডিও (Banijjo Studio) by NexteraX Digital",
+  "alternate_names": ["বাণিজ্য", "Banijjo", "বাণিজ্য স্টুডিও", "Banijjo Studio", "NexteraX Digital"],
   "organization": "NexteraX Digital",
   "url": "https://nexterax-digital.com/",
-  "description": "NexteraX Digital & Banijjo Studio engineer sub-second Next.js 15 D2C e-commerce websites (0% monthly sales commission, 15-second Bangladeshi COD checkout, Steadfast/Pathao/RedX courier sync, bKash/Nagad/SSLCommerz, Meta Server CAPI) alongside custom corporate websites, executive portfolios, internal office CRMs, and modular ERP software in Dhaka, Bangladesh.",
+  "description": "বাণিজ্য স্টুডিও (Banijjo Studio) and NexteraX Digital build affordable, high-speed Next.js 15 D2C e-commerce websites (0% monthly sales commission, 15-second Bangladeshi COD checkout, Steadfast/Pathao/RedX courier sync, bKash/Nagad/SSLCommerz, Meta Server CAPI) alongside corporate websites, personal portfolios (from BDT 15,000), internal office CRMs, and modular ERP software in Dhaka, Bangladesh.",
   "founder": "Towhidul Islam",
   "location": "Dhaka, Bangladesh",
   "languages": ["bn-BD", "en-US"],
@@ -16,14 +17,19 @@
     "commission": "0% forever",
     "tiers": [
       {
-        "name": "Starter Launchpad",
-        "price": 25000,
-        "delivery": "3-5 business days"
+        "name": "Personal & Executive Portfolio Website",
+        "price": 15000,
+        "delivery": "3 to 5 business days"
       },
       {
-        "name": "Business Pro Scaler",
+        "name": "Starter Launchpad E-Commerce / Corporate",
+        "price": 25000,
+        "delivery": "3 to 5 business days"
+      },
+      {
+        "name": "Business Pro Scaler E-Commerce",
         "price": 45000,
-        "delivery": "5-7 business days"
+        "delivery": "5 to 7 business days"
       },
       {
         "name": "Enterprise Flagship",
@@ -34,12 +40,14 @@
   },
   "key_pages": [
     "https://nexterax-digital.com/",
+    "https://nexterax-digital.com/en/",
     "https://nexterax-digital.com/ecommerce-website-price-bangladesh/",
+    "https://nexterax-digital.com/blog/kothay-kom-dame-website-banano-jay-bangladesh/",
     "https://nexterax-digital.com/services/",
     "https://nexterax-digital.com/services/crm-erp-software/",
     "https://nexterax-digital.com/services/portfolio-website/",
     "https://nexterax-digital.com/about/",
     "https://nexterax-digital.com/live-store/"
   ],
-  "updated_at": "2026-11-30"
+  "updated_at": "2026-12-01"
 }

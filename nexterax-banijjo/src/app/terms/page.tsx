@@ -5,21 +5,29 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
 export const metadata: Metadata = {
-  title: "ব্যবহারের শর্তাবলী (Terms) — Banijjo Studio",
+  title: "ব্যবহারের শর্তাবলী | Banijjo Studio ও NexteraX",
   description:
-    "Banijjo Studio ই-কমার্স প্ল্যাটফর্ম এবং NexteraX Digital-এর কাস্টম ওয়েবসাইট, CRM ও ERP ডেভেলপমেন্ট সেবার আইনগত শর্তাবলী।",
+    "Banijjo Studio ই কমার্স প্ল্যাটফর্ম এবং NexteraX Digital এর কাস্টম ওয়েবসাইট, CRM ও ERP ডেভেলপমেন্ট সেবার আইনগত শর্তাবলী পড়ুন।",
   alternates: {
     canonical: `${SITE_URL}/terms/`,
+    languages: {
+      "bn-BD": `${SITE_URL}/terms/`,
+      en: `${SITE_URL}/en/terms/`,
+      "en-US": `${SITE_URL}/en/terms/`,
+      "x-default": `${SITE_URL}/terms/`,
+    },
   },
   openGraph: {
-    title: "Terms of Service — Banijjo Studio | NexteraX Digital",
+    title: "ব্যবহারের শর্তাবলী | Banijjo Studio ও NexteraX",
     description:
-      "Commercial and legal terms governing Banijjo Studio single-brand storefronts and custom software engineering by NexteraX Digital.",
+      "Banijjo Studio ই কমার্স প্ল্যাটফর্ম এবং NexteraX Digital এর কাস্টম ওয়েবসাইট, CRM ও ERP ডেভেলপমেন্ট সেবার আইনগত শর্তাবলী পড়ুন।",
     url: `${SITE_URL}/terms/`,
+    locale: "bn_BD",
+    alternateLocale: ["en_US"],
     type: "website",
   },
 };
 
 export default function TermsOfServicePage() {
-  return <LegalDocumentView slug="terms" />;
+  return <LegalDocumentView slug="terms" initialLang="bn" />;
 }

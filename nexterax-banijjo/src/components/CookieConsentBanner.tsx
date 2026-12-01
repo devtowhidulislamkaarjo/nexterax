@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
+import { localizePath } from "@/lib/i18n-routing";
 
 export const CONSENT_STORAGE_KEY = "banijjo_cookie_consent_v1";
 export const OPEN_COOKIE_SETTINGS_EVENT = "banijjo:open-cookie-settings";
@@ -121,14 +122,14 @@ export function CookieConsentBanner() {
               সাইটের পারফরম্যান্স বিশ্লেষণ এবং প্রাসঙ্গিক বিজ্ঞাপন (Google
               AdSense) প্রদর্শনের জন্য আমরা কুকিজ ব্যবহার করি। বিস্তারিত দেখুন{" "}
               <Link
-                href="/privacy/"
+                href={localizePath("/privacy/", "bn")}
                 className="font-medium text-[#650039] underline underline-offset-2"
               >
                 প্রাইভেসি পলিসি
               </Link>{" "}
               ও{" "}
               <Link
-                href="/cookie-policy/"
+                href={localizePath("/cookie-policy/", "bn")}
                 className="font-medium text-[#650039] underline underline-offset-2"
               >
                 কুকি নীতিমালায়
@@ -140,17 +141,17 @@ export function CookieConsentBanner() {
               We use cookies to measure site performance and serve relevant ads
               via Google AdSense. Read our{" "}
               <Link
-                href="/privacy/"
+                href={localizePath("/privacy/", "en")}
                 className="font-medium text-[#650039] underline underline-offset-2"
               >
-                Privacy policy
+                Privacy Policy
               </Link>{" "}
               and{" "}
               <Link
-                href="/cookie-policy/"
+                href={localizePath("/cookie-policy/", "en")}
                 className="font-medium text-[#650039] underline underline-offset-2"
               >
-                Cookie policy
+                Cookie Policy
               </Link>
               .
             </>

@@ -48,12 +48,12 @@ const SHOP_OWNER_TYPES: {
     icon: Sprout,
     labelBn: "অর্গানিক ফুড ও এগ্রো",
     labelEn: "Organic food & agro",
-    ownerMsgBn: "আমি মধু, ঘি বা অর্গানিক ফুড বিক্রি করি — আমার অ্যাড কনভার্সন কীভাবে বাড়বে?",
-    ownerMsgEn: "I run an organic food & grocery brand — how does this setup help conversions?",
+    ownerMsgBn: "আমি মধু, ঘি বা অর্গানিক ফুড বিক্রি করি। আমার অ্যাড কনভার্সন কীভাবে বাড়বে?",
+    ownerMsgEn: "I run an organic food and grocery brand. How does this setup help conversions?",
     botReplyBn:
-      "ফুড ব্র্যান্ডের ক্রেতারা দ্রুত অর্ডার দিতে চান। এই থিমে ৫০০ গ্রাম বা ১ কেজি প্যাক সিলেক্টর, কম্বো অফার এবং ১৫-সেকেন্ডের ওয়ান-ট্যাপ COD চেকআউট রয়েছে, ফলে অ্যাড থেকে আসা ক্রেতা লগইন ছাড়াই অর্ডার সম্পন্ন করতে পারেন।",
+      "ফুড ব্র্যান্ডের ক্রেতারা দ্রুত অর্ডার দিতে চান। এই থিমে ৫০০ গ্রাম বা ১ কেজি প্যাক সিলেক্টর, কম্বো অফার এবং ১৫ সেকেন্ডে লগইন ছাড়া ক্যাশ অন ডেলিভারি চেকআউট রয়েছে, ফলে অ্যাড থেকে আসা ক্রেতা সহজেই অর্ডার সম্পন্ন করতে পারেন।",
     botReplyEn:
-      "Food shoppers buy quickly when weights and delivery fees are clear. Our Food & Agro preset pairs pack-size selectors with a 15-second guest COD flow and free-delivery thresholds.",
+      "Food shoppers buy quickly when weights and delivery fees are clear. Our Food and Agro preset pairs pack size selectors with a 15 second guest COD flow and free delivery thresholds.",
     actionBn: "লাইভ ফুড স্টোর দেখুন",
     actionEn: "Open food store demo",
   },
@@ -63,12 +63,12 @@ const SHOP_OWNER_TYPES: {
     icon: Shirt,
     labelBn: "ফ্যাশন ও ক্লোদিং লেবেল",
     labelEn: "Fashion & apparel",
-    ownerMsgBn: "আমার ক্লোদিং ব্র্যান্ড আছে — নতুন কালেকশন ও সাইজ স্টক কীভাবে ম্যানেজ হবে?",
-    ownerMsgEn: "I own an apparel label — how does it handle seasonal drops & size stock?",
+    ownerMsgBn: "আমার ক্লোদিং ব্র্যান্ড আছে। নতুন কালেকশন ও সাইজ স্টক কীভাবে ম্যানেজ হবে?",
+    ownerMsgEn: "I own an apparel label. How does it handle seasonal drops and size stock?",
     botReplyBn:
-      "ক্লোদিং লেবেলের জন্য এতে লুকবুক ব্যানার, S–XXL সাইজ পিকার এবং অ্যাটমিক স্টক লক রয়েছে। শেষ পিসটি বিক্রি হওয়ামাত্র সাইজটি লক হয়ে যায়, তাই ওভারসেল হয় না এবং আপনি নিজেই নতুন কালেকশন লাইভ করতে পারেন।",
+      "ক্লোদিং লেবেলের জন্য এতে লুকবুক ব্যানার, সব সাইজের পিকার এবং অ্যাটমিক স্টক লক রয়েছে। শেষ পিসটি বিক্রি হওয়ামাত্র সাইজটি লক হয়ে যায়, তাই ওভারসেল হয় না এবং আপনি নিজেই নতুন কালেকশন লাইভ করতে পারেন।",
     botReplyEn:
-      "Present seasonal lookbooks with S–XXL size pickers backed by atomic stock locking — the moment your final Medium sells out, overselling is prevented automatically.",
+      "Present seasonal lookbooks with full size pickers backed by atomic stock locking so the moment your final Medium sells out, overselling is prevented automatically.",
     actionBn: "লাইভ ফ্যাশন স্টোর দেখুন",
     actionEn: "Open fashion store demo",
   },
@@ -79,11 +79,11 @@ const SHOP_OWNER_TYPES: {
     labelBn: "স্কিনকেয়ার ও বিউটি",
     labelEn: "Skincare & beauty",
     ownerMsgBn: "স্কিনকেয়ার ও বিউটি ব্র্যান্ডের জন্য এতে কী কী সুবিধা আছে?",
-    ownerMsgEn: "What is included for skincare & beauty brands?",
+    ownerMsgEn: "What is included for skincare and beauty brands?",
     botReplyBn:
-      "প্রতিটি প্রোডাক্ট পেজে শেড ও মিলি ভ্যারিয়েন্ট, উপাদান ও ব্যবহারবিধি, প্রোমো কুপন (যেমন WELCOME10) এবং রিপিট কাস্টমার ট্র্যাকিং আগে থেকেই প্রস্তুত থাকে।",
+      "প্রতিটি প্রোডাক্ট পেজে শেড ও মিলি ভ্যারিয়েন্ট, উপাদান ও ব্যবহারবিধি, প্রোমো কুপন এবং রিপিট কাস্টমার ট্র্যাকিং আগে থেকেই প্রস্তুত থাকে।",
     botReplyEn:
-      "Present shade and volume pickers, structured routine and ingredient notes, promo codes, and repeat buyer tracking out of the box.",
+      "Present shade and volume pickers, structured routine and ingredient notes, promo codes, and repeat buyer tracking right out of the box.",
     actionBn: "লাইভ বিউটি স্টোর দেখুন",
     actionEn: "Open beauty store demo",
   },
@@ -93,12 +93,12 @@ const SHOP_OWNER_TYPES: {
     icon: Cpu,
     labelBn: "আইটি ও গ্যাজেট শপ",
     labelEn: "IT, tech & gadgets",
-    ownerMsgBn: "আমার আইটি ও স্মার্ট গ্যাজেট শপ আছে — স্পেসিফিকেশন ও ওয়ারেন্টি কীভাবে দেখাবো?",
-    ownerMsgEn: "I sell IT gear & smart gadgets — how does it show specs & warranty?",
+    ownerMsgBn: "আমার আইটি ও স্মার্ট গ্যাজেট শপ আছে। স্পেসিফিকেশন ও ওয়ারেন্টি কীভাবে দেখাবো?",
+    ownerMsgEn: "I sell IT gear and smart gadgets. How does it show specs and warranty?",
     botReplyBn:
-      "আইটি ও গ্যাজেট থিমে স্পেসিফিকেশন টেবিল, কালার বা ওয়াটেজ ভ্যারিয়েন্ট, অফিসিয়াল ওয়ারেন্টি নোট এবং ডুপ্লিকেট অর্ডার গার্ড বিল্ট-ইন রয়েছে।",
+      "আইটি ও গ্যাজেট থিমে স্পেসিফিকেশন টেবিল, কালার বা ওয়াটেজ ভ্যারিয়েন্ট, অফিসিয়াল ওয়ারেন্টি নোট এবং ডুপ্লিকেট অর্ডার গার্ড বিল্ট ইন রয়েছে।",
     botReplyEn:
-      "Our IT & Gadgets preset includes structured spec tables, switch and wattage variants, official warranty notes, and flash-sale stock locks.",
+      "Our IT and Gadgets preset includes structured spec tables, switch and wattage variants, official warranty notes, and flash sale stock locks.",
     actionBn: "লাইভ আইটি শপ দেখুন",
     actionEn: "Open IT & gadget demo",
   },
@@ -108,12 +108,12 @@ const SHOP_OWNER_TYPES: {
     icon: ShoppingCart,
     labelBn: "সুপার শপ ও ডেইলি মার্ট",
     labelEn: "Super shop & mart",
-    ownerMsgBn: "আমি অনলাইন সুপার শপ করতে চাই — একসাথে অনেক পণ্যের কার্ট কীভাবে কাজ করবে?",
-    ownerMsgEn: "I want to launch an online super shop — how does multi-item ordering work?",
+    ownerMsgBn: "আমি অনলাইন সুপার শপ করতে চাই। একসাথে অনেক পণ্যের কার্ট কীভাবে কাজ করবে?",
+    ownerMsgEn: "I want to launch an online super shop. How does multi item ordering work?",
     botReplyBn:
-      "সুপার শপ থিমে কুইক-অ্যাড কার্ড, ডিপার্টমেন্ট মেগা মেনু, ফ্যামিলি বাজার কম্বো এবং ফ্রি ডেলিভারি প্রোগ্রেস বার রয়েছে, যাতে ক্রেতারা সহজেই ১০–১৫টি পণ্য এক কার্টে অর্ডার করতে পারেন।",
+      "সুপার শপ থিমে কুইক অ্যাড কার্ড, ডিপার্টমেন্ট মেগা মেনু, ফ্যামিলি বাজার কম্বো এবং ফ্রি ডেলিভারি প্রোগ্রেস বার রয়েছে, যাতে ক্রেতারা সহজেই ১০ থেকে ১৫টি পণ্য এক কার্টে অর্ডার করতে পারেন।",
     botReplyEn:
-      "Our Super Mart preset provides rapid-add cards, department aisles, family grocery bundles, and a live free-shipping bar for multi-item baskets.",
+      "Our Super Mart preset provides rapid add cards, department aisles, family grocery bundles, and a live free shipping bar for multi item baskets.",
     actionBn: "লাইভ সুপার শপ দেখুন",
     actionEn: "Open super shop demo",
   },
@@ -124,11 +124,11 @@ const SHOP_OWNER_TYPES: {
     labelBn: "হোম অ্যাপ্লায়েন্স",
     labelEn: "Home & appliances",
     ownerMsgBn: "কিচেন ও হোম অ্যাপ্লায়েন্স ব্র্যান্ডের জন্য এই স্টোর কীভাবে কাজ করবে?",
-    ownerMsgEn: "How does Banijjo support home & kitchen appliance stores?",
+    ownerMsgEn: "How does Banijjo support home and kitchen appliance stores?",
     botReplyBn:
-      "হোম অ্যাপ্লায়েন্স থিমে সার্ভিস ওয়ারেন্টি হাইলাইট, মোটর ও ম্যাটেরিয়াল স্পেক, নিরাপদ ডেলিভারি জোন রুলস এবং Google JSON-LD স্কিমা যুক্ত থাকে।",
+      "হোম অ্যাপ্লায়েন্স থিমে সার্ভিস ওয়ারেন্টি হাইলাইট, মোটর ও ম্যাটেরিয়াল স্পেক, নিরাপদ ডেলিভারি জোন রুলস এবং গুগল স্কিমা যুক্ত থাকে।",
     botReplyEn:
-      "Display 2-year warranty terms, motor and material specs, nationwide COD zone rules, and Google search rich snippets automatically.",
+      "Display official warranty terms, motor and material specs, nationwide COD zone rules, and Google search rich snippets automatically.",
     actionBn: "লাইভ অ্যাপ্লায়েন্স শপ দেখুন",
     actionEn: "Open appliance store demo",
   },
@@ -139,29 +139,29 @@ const QUICK_QUESTIONS = [
     id: "inbox-vs-site",
     qBn: "মেসেজে অর্ডার নেওয়ার চেয়ে নিজস্ব সাইটে কনভার্সন বেশি হয় কেন?",
     qEn: "Why does a dedicated store convert better than inbox DMs?",
-    aBn: "মেসেজে রিপ্লাই দিতে দেরি হলে অনেক ক্রেতা অন্য পেজে চলে যান। নিজস্ব স্টোরে অ্যাডে ক্লিক করলেই ০.৮ সেকেন্ডে পুরো ক্যাটালগ খুলে যায়, ক্রেতা যেকোনো সময় নিজেই অর্ডার প্লেস করেন এবং Server CAPI অ্যাডের ডেটা ঠিক রাখে।",
-    aEn: "Delayed DM replies lose paid ad clicks. With a sub-second store, visitors browse your catalog immediately, check out 24/7 in 15 seconds, and send accurate Server CAPI events back to Meta.",
+    aBn: "মেসেজে রিপ্লাই দিতে দেরি হলে অনেক ক্রেতা অন্য পেজে চলে যান। নিজস্ব স্টোরে অ্যাডে ক্লিক করলেই এক সেকেন্ডের কম সময়ে পুরো ক্যাটালগ খুলে যায়, ক্রেতা যেকোনো সময় নিজেই অর্ডার প্লেস করেন এবং Server CAPI অ্যাডের ডেটা ঠিক রাখে।",
+    aEn: "Delayed inbox replies lose paid ad clicks. With a fast store, visitors browse your catalog immediately, check out around the clock in 15 seconds, and send accurate Server CAPI events back to Meta.",
   },
   {
     id: "no-coding",
     qBn: "ডেভেলপার ছাড়া নিজেই ক্যাম্পেইন ও ব্যানার সাজাতে পারবো?",
     qEn: "Can my team launch campaigns without a developer?",
-    aBn: "হ্যাঁ। নো-কোড ব্র্যান্ড স্টুডিও দিয়ে আপনি নিজেই নতুন ব্যানার, ফ্ল্যাশ-সেল সেকশন, কুপন ও দাম আপডেট করতে পারবেন এবং মোবাইল প্রিভিউ দেখে পাবলিশ করতে পারবেন।",
-    aEn: "Yes. Update hero banners, reorder homepage blocks, create promo codes, and preview on mobile inside the No-Code Brand Studio without writing code.",
+    aBn: "হ্যাঁ, পারবেন। ভিজ্যুয়াল ব্র্যান্ড স্টুডিও দিয়ে আপনি নিজেই নতুন ব্যানার, ফ্ল্যাশ সেল সেকশন, কুপন ও দাম আপডেট করতে পারবেন এবং মোবাইল প্রিভিউ দেখে সাথে সাথে পাবলিশ করতে পারবেন।",
+    aEn: "Yes. Update hero banners, reorder homepage blocks, create promo codes, and preview on mobile inside the Visual Brand Studio without writing code.",
   },
   {
     id: "price-plan",
     qBn: "খরচ কত এবং মাসিক কোনো কমিশন আছে কি?",
     qEn: "What is the cost, and is there any monthly cut?",
-    aBn: "সেলসের ওপর ০% কমিশন এবং কোনো মাসিক ডলার ভাড়া নেই। এককালীন স্টার্টার লঞ্চপ্যাড ৳২৫,০০০ এবং কুরিয়ার, বিকাশ, Meta CAPI ও ৩০টি পণ্য সেটআপসহ বিজনেস প্রো স্কেলার ৳৪৫,০০০।",
-    aEn: "0% sales commission and no monthly USD subscription. Starter Launchpad is ৳25,000 one-time, and turnkey Business Pro Scaler (with couriers, bKash, CAPI & 30 products uploaded) is ৳45,000.",
-    planHighlight: "৳২৫,০০০ – ৳৪৫,০০০ · ০% মাসিক কমিশন",
+    aBn: "বিক্রয়ের ওপর ০% কমিশন এবং কোনো মাসিক ডলার ভাড়া নেই। এককালীন স্টার্টার লঞ্চপ্যাড ৳২৫,০০০ এবং কুরিয়ার, বিকাশ, Meta CAPI ও ৩০টি পণ্য সেটআপসহ বিজনেস প্রো স্কেলার ৳৪৫,০০০।",
+    aEn: "There is 0% sales commission and no monthly USD subscription. Starter Launchpad is ৳25,000 one time, and turnkey Business Pro Scaler with couriers, bKash, CAPI, and 30 products uploaded is ৳45,000.",
+    planHighlight: "৳২৫,০০০ থেকে ৳৪৫,০০০ · ০% মাসিক কমিশন",
   },
   {
     id: "cod-accounting",
     qBn: "কুরিয়ার ও COD ক্যাশফ্লো কীভাবে ট্র্যাক হয়?",
     qEn: "How does it track courier COD cashflow?",
-    aBn: "ড্যাশবোর্ডে মোট প্লেসড অর্ডার, ডেলিভারড সেলস, হাতে পাওয়া ক্যাশ (Paid) এবং কুরিয়ারে থাকা বকেয়া COD আলাদা কলামে দেখায়, ফলে প্রতিদিনের হিসাব স্পষ্ট থাকে।",
+    aBn: "ড্যাশবোর্ডে মোট প্লেসড অর্ডার, ডেলিভারড সেলস, হাতে পাওয়া নগদ ক্যাশ এবং কুরিয়ারে থাকা বকেয়া COD আলাদা কলামে দেখায়, ফলে প্রতিদিনের হিসাব পরিষ্কার থাকে।",
     aEn: "Instead of mixing uncollected parcels into revenue, your workspace separates Placed Value, Delivered Sales, Paid Cash, and Pending Courier COD.",
   },
 ];
@@ -180,8 +180,8 @@ export function ShopOwnerAdvisorBot({
 
   const defaultWelcome =
     lang === "bn"
-      ? "বাম পাশ থেকে আপনার ব্যবসার ক্যাটাগরি বেছে নিন অথবা নিচের যেকোনো প্রশ্নে ক্লিক করুন — আপনার স্টোরের সেটআপ ও খরচ সাথে সাথে দেখানো হবে।"
-      : "Select your store category on the left or choose a question below to see the exact setup, workflow, and one-time cost.";
+      ? "বাম পাশ থেকে আপনার ব্যবসার ক্যাটাগরি বেছে নিন অথবা নিচের যেকোনো প্রশ্নে ক্লিক করুন, তাহলেই আপনার স্টোরের সেটআপ ও খরচ সাথে সাথে দেখতে পাবেন।"
+      : "Select your store category on the left or choose a question below to see the exact setup, workflow, and one time cost.";
 
   const [messages, setMessages] = useState<ChatMessage[]>([
     { id: "welcome", sender: "bot", text: defaultWelcome },
@@ -266,8 +266,8 @@ export function ShopOwnerAdvisorBot({
     ) {
       replyText =
         lang === "bn"
-          ? "০% মাসিক কমিশন। এককালীন স্টার্টার লঞ্চপ্যাড ৳২৫,০০০ এবং কুরিয়ার, বিকাশ ও ৩০টি প্রোডাক্ট সেটআপসহ বিজনেস প্রো স্কেলার ৳৪৫,০০০।"
-          : "0% monthly commission. Starter Launchpad is ৳25,000 one-time, and turnkey Business Pro Scaler (with couriers, bKash & 30 products uploaded) is ৳45,000.";
+          ? "আমাদের ০% মাসিক কমিশন নীতি রয়েছে। এককালীন স্টার্টার লঞ্চপ্যাড ৳২৫,০০০ এবং কুরিয়ার, বিকাশ ও ৩০টি প্রোডাক্ট সেটআপসহ বিজনেস প্রো স্কেলার ৳৪৫,০০০।"
+          : "We charge 0% monthly commission. Starter Launchpad is ৳25,000 one time, and turnkey Business Pro Scaler with couriers, bKash, and 30 products uploaded is ৳45,000.";
     } else if (
       lower.includes("food") ||
       lower.includes("honey") ||
@@ -278,7 +278,7 @@ export function ShopOwnerAdvisorBot({
       replyText =
         lang === "bn"
           ? "অর্গানিক ফুড ও এগ্রো ব্র্যান্ডের লাইভ স্টোরটি নিচের বাটনে ক্লিক করে চালিয়ে দেখুন।"
-          : "Open our Organic Food & Agro storefront demo below.";
+          : "Open our Organic Food and Agro storefront demo below.";
       presetAction = "food";
       actionLabel =
         lang === "bn" ? "লাইভ ফুড স্টোর দেখুন" : "Open food demo";
@@ -293,7 +293,7 @@ export function ShopOwnerAdvisorBot({
       replyText =
         lang === "bn"
           ? "ফ্যাশন ও ক্লোদিং ব্র্যান্ডের লুকবুক ও সাইজ স্টক ডেমোটি নিচে ক্লিক করে দেখুন।"
-          : "Explore our Fashion & Apparel label storefront with size variants below.";
+          : "Explore our Fashion and Apparel label storefront with size variants below.";
       presetAction = "fashion";
       actionLabel =
         lang === "bn" ? "লাইভ ফ্যাশন স্টোর দেখুন" : "Open fashion demo";
@@ -308,7 +308,7 @@ export function ShopOwnerAdvisorBot({
       replyText =
         lang === "bn"
           ? "আইটি, কম্পিউটার ও স্মার্ট গ্যাজেট শপের লাইভ ডেমো স্টোরটি নিচে ক্লিক করে দেখুন।"
-          : "Explore our IT, Tech & Smart Gadgets storefront demo below.";
+          : "Explore our IT, Tech, and Smart Gadgets storefront demo below.";
       presetAction = "tech";
       actionLabel =
         lang === "bn" ? "লাইভ আইটি শপ দেখুন" : "Open IT & gadget demo";
@@ -323,7 +323,7 @@ export function ShopOwnerAdvisorBot({
       replyText =
         lang === "bn"
           ? "অনলাইন সুপার শপ ও ডেইলি মার্টের গ্রোসারি স্টোরফ্রন্টটি নিচে ক্লিক করে দেখুন।"
-          : "Open our Super Shop & Daily Mart storefront demo below.";
+          : "Open our Super Shop and Daily Mart storefront demo below.";
       presetAction = "supershop";
       actionLabel =
         lang === "bn" ? "লাইভ সুপার শপ দেখুন" : "Open super shop demo";
@@ -338,14 +338,14 @@ export function ShopOwnerAdvisorBot({
       replyText =
         lang === "bn"
           ? "হোম ও কিচেন অ্যাপ্লায়েন্স ব্র্যান্ডের লাইভ স্টোরটি নিচে ক্লিক করে দেখুন।"
-          : "Preview our Home & Kitchen Appliances storefront demo below.";
+          : "Preview our Home and Kitchen Appliances storefront demo below.";
       presetAction = "electronics";
       actionLabel =
         lang === "bn" ? "লাইভ অ্যাপ্লায়েন্স শপ দেখুন" : "Open appliances demo";
     } else {
       replyText =
         lang === "bn"
-          ? "নিচের বাটনে ক্লিক করে সরাসরি আমাদের ইঞ্জিনিয়ারিং টিমের সাথে WhatsApp-এ আপনার প্রয়োজন নিয়ে কথা বলতে পারেন।"
+          ? "নিচের বাটনে ক্লিক করে সরাসরি আমাদের ইঞ্জিনিয়ারিং টিমের সাথে WhatsApp এ আপনার প্রয়োজন নিয়ে কথা বলতে পারেন।"
           : "Use the link below to discuss your exact requirements directly with our engineering team on WhatsApp.";
     }
 
@@ -369,18 +369,18 @@ export function ShopOwnerAdvisorBot({
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-          {/* Left Column: Calm Studio Advisor Selector */}
+          {/* Left Column */}
           <ScrollReveal variant="fade-up" className="lg:col-span-5 space-y-6">
             <div>
               <p className="text-xs font-medium text-[#650039]">
                 {lang === "bn"
                   ? "স্টোর ওনার গাইড"
-                  : "Merchant setup guide"}
+                  : "Merchant Setup Guide"}
               </p>
               <h2 className="brand-title mt-2 text-2xl sm:text-3xl font-semibold text-[#241C21]">
                 {lang === "bn"
                   ? "আপনার ব্যবসার ধরন অনুযায়ী স্টোর কীভাবে কাজ করবে দেখুন"
-                  : "See how Banijjo fits your exact product category"}
+                  : "See How Banijjo Fits Your Exact Product Category"}
               </h2>
               <p className="mt-2 text-sm text-[#665C62] leading-relaxed">
                 {lang === "bn"
@@ -424,7 +424,7 @@ export function ShopOwnerAdvisorBot({
             </div>
           </ScrollReveal>
 
-          {/* Right Column: Clean Interactive Q&A Window */}
+          {/* Right Column */}
           <ScrollReveal
             variant="fade-up"
             delay={80}
@@ -443,7 +443,7 @@ export function ShopOwnerAdvisorBot({
                     <span className="text-xs sm:text-sm font-medium text-white">
                       {lang === "bn"
                         ? "Banijjo প্রোডাক্ট গাইড"
-                        : "Banijjo product guide"}
+                        : "Banijjo Product Guide"}
                     </span>
                   </div>
                 </div>
@@ -457,7 +457,6 @@ export function ShopOwnerAdvisorBot({
                 </button>
               </div>
 
-              {/* Conversation Body */}
               <div
                 ref={chatScrollRef}
                 className="p-5 space-y-3 max-h-[320px] min-h-[240px] overflow-y-auto bg-white"
@@ -516,8 +515,8 @@ export function ShopOwnerAdvisorBot({
                               />
                               <span>
                                 {lang === "bn"
-                                  ? "WhatsApp-এ টিমের সাথে কথা বলুন"
-                                  : "Ask our team on WhatsApp"}
+                                  ? "WhatsApp এ টিমের সাথে কথা বলুন"
+                                  : "Ask Our Team on WhatsApp"}
                               </span>
                             </a>
                           </div>
@@ -538,7 +537,6 @@ export function ShopOwnerAdvisorBot({
                 )}
               </div>
 
-              {/* Quick Question Chips */}
               <div className="border-t border-[#DAD1C7] bg-[#FBF6EC] px-4 py-3 space-y-2">
                 <div className="flex flex-wrap gap-2">
                   {QUICK_QUESTIONS.map((q) => (

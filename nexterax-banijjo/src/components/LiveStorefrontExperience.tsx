@@ -129,7 +129,27 @@ export function LiveStorefrontExperience({
   const [presetCode, setPresetCode] = useState<PresetCode>(initialPreset);
   const preset = LIVE_STORE_PRESETS[presetCode];
 
-  const [lang, setLang] = useState<"bn" | "en">("bn");
+  const [lang, setLangState] = useState<"bn" | "en">("bn");
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem("banijjo_site_lang");
+      if (saved === "en" || saved === "bn") {
+        setLangState(saved);
+      }
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
+
+  const setLang = (next: "bn" | "en") => {
+    setLangState(next);
+    try {
+      window.localStorage.setItem("banijjo_site_lang", next);
+    } catch {
+      // ignore storage errors
+    }
+  };
   const cardVariant: ProductCardVariant = preset.defaultCardVariant;
   const [deviceView, setDeviceView] = useState<"desktop" | "mobile">("desktop");
   const isMobile = deviceView === "mobile";

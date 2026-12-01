@@ -5,8 +5,9 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import {
   CUSTOM_ENGINEERING_SERVICES,
-  type Lang,
 } from "@/data/custom-services-data";
+import type { Lang } from "@/data/banijjo-data";
+import { localizePath } from "@/lib/i18n-routing";
 import { ScrollReveal } from "@/components/ScrollReveal";
 
 export function OtherServicesSection({ lang }: { lang: Lang }) {
@@ -30,7 +31,7 @@ export function OtherServicesSection({ lang }: { lang: Lang }) {
             </div>
 
             <Link
-              href="/services"
+              href={localizePath("/services/", lang)}
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#241C21] hover:text-[#650039] transition-colors shrink-0"
             >
               <span>
@@ -46,13 +47,16 @@ export function OtherServicesSection({ lang }: { lang: Lang }) {
         <div className="divide-y divide-[#DAD1C7] border-b border-[#DAD1C7]">
           {CUSTOM_ENGINEERING_SERVICES.map((service, idx) => {
             const targetHref =
-              service.id === "internal-office-crm" || service.id === "erp-build"
+              service.id === "internal-office-crm"
                 ? "/services/crm-erp-software/"
-                : service.id === "personal-portfolio" ||
-                    service.id === "organizational-portfolio" ||
-                    service.id === "website-development"
-                  ? "/services/portfolio-website/"
-                  : `/services/#${service.id}`;
+                : service.id === "erp-build"
+                  ? "/services/erp-software/"
+                  : service.id === "personal-portfolio"
+                    ? "/services/portfolio-website/"
+                    : service.id === "organizational-portfolio" ||
+                        service.id === "website-development"
+                      ? "/services/corporate-website/"
+                      : `/services/#${service.id}`;
 
             return (
               <ScrollReveal
@@ -61,7 +65,7 @@ export function OtherServicesSection({ lang }: { lang: Lang }) {
                 delay={idx * 40}
               >
                 <Link
-                  href={targetHref}
+                  href={localizePath(targetHref, lang)}
                   className="group py-5 sm:py-6 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 sm:gap-8 transition-colors hover:bg-[#FBF6EC]/50 px-2 -mx-2 rounded-[6px]"
                 >
                   <div className="flex items-baseline gap-4 sm:w-5/12 shrink-0">

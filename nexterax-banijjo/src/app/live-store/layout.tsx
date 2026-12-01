@@ -3,10 +3,12 @@ import type { Metadata } from "next";
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nexterax-digital.com";
 
+const LIVE_STORE_DESC =
+  "Banijjo Studio প্ল্যাটফর্মের ৬টি লাইভ ই কমার্স স্টোরফ্রন্ট ও দ্রুত ক্যাশ অন ডেলিভারি চেকআউট সরাসরি মোবাইল ও ডেস্কটপে চালিয়ে দেখুন।";
+
 export const metadata: Metadata = {
-  title: "Banijjo Studio — ৬টি লাইভ ই-কমার্স ডেমো স্টোর",
-  description:
-    "Banijjo Studio-র ৬টি লাইভ ই-কমার্স ওয়েবসাইট থিম (অর্গানিক ফুড, ফ্যাশন ও বুটিক, বিউটি স্টুডিও, আইটি ও গ্যাজেট শপ, সুপার শপ এবং হোম অ্যাপ্লায়েন্স) ও ১৫-সেকেন্ড COD চেকআউট সরাসরি চালিয়ে দেখুন।",
+  title: "৬টি লাইভ ই কমার্স ডেমো স্টোর | Banijjo Studio BD",
+  description: LIVE_STORE_DESC,
   keywords: [
     "live ecommerce demo Bangladesh",
     "ই-কমার্স ওয়েবসাইট ডেমো",
@@ -15,16 +17,26 @@ export const metadata: Metadata = {
     "ফ্যাশন ও বুটিক ওয়েবসাইট ডেমো",
     "অর্গানিক ফুড ওয়েবসাইট ডেমো",
     "Banijjo Studio live store",
+    "বাণিজ্য",
+    "Banijjo",
+    "ই-কমার্স",
   ],
   alternates: {
     canonical: `${SITE_URL}/live-store/`,
+    languages: {
+      "bn-BD": `${SITE_URL}/live-store/`,
+      en: `${SITE_URL}/en/live-store/`,
+      "en-US": `${SITE_URL}/en/live-store/`,
+      "x-default": `${SITE_URL}/live-store/`,
+    },
   },
   openGraph: {
-    title:
-      "লাইভ ডেমো স্টোর টেস্ট করুন — Banijjo Studio (৬টি রেডি ই-কমার্স থিম)",
-    description:
-      "অর্গানিক ফুড, ফ্যাশন, বিউটি, আইটি ও গ্যাজেট এবং সুপার শপ থিমে ১-স্টেপ ক্যাশ অন ডেলিভারি অর্ডার সরাসরি চালিয়ে দেখুন।",
+    title: "৬টি লাইভ ই কমার্স ডেমো স্টোর | Banijjo Studio BD",
+    description: LIVE_STORE_DESC,
     url: `${SITE_URL}/live-store/`,
+    siteName: "Banijjo Studio | NexteraX Digital",
+    locale: "bn_BD",
+    alternateLocale: ["en_US"],
     type: "website",
     images: [
       {
@@ -38,9 +50,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Live Demo Storefronts — Banijjo Studio",
-    description:
-      "Test-drive 6 live Next.js 15 storefronts (Food, Fashion, Beauty, IT & Gadgets, Super Shop & Home) with 15-second COD checkout.",
+    title: "৬টি লাইভ ই কমার্স ডেমো স্টোর | Banijjo Studio BD",
+    description: LIVE_STORE_DESC,
     images: ["/banijjo-social-preview.jpg"],
   },
 };

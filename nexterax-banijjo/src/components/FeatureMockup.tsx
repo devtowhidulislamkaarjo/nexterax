@@ -108,9 +108,9 @@ export function FeatureMockup({
               </div>
               <div className="grid grid-cols-3 gap-2 tabular-nums">
                 {[
-                  { name: "Honey", price: "৳1,250" },
-                  { name: "Ghee", price: "৳980" },
-                  { name: "Oil", price: "৳1,420" },
+                  { name: "Honey (500g)", price: "৳590" },
+                  { name: "Dates (500g)", price: "৳880" },
+                  { name: "Ghee (500g)", price: "৳760" },
                 ].map((p) => (
                   <div
                     key={p.name}
@@ -183,12 +183,12 @@ export function FeatureMockup({
                 Order #1008 summary
               </div>
               <div className="flex justify-between text-xs text-[#665C62]">
-                <span>Sundarban Honey (1kg)</span>
-                <span className="font-medium text-[#241C21]">৳1,250</span>
+                <span>Sundarban Honey (500g × 2)</span>
+                <span className="font-medium text-[#241C21]">৳1,180</span>
               </div>
               <div className="flex justify-between text-xs text-[#146649] font-medium">
                 <span>Discount (WELCOME10)</span>
-                <span>-৳125</span>
+                <span>-৳118</span>
               </div>
               <div className="flex justify-between text-xs text-[#665C62]">
                 <span>Delivery (Inside Dhaka)</span>
@@ -196,7 +196,7 @@ export function FeatureMockup({
               </div>
               <div className="border-t border-[#DAD1C7] pt-2 flex justify-between text-sm font-semibold text-[#241C21]">
                 <span>Total due (COD)</span>
-                <span className="text-[#650039]">৳1,185</span>
+                <span className="text-[#650039]">৳1,122</span>
               </div>
             </div>
             <div className="mt-3 rounded-[8px] bg-[#650039] py-2.5 text-center text-xs font-medium text-white inline-flex items-center justify-center gap-2">
@@ -433,7 +433,7 @@ export function FeatureMockup({
           </div>
           <div className="text-xs text-[#665C62] leading-relaxed tabular-nums">
             <span className="text-[#146649] font-medium">
-              In stock · ৳1,250
+              In stock (500g) · ৳590
             </span>{" "}
             — Live price, stock status, and structured product details in Google and social previews.
           </div>

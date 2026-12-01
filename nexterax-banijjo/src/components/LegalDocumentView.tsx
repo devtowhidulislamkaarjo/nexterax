@@ -28,8 +28,13 @@ import {
   type PolicySlug,
 } from "@/data/policy-compliance-data";
 import type { PresetCode } from "@/data/live-store-presets";
-import { BrandThreeDots } from "@/components/BrandThreeDots";
 import { openCookieSettingsModal } from "@/components/CookieConsentBanner";
+import { SiteMainFooter } from "@/components/SiteMainFooter";
+import {
+  localizePath,
+  SiteLanguageSwitcher,
+  useSiteLanguage,
+} from "@/lib/i18n-routing";
 
 const LIVE_DEMO_LINKS: {
   code: PresetCode;
@@ -76,8 +81,8 @@ const LIVE_DEMO_LINKS: {
     icon: ShoppingCart,
     bn: "সুপার শপ ও ডেইলি মার্ট",
     en: "Super shop & daily mart",
-    subBn: "মাসের বাজার ও ৬০-মিনিট ডেলিভারি",
-    subEn: "60-min express grocery cart",
+    subBn: "মাসের বাজার ও দ্রুত ডেলিভারি",
+    subEn: "60 minute express grocery cart",
   },
   {
     code: "electronics",
@@ -89,17 +94,19 @@ const LIVE_DEMO_LINKS: {
   },
 ];
 
-export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
-  const [lang, setLang] = useState<Lang>("bn");
+export function LegalDocumentView({
+  slug,
+  initialLang = "bn",
+}: {
+  slug: PolicySlug;
+  initialLang?: Lang;
+}) {
+  const [lang, setLang] = useSiteLanguage(initialLang);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [liveStoreDropdownOpen, setLiveStoreDropdownOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   const doc = POLICY_DOCUMENTS[slug];
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-  }, [lang]);
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
@@ -134,7 +141,7 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
       <header className="fixed top-0 inset-x-0 z-50 border-b border-[#DAD1C7] bg-white/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8 h-[72px]">
           <Link
-            href="/"
+            href={localizePath("/", lang)}
             aria-label="Banijjo Studio Home"
             className="flex items-center py-2 shrink-0"
           >
@@ -147,13 +154,13 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
 
           <nav className="hidden lg:flex items-center gap-8 text-[15px] font-medium text-[#241C21]">
             <Link
-              href="/#features"
+              href={localizePath("/#features", lang)}
               className="whitespace-nowrap hover:text-[#650039] transition-colors"
             >
               {lang === "bn" ? "ফিচারসমূহ" : "Capabilities"}
             </Link>
             <Link
-              href="/#presets"
+              href={localizePath("/#presets", lang)}
               className="whitespace-nowrap hover:text-[#650039] transition-colors"
             >
               {lang === "bn" ? "ব্র্যান্ড থিম" : "Themes"}
@@ -165,7 +172,7 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
                 onClick={() => setLiveStoreDropdownOpen(!liveStoreDropdownOpen)}
                 className="inline-flex items-center gap-1 whitespace-nowrap hover:text-[#650039] transition-colors py-1"
               >
-                <span>{lang === "bn" ? "লাইভ ডেমো" : "Live demo"}</span>
+                <span>{lang === "bn" ? "লাইভ ডেমো" : "Live Demo"}</span>
                 <ChevronDown
                   strokeWidth={1.5}
                   className={`h-4 w-4 text-[#665C62] transition-transform duration-200 ${
@@ -211,19 +218,19 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
             </div>
 
             <Link
-              href="/#our-work"
+              href={localizePath("/#our-work", lang)}
               className="whitespace-nowrap hover:text-[#650039] transition-colors"
             >
-              {lang === "bn" ? "আমাদের কাজ" : "Our work"}
+              {lang === "bn" ? "আমাদের কাজ" : "Our Work"}
             </Link>
             <Link
-              href="/#pricing"
+              href={localizePath("/#pricing", lang)}
               className="whitespace-nowrap hover:text-[#650039] transition-colors"
             >
               {lang === "bn" ? "প্রাইসিং" : "Pricing"}
             </Link>
             <Link
-              href="/services/"
+              href={localizePath("/services/", lang)}
               className="whitespace-nowrap hover:text-[#650039] transition-colors"
             >
               {lang === "bn" ? "অন্যান্য সার্ভিস" : "Services"}
@@ -231,37 +238,14 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
           </nav>
 
           <div className="flex items-center gap-3 shrink-0">
-            <div className="inline-flex items-center rounded-[8px] border border-[#DAD1C7] bg-[#FBF6EC] p-1 text-xs font-medium shrink-0">
-              <button
-                type="button"
-                onClick={() => setLang("bn")}
-                className={`rounded-[4px] px-3 py-1 whitespace-nowrap transition-colors duration-150 ${
-                  lang === "bn"
-                    ? "bg-white text-[#650039] font-semibold"
-                    : "text-[#665C62] hover:text-[#241C21]"
-                }`}
-              >
-                বাংলা
-              </button>
-              <button
-                type="button"
-                onClick={() => setLang("en")}
-                className={`rounded-[4px] px-3 py-1 whitespace-nowrap transition-colors duration-150 ${
-                  lang === "en"
-                    ? "bg-white text-[#650039] font-semibold"
-                    : "text-[#665C62] hover:text-[#241C21]"
-                }`}
-              >
-                EN
-              </button>
-            </div>
+            <SiteLanguageSwitcher lang={lang} onSelectLang={setLang} />
 
             <Link
-              href="/#order-now"
+              href={localizePath("/#order-now", lang)}
               className="hidden sm:inline-flex items-center gap-2 whitespace-nowrap rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-4 py-2 text-xs sm:text-sm font-medium text-white transition-colors duration-150"
             >
               <span>
-                {lang === "bn" ? "ব্র্যান্ড লঞ্চ করুন" : "Launch your brand"}
+                {lang === "bn" ? "ব্র্যান্ড লঞ্চ করুন" : "Launch Your Brand"}
               </span>
             </Link>
 
@@ -286,7 +270,7 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
               {POLICY_NAV_ITEMS.map((item) => (
                 <Link
                   key={item.slug}
-                  href={item.href}
+                  href={localizePath(item.href, lang)}
                   onClick={() => setMobileMenuOpen(false)}
                   className={`block rounded-[6px] px-3 py-2 ${
                     item.slug === slug
@@ -300,18 +284,18 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
             </div>
             <div className="border-t border-[#DAD1C7] pt-3 space-y-1">
               <Link
-                href="/"
+                href={localizePath("/", lang)}
                 onClick={() => setMobileMenuOpen(false)}
                 className="block rounded-[6px] px-3 py-2 text-[#665C62] hover:text-[#241C21]"
               >
-                {lang === "bn" ? "হোম পেজে ফিরুন" : "Back to home"}
+                {lang === "bn" ? "হোম পেজে ফিরুন" : "Back to Home"}
               </Link>
               <Link
-                href="/services/"
+                href={localizePath("/services/", lang)}
                 onClick={() => setMobileMenuOpen(false)}
                 className="block rounded-[6px] px-3 py-2 text-[#665C62] hover:text-[#241C21]"
               >
-                {lang === "bn" ? "অন্যান্য সার্ভিস" : "Custom services"}
+                {lang === "bn" ? "অন্যান্য সার্ভিস" : "Custom Services"}
               </Link>
             </div>
           </div>
@@ -332,7 +316,7 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
                 return (
                   <Link
                     key={item.slug}
-                    href={item.href}
+                    href={localizePath(item.href, lang)}
                     aria-current={active ? "page" : undefined}
                     className={`rounded-[8px] px-4 py-2 text-xs font-medium transition-colors duration-150 ${
                       active
@@ -412,7 +396,7 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
                     <span>
                       {lang === "bn"
                         ? "কুকি পছন্দ পরিবর্তন করুন"
-                        : "Manage cookie preferences"}
+                        : "Manage Cookie Preferences"}
                     </span>
                   </button>
                 </div>
@@ -457,10 +441,10 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
                     <div className="font-semibold text-[#241C21]">
                       {lang === "bn"
                         ? "লিগ্যাল ও প্রাইভেসি যোগাযোগ (Official Compliance Contact)"
-                        : "Official legal & privacy contact"}
+                        : "Official Legal & Privacy Contact"}
                     </div>
                     <p className="text-[#665C62] leading-relaxed">
-                      NexteraX Digital · Banijjo Studio — Dhaka, Bangladesh
+                      NexteraX Digital · Banijjo Studio · Dhaka, Bangladesh
                     </p>
                     <div className="flex flex-wrap gap-x-6 gap-y-2 pt-1 tabular-nums font-medium">
                       <a
@@ -486,120 +470,7 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
         </section>
       </main>
 
-      {/* Consistent Brand Footer */}
-      <footer className="border-t border-[#DAD1C7] bg-white pt-16 pb-10 text-xs text-[#665C62]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-[#DAD1C7]">
-            <div className="md:col-span-4 space-y-4">
-              <img
-                src="/banijjo-logo-horizontal.png"
-                alt="Banijjo Studio"
-                className="h-8 sm:h-9 w-auto object-contain"
-              />
-              <p className="text-xs text-[#665C62] leading-relaxed max-w-sm">
-                {lang === "bn"
-                  ? "নতুন প্রজন্মের D2C ব্র্যান্ড ও মার্চেন্টদের জন্য তৈরি হাই-পারফরম্যান্স ই-কমার্স ইঞ্জিন। শুধু পেজ নয়, নিজের ব্র্যান্ড গড়ুন।"
-                  : "Single-brand Next.js 15 commerce platform and custom software engineered in Dhaka by NexteraX Digital."}
-              </p>
-              <BrandThreeDots size={6} color="#FF6633" />
-            </div>
-
-            <div className="md:col-span-2 space-y-2">
-              <div className="font-semibold text-[#241C21]">
-                {lang === "bn" ? "প্ল্যাটফর্ম" : "Platform"}
-              </div>
-              <ul className="space-y-2">
-                <li>
-                  <Link href="/" className="hover:text-[#650039]">
-                    {lang === "bn" ? "হোম পেজ" : "Home"}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#features" className="hover:text-[#650039]">
-                    {lang === "bn" ? "ফিচারসমূহ" : "Capabilities"}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#pricing" className="hover:text-[#650039]">
-                    {lang === "bn" ? "প্রাইসিং" : "Pricing"}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/" className="hover:text-[#650039]">
-                    {lang === "bn" ? "অন্যান্য সার্ভিস" : "Other services"}
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div className="md:col-span-3 space-y-2">
-              <div className="font-semibold text-[#241C21]">
-                {lang === "bn" ? "নীতিমালা ও কমপ্লায়েন্স" : "Legal & policies"}
-              </div>
-              <ul className="space-y-2">
-                {POLICY_NAV_ITEMS.map((item) => (
-                  <li key={item.slug}>
-                    <Link
-                      href={item.href}
-                      className={
-                        item.slug === slug
-                          ? "font-semibold text-[#650039]"
-                          : "hover:text-[#650039]"
-                      }
-                    >
-                      {item.label[lang]}
-                    </Link>
-                  </li>
-                ))}
-                <li>
-                  <button
-                    type="button"
-                    onClick={openCookieSettingsModal}
-                    className="hover:text-[#650039] text-left"
-                  >
-                    {lang === "bn" ? "কুকি সেটিংস" : "Cookie settings"}
-                  </button>
-                </li>
-              </ul>
-            </div>
-
-            <div className="md:col-span-3 space-y-2 tabular-nums">
-              <div className="font-semibold text-[#241C21]">
-                {lang === "bn" ? "যোগাযোগ" : "Contact"}
-              </div>
-              <p>
-                <a
-                  href={generalInquiryUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-medium text-[#650039] hover:underline"
-                >
-                  WhatsApp: {PHONE_DISPLAY}
-                </a>
-              </p>
-              <p>
-                <a
-                  href={`mailto:${EMAIL_ADDRESS}`}
-                  className="hover:text-[#241C21]"
-                >
-                  {EMAIL_ADDRESS}
-                </a>
-              </p>
-              <p className="text-[#665C62]">
-                NexteraX Digital · Dhaka, Bangladesh
-              </p>
-            </div>
-          </div>
-
-          <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[#665C62]">
-            <span>
-              © {new Date().getFullYear()} Banijjo Studio — A NexteraX Digital
-              Product.
-            </span>
-            <span>Merchant commerce / Bangladesh</span>
-          </div>
-        </div>
-      </footer>
+      <SiteMainFooter lang={lang} />
 
       <a
         href={generalInquiryUrl}
@@ -610,7 +481,7 @@ export function LegalDocumentView({ slug }: { slug: PolicySlug }) {
       >
         <MessageCircle className="h-4 w-4" strokeWidth={1.5} />
         <span className="hidden sm:inline">
-          {lang === "bn" ? "WhatsApp-এ কথা বলুন" : "Chat on WhatsApp"}
+          {lang === "bn" ? "WhatsApp এ কথা বলুন" : "Chat on WhatsApp"}
         </span>
       </a>
     </div>

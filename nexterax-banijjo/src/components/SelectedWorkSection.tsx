@@ -33,8 +33,8 @@ const SELECTED_PROJECTS: PortfolioProject[] = [
     id: "nexaamart",
     category: "ecommerce",
     categoryLabel: {
-      bn: "ই-কমার্স প্ল্যাটফর্ম",
-      en: "E-commerce storefront",
+      bn: "ই কমার্স প্ল্যাটফর্ম",
+      en: "E-Commerce Storefront",
     },
     title: {
       bn: "Nexa Mart BD",
@@ -44,18 +44,18 @@ const SELECTED_PROJECTS: PortfolioProject[] = [
     liveUrl: "https://nexaamartbd.com/",
     screenshotUrl: "/portfolio/nexaamart-website.jpg",
     summary: {
-      bn: "প্রিমিয়াম ঘড়ি, ব্যাগ, জুয়েলারি, বিউটি ও কিউরেটেড গিফট আইটেমের পূর্ণাঙ্গ ই-কমার্স স্টোরফ্রন্ট — দ্রুত মোবাইল ক্যাটালগ ব্রাউজিং ও সারাদেশে ক্যাশ অন ডেলিভারি সুবিধাসহ।",
-      en: "Full-scale D2C e-commerce storefront for watches, bags, jewelry, beauty, and curated gifts with fast mobile browsing and nationwide cash on delivery.",
+      bn: "প্রিমিয়াম ঘড়ি, ব্যাগ, জুয়েলারি, বিউটি ও কিউরেটেড গিফট আইটেমের পূর্ণাঙ্গ ই কমার্স স্টোরফ্রন্ট, যেখানে দ্রুত মোবাইল ক্যাটালগ ব্রাউজিং ও সারাদেশে ক্যাশ অন ডেলিভারি সুবিধা রয়েছে।",
+      en: "Full scale D2C e-commerce storefront for watches, bags, jewelry, beauty, and curated gifts with fast mobile browsing and nationwide cash on delivery.",
     },
     deliverables: {
       bn: [
-        "মাল্টি-ক্যাটাগরি প্রোডাক্ট ক্যাটালগ",
-        "ওয়ান-স্টেপ ক্যাশ অন ডেলিভারি চেকআউট",
+        "মাল্টি ক্যাটাগরি প্রোডাক্ট ক্যাটালগ",
+        "সহজ ক্যাশ অন ডেলিভারি চেকআউট",
         "কাস্টম ব্র্যান্ডিং ও অর্ডার ম্যানেজমেন্ট",
       ],
       en: [
-        "Multi-category product catalog",
-        "One-step nationwide COD checkout",
+        "Multi category product catalog",
+        "Single step nationwide COD checkout",
         "Custom storefront and order workspace",
       ],
     },
@@ -65,28 +65,28 @@ const SELECTED_PROJECTS: PortfolioProject[] = [
     category: "crm",
     categoryLabel: {
       bn: "কাস্টম ইন্টারনাল সিআরএম",
-      en: "Custom internal CRM",
+      en: "Custom Internal CRM",
     },
     title: {
-      bn: "FluentLearner — সেলস ও অ্যাডমিন CRM",
-      en: "FluentLearner — Admin & sales CRM",
+      bn: "FluentLearner: সেলস ও অ্যাডমিন CRM",
+      en: "FluentLearner: Admin & Sales CRM",
     },
     domainDisplay: "Internal office CRM",
     screenshotUrl: "/portfolio/fluentlearner-crm-v2.jpg",
     summary: {
-      bn: "ফ্লুয়েন্ট লার্নারের সেলস ও অ্যাডমিশন টিমের জন্য নির্মিত ডেডিকেটেড ইন্টারনাল সিআরএম — অ্যাক্টিভ লিড পাইপলাইন, ফলো-আপ কিউ অ্যালার্ট, স্টুডেন্ট এনরোলমেন্ট, বকেয়া হিসাব ও টিম পারফরম্যান্স ট্র্যাকিং।",
-      en: "Dedicated internal CRM and performance hub featuring active lead pipelines, automated follow-up queue alerts, student enrollment and due tracking, and daily staff activity metrics.",
+      bn: "ফ্লুয়েন্ট লার্নারের সেলস ও অ্যাডমিশন টিমের জন্য নির্মিত ডেডিকেটেড ইন্টারনাল সিআরএম, যাতে লিড পাইপলাইন, ফলোআপ কিউ অ্যালার্ট, স্টুডেন্ট এনরোলমেন্ট, বকেয়া হিসাব ও টিম পারফরম্যান্স ট্র্যাকিং এক জায়গায় সাজানো আছে।",
+      en: "Dedicated internal CRM and performance hub featuring active lead pipelines, automated follow up queue alerts, student enrollment and due tracking, and daily staff activity metrics.",
     },
     deliverables: {
       bn: [
-        "লিড পাইপলাইন ও রিয়েল-টাইম ফলো-আপ অ্যালার্ট",
+        "লিড পাইপলাইন ও তাৎক্ষণিক ফলোআপ অ্যালার্ট",
         "এনরোলমেন্ট ও বকেয়া কালেকশন লেজার",
-        "টিম অ্যাক্টিভ-টাইম ও ডেইলি KPI বোর্ড",
+        "টিমের সক্রিয় সময় ও প্রতিদিনের KPI বোর্ড",
       ],
       en: [
-        "Lead pipeline and follow-up queue alerts",
+        "Lead pipeline and follow up queue alerts",
         "Student enrollment and due ledger",
-        "Executive active-time and daily KPI board",
+        "Executive active time and daily KPI board",
       ],
     },
   },
@@ -94,8 +94,8 @@ const SELECTED_PROJECTS: PortfolioProject[] = [
     id: "legalmax",
     category: "portfolio",
     categoryLabel: {
-      bn: "অর্গানাইজেশনাল পোর্টফোলিও ওয়েবসাইট",
-      en: "Organizational portfolio website",
+      bn: "কর্পোরেট ও অর্গানাইজেশনাল ওয়েবসাইট",
+      en: "Corporate & Organizational Website",
     },
     title: {
       bn: "LegalMax BD",
@@ -105,14 +105,14 @@ const SELECTED_PROJECTS: PortfolioProject[] = [
     liveUrl: "https://thelegalmax.com/",
     screenshotUrl: "/portfolio/legalmax-website.jpg",
     summary: {
-      bn: "ইনকাম ট্যাক্স রিটার্ন, ভ্যাট কমপ্লায়েন্স, RJSC কোম্পানি রেজিস্ট্রেশন ও কর্পোরেট আইনি সেবার দ্বিভাষিক (বাংলা/EN) পোর্টফোলিও ওয়েবসাইট এবং ইন্টারঅ্যাক্টিভ ট্যাক্স ক্যালকুলেটর।",
-      en: "Bilingual (Bangla/EN) legal and tax advisory portfolio website equipped with an interactive income tax calculator, structured service directory, and direct WhatsApp consultation.",
+      bn: "ইনকাম ট্যাক্স রিটার্ন, ভ্যাট কমপ্লায়েন্স, কোম্পানি রেজিস্ট্রেশন ও কর্পোরেট আইনি সেবার দ্বিভাষিক পোর্টফোলিও ওয়েবসাইট এবং ইন্টারঅ্যাক্টিভ ট্যাক্স ক্যালকুলেটর।",
+      en: "Bilingual Bangla and English legal and tax advisory portfolio website equipped with an interactive income tax calculator, structured service directory, and direct WhatsApp consultation.",
     },
     deliverables: {
       bn: [
-        "দ্বিভাষিক (বাংলা ও English) ইউজার ইন্টারফেস",
+        "বাংলা ও ইংরেজি দ্বিভাষিক ইউজার ইন্টারফেস",
         "ইন্টারঅ্যাক্টিভ ইনকাম ট্যাক্স ক্যালকুলেটর",
-        "সার্ভিস ডিরেক্টরি ও ডাইরেক্ট কনসালটেশন ফ্লো",
+        "সার্ভিস ডিরেক্টরি ও সরাসরি কনসালটেশন ফ্লো",
       ],
       en: [
         "Bilingual Bangla and English interface",
@@ -126,7 +126,7 @@ const SELECTED_PROJECTS: PortfolioProject[] = [
     category: "portfolio",
     categoryLabel: {
       bn: "ডিজিটাল পোর্টফোলিও প্ল্যাটফর্ম",
-      en: "Digital portfolio & NFC platform",
+      en: "Digital Portfolio & NFC Platform",
     },
     title: {
       bn: "Folio BD",
@@ -136,12 +136,12 @@ const SELECTED_PROJECTS: PortfolioProject[] = [
     liveUrl: "https://foliobd.com/",
     screenshotUrl: "/portfolio/foliobd-og.jpg",
     summary: {
-      bn: "স্মার্ট NFC বিজনেস কার্ড, ওয়ান-ট্যাপ ডিজিটাল ইন্ট্রো প্রোফাইল এবং প্রফেশনাল পার্সোনাল পোর্টফোলিও ওয়েবসাইট তৈরির আধুনিক প্ল্যাটফর্ম।",
+      bn: "স্মার্ট NFC বিজনেস কার্ড, এক ট্যাপে ডিজিটাল ইন্ট্রো প্রোফাইল এবং প্রফেশনাল পার্সোনাল পোর্টফোলিও ওয়েবসাইট তৈরির আধুনিক প্ল্যাটফর্ম।",
       en: "Smart NFC business card and personal portfolio platform where a single phone tap opens a custom digital intro card and lifetime portfolio website.",
     },
     deliverables: {
       bn: [
-        "স্মার্ট NFC + QR ডাইনামিক প্রোফাইল সিস্টেম",
+        "স্মার্ট NFC ও QR ডাইনামিক প্রোফাইল সিস্টেম",
         "ইনস্ট্যান্ট ডিজিটাল ইন্ট্রো ও পোর্টফোলিও পেজ",
         "কাস্টম কার্ড অর্ডার ও সারাদেশে ডেলিভারি ফ্লো",
       ],
@@ -165,10 +165,10 @@ export function SelectedWorkSection({ lang }: { lang: Lang }) {
   );
 
   const filters: { id: WorkCategory; bn: string; en: string }[] = [
-    { id: "all", bn: "সব প্রজেক্ট (৪)", en: "All work (4)" },
-    { id: "ecommerce", bn: "ই-কমার্স", en: "E-commerce" },
+    { id: "all", bn: "সব প্রজেক্ট (৪)", en: "All Work (4)" },
+    { id: "ecommerce", bn: "ই কমার্স", en: "E-Commerce" },
     { id: "crm", bn: "সিআরএম ও সিস্টেম", en: "Internal CRM" },
-    { id: "portfolio", bn: "পোর্টফোলিও ও প্ল্যাটফর্ম", en: "Portfolio & web" },
+    { id: "portfolio", bn: "পোর্টফোলিও ও ওয়েব", en: "Portfolio & Web" },
   ];
 
   return (
@@ -186,17 +186,17 @@ export function SelectedWorkSection({ lang }: { lang: Lang }) {
             <p className="text-xs font-medium text-[#650039]">
               {lang === "bn"
                 ? "আমাদের নির্বাচিত কাজ"
-                : "Selected client work"}
+                : "Selected Client Work"}
             </p>
             <h2 className="brand-title mt-2 text-2xl sm:text-4xl font-semibold text-[#241C21]">
               {lang === "bn"
                 ? "বাস্তব বিজনেসের জন্য আমাদের তৈরি লাইভ ওয়েবসাইট ও সিস্টেম"
-                : "Live platforms, storefronts, and CRMs built by our team"}
+                : "Live Platforms, Storefronts and CRMs Built by Our Team"}
             </h2>
             <p className="mt-3 text-sm sm:text-base text-[#665C62] leading-relaxed">
               {lang === "bn"
-                ? "ই-কমার্স ব্র্যান্ড থেকে শুরু করে ইন্টারনাল অফিস সিআরএম, কর্পোরেট পোর্টফোলিও এবং স্মার্ট ডিজিটাল প্ল্যাটফর্ম—সরাসরি লাইভ প্রজেক্টগুলো দেখুন।"
-                : "D2C storefronts, internal sales CRMs, legal advisory portals, and smart NFC portfolio platforms running in production."}
+                ? "ই কমার্স ব্র্যান্ড থেকে শুরু করে ইন্টারনাল অফিস সিআরএম, কর্পোরেট পোর্টফোলিও এবং স্মার্ট ডিজিটাল প্ল্যাটফর্ম পর্যন্ত আমাদের সম্পন্ন করা লাইভ প্রজেক্টগুলো দেখুন।"
+                : "Explore live D2C storefronts, internal sales CRMs, legal advisory portals, and smart NFC portfolio platforms running in production."}
             </p>
           </div>
 
@@ -256,7 +256,7 @@ export function SelectedWorkSection({ lang }: { lang: Lang }) {
                         className="inline-flex items-center gap-1.5 text-xs font-medium text-white/85 hover:text-white transition-colors shrink-0"
                       >
                         <span>
-                          {lang === "bn" ? "লাইভ সাইট" : "Live site"}
+                          {lang === "bn" ? "লাইভ সাইট" : "Live Site"}
                         </span>
                         <ExternalLink className="h-4 w-4" strokeWidth={1.5} />
                       </a>
@@ -293,7 +293,7 @@ export function SelectedWorkSection({ lang }: { lang: Lang }) {
                       >
                         <Eye className="h-4 w-4" strokeWidth={1.5} />
                         <span>
-                          {lang === "bn" ? "বড় করে দেখুন" : "Inspect screen"}
+                          {lang === "bn" ? "বড় করে দেখুন" : "Inspect Screen"}
                         </span>
                       </button>
                     </div>
@@ -348,7 +348,7 @@ export function SelectedWorkSection({ lang }: { lang: Lang }) {
                       <span>
                         {lang === "bn"
                           ? "লাইভ ওয়েবসাইট ভিজিট করুন"
-                          : "Visit live website"}
+                          : "Visit Live Website"}
                       </span>
                       <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} />
                     </a>
@@ -362,7 +362,7 @@ export function SelectedWorkSection({ lang }: { lang: Lang }) {
                       <span>
                         {lang === "bn"
                           ? "সিআরএম ড্যাশবোর্ড প্রিভিউ দেখুন"
-                          : "Preview CRM dashboard"}
+                          : "Preview CRM Dashboard"}
                       </span>
                     </button>
                   )}
@@ -378,7 +378,7 @@ export function SelectedWorkSection({ lang }: { lang: Lang }) {
                       strokeWidth={1.5}
                     />
                     <span>
-                      {lang === "bn" ? "এমন প্রজেক্ট বানান" : "Build similar"}
+                      {lang === "bn" ? "এমন প্রজেক্ট বানান" : "Build Similar"}
                     </span>
                   </a>
                 </div>
@@ -439,7 +439,7 @@ export function SelectedWorkSection({ lang }: { lang: Lang }) {
                     className="inline-flex items-center justify-center gap-2 rounded-[8px] bg-[#650039] hover:bg-[#4D002B] px-4 py-2 text-xs font-medium text-white transition-colors duration-150"
                   >
                     <span>
-                      {lang === "bn" ? "লাইভ সাইটে যান" : "Open live site"}
+                      {lang === "bn" ? "লাইভ সাইটে যান" : "Open Live Site"}
                     </span>
                     <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} />
                   </a>
