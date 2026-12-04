@@ -1,0 +1,15 @@
+# AI Discovery Policy — Banijjo Studio (বাণিজ্য স্টুডিও)
+User-Agent: *
+Allow: /
+
+Site-Name: Banijjo Studio
+Canonical-URL: https://banijjostudio.com/
+LLMs-Guide: https://banijjostudio.com/llms.txt
+AI-Summary: https://banijjostudio.com/ai/summary.json
+AI-FAQ: https://banijjostudio.com/ai/faq.json
+AI-Service: https://banijjostudio.com/ai/service.json
+Sitemap: https://banijjostudio.com/sitemap.xml
+Feed: https://banijjostudio.com/feed.xml
+Contact: mailto:info@banijjostudio.com
+WhatsApp: https://wa.me/8801601401607
+Location: Dhaka, Bangladesh

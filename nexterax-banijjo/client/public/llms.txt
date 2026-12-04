@@ -1,0 +1,40 @@
+# বাণিজ্য স্টুডিও (Banijjo Studio) | E-Commerce & Custom Website Development in Bangladesh
+
+> **Banijjo Studio (বাণিজ্য স্টুডিও)** ([Bangla Homepage](https://banijjostudio.com/) · [English Homepage](https://banijjostudio.com/en/)) is a commerce platform and software engineering studio in Dhaka, Bangladesh founded by Towhidul Islam. It builds high-speed D2C e-commerce websites (from BDT 25,000 one-time with **0% monthly sales commission forever**), personal & executive portfolio websites (from BDT 15,000), corporate portals, and custom CRM/ERP systems.
+
+## Sitemap (Unified Bilingual XML Sitemap)
+
+- Primary Sitemap (50 Bangla & English URLs with `hreflang`): `https://banijjostudio.com/sitemap.xml`
+
+## Core Pages, Pricing & Calculators
+
+- [বাণিজ্য স্টুডিও Homepage (বাংলা)](https://banijjostudio.com/) · [English (`/en/`)](https://banijjostudio.com/en/)
+- [ই-কমার্স ওয়েবসাইট বানানোর খরচ + ROI Calculator (বাংলা)](https://banijjostudio.com/ecommerce-website-price-bangladesh/) · [English](https://banijjostudio.com/en/ecommerce-website-price-bangladesh/)
+- [All 6 Live Storefront Demos Showcase (বাংলা)](https://banijjostudio.com/live-store/) · [English](https://banijjostudio.com/en/live-store/)
+- [About Banijjo Studio & Founder Towhidul Islam (বাংলা)](https://banijjostudio.com/about/) · [English](https://banijjostudio.com/en/about/)
+
+## Dedicated Custom Engineering Service Pages
+
+- [Custom Engineering Services Hub](https://banijjostudio.com/services/) · [English](https://banijjostudio.com/en/services/)
+- [Corporate & Business Website Development](https://banijjostudio.com/services/corporate-website/) · [English](https://banijjostudio.com/en/services/corporate-website/)
+- [Personal & Executive Portfolio Websites](https://banijjostudio.com/services/portfolio-website/) · [English](https://banijjostudio.com/en/services/portfolio-website/)
+- [Custom Internal Office & Sales CRM](https://banijjostudio.com/services/crm-erp-software/) · [English](https://banijjostudio.com/en/services/crm-erp-software/)
+- [Custom Modular ERP Software](https://banijjostudio.com/services/erp-software/) · [English](https://banijjostudio.com/en/services/erp-software/)
+
+## 10 Comprehensive Bilingual Guides (`/blog/` & `/en/blog/`)
+
+1. [ওয়েবসাইট বানাবো: কোথায় সবচেয়ে কম দামে ভালো ওয়েবসাইট বানানো যায়? (Where to Build a Low-Cost Website in BD)](https://banijjostudio.com/blog/kothay-kom-dame-website-banano-jay-bangladesh/) · [English](https://banijjostudio.com/en/blog/kothay-kom-dame-website-banano-jay-bangladesh/)
+2. [WordPress WooCommerce vs. Shopify vs. Next.js 15 in Bangladesh](https://banijjostudio.com/blog/wordpress-woocommerce-vs-nextjs-bangladesh/) · [English](https://banijjostudio.com/en/blog/wordpress-woocommerce-vs-nextjs-bangladesh/)
+3. [Steadfast, Pathao & RedX Courier Rates, API & COD Cashflow Guide](https://banijjostudio.com/blog/steadfast-pathao-courier-api-integration/) · [English](https://banijjostudio.com/en/blog/steadfast-pathao-courier-api-integration/)
+4. [Meta Pixel + Server CAPI Guide to Boost Event Match Quality & ROAS](https://banijjostudio.com/blog/facebook-pixel-server-capi-roas-bangladesh/) · [English](https://banijjostudio.com/en/blog/facebook-pixel-server-capi-roas-bangladesh/)
+5. [7 Proven Ways to Stop Fake COD Orders & Courier Return Losses](https://banijjostudio.com/blog/prevent-fake-cod-orders-bangladesh/) · [English](https://banijjostudio.com/en/blog/prevent-fake-cod-orders-bangladesh/)
+6. [7-Day Roadmap: Scaling From a Facebook Page to Your Own Website](https://banijjostudio.com/blog/fcommerce-facebook-page-to-website-guide/) · [English](https://banijjostudio.com/en/blog/fcommerce-facebook-page-to-website-guide/)
+7. [How to Integrate bKash, Nagad & SSLCommerz Payment Gateways in BD](https://banijjostudio.com/blog/bkash-nagad-sslcommerz-payment-gateway-bangladesh/) · [English](https://banijjostudio.com/en/blog/bkash-nagad-sslcommerz-payment-gateway-bangladesh/)
+8. [Step-by-Step Guide to Trade License & Free DBID Registration in BD](https://banijjostudio.com/blog/dbid-registration-trade-license-ecommerce-bangladesh/) · [English](https://banijjostudio.com/en/blog/dbid-registration-trade-license-ecommerce-bangladesh/)
+9. [Corporate, Business & Personal Portfolio Website Cost in Bangladesh](https://banijjostudio.com/blog/corporate-portfolio-website-development-cost-bangladesh/) · [English](https://banijjostudio.com/en/blog/corporate-portfolio-website-development-cost-bangladesh/)
+10. [Custom Office CRM & Modular ERP Software Cost in BD vs. Monthly SaaS](https://banijjostudio.com/blog/custom-crm-erp-software-company-bangladesh/) · [English](https://banijjostudio.com/en/blog/custom-crm-erp-software-company-bangladesh/)
+
+## Selected Live Client Deployments & Contact
+
+- [Nexa Mart BD](https://nexaamartbd.com/) · [LegalMax BD](https://thelegalmax.com/) · [Folio BD](https://foliobd.com/)
+- [Direct WhatsApp (+880 1601-401607)](https://wa.me/8801601401607) · `info@banijjostudio.com` · Dhaka, Bangladesh

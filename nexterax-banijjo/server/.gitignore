@@ -1,0 +1,6 @@
+.env
+.env.local
+data/*
+!data/.htaccess
+node_modules/
+*.log

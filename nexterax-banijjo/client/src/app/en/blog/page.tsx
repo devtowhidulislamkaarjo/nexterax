@@ -1,0 +1,51 @@
+import React from "react";
+import type { Metadata } from "next";
+import { BlogIndexView } from "@/components/BlogIndexView";
+
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://banijjostudio.com";
+const BN_URL = `${SITE_URL}/blog/`;
+const EN_URL = `${SITE_URL}/en/blog/`;
+const EN_DESC =
+  "Read practical guides on Bangladesh e-commerce operations, courier automation, bKash/SSLCommerz gateways, and Meta Server CAPI by Banijjo Studio.";
+
+export const metadata: Metadata = {
+  title: "E-Commerce & Website Guides Blog | Banijjo Studio",
+  description: EN_DESC,
+  alternates: {
+    canonical: EN_URL,
+    languages: {
+      "bn-BD": BN_URL,
+      en: EN_URL,
+      "en-US": EN_URL,
+      "x-default": BN_URL,
+    },
+  },
+  openGraph: {
+    title: "E-Commerce & Website Guides Blog | Banijjo Studio",
+    description: EN_DESC,
+    url: EN_URL,
+    siteName: "Banijjo Studio",
+    locale: "en_US",
+    alternateLocale: ["bn_BD"],
+    type: "website",
+    images: [
+      {
+        url: "/banijjo-social-preview.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Banijjo Studio E-Commerce and Website Blog",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "E-Commerce & Website Guides Blog | Banijjo Studio",
+    description: EN_DESC,
+    images: ["/banijjo-social-preview.jpg"],
+  },
+};
+
+export default function EnglishBlogIndexPage() {
+  return <BlogIndexView initialLang="en" />;
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Banijjo Studio Engineering Services",
+  "provider": "Banijjo Studio",
+  "url": "https://banijjostudio.com/services/",
+  "location": "Dhaka, Bangladesh",
+  "contact_whatsapp": "https://wa.me/8801601401607",
+  "capabilities": [
+    {
+      "id": "banijjo-ecommerce",
+      "name": "White-Label D2C E-Commerce Storefronts (Banijjo Studio)",
+      "url": "https://banijjostudio.com/ecommerce-website-price-bangladesh/",
+      "timeline": "3-7 business days",
+      "starting_price_bdt": 25000
+    },
+    {
+      "id": "crm-erp-software",
+      "name": "Custom Internal Office CRM & Modular Enterprise ERP Software",
+      "url": "https://banijjostudio.com/services/crm-erp-software/",
+      "timeline": "10-15 business days (CRM) / 3-6 weeks (ERP)",
+      "ownership": "100% client-owned isolated database, zero per-seat fees"
+    },
+    {
+      "id": "portfolio-corporate-web",
+      "name": "Corporate, Institutional, Legal & Personal Portfolio Websites",
+      "url": "https://banijjostudio.com/services/portfolio-website/",
+      "timeline": "3-8 business days",
+      "starting_price_bdt": 15000
+    },
+    {
+      "id": "bespoke-web-systems",
+      "name": "Custom Web Applications, Portals & Operational Workflow Systems",
+      "url": "https://banijjostudio.com/services/",
+      "timeline": "7-18 business days"
+    }
+  ]
+}
